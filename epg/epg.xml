@@ -11359,66 +11359,6 @@
     <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
     <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261206120000 +0200" stop="20261206140000 +0200" channel="sportfm_tv1">
-    <title lang="el">ΠΑΟΚ – Προμηθέας Πάτρας Βίκος Cola</title>
-    <desc lang="el">GBL MD9</desc>
-  </programme>
-  <programme start="20261206140000 +0200" stop="20261206160000 +0200" channel="sportfm_tv1">
-    <title lang="el">Παναθηναϊκός – ΟΦΗ</title>
-    <desc lang="el">Super League MD11</desc>
-  </programme>
-  <programme start="20261206160000 +0200" stop="20261206165000 +0200" channel="sportfm_tv1">
-    <title lang="el">ΣΠΟΡ FM TV Highlights</title>
-    <desc lang="el">Στιγμιότυπα</desc>
-  </programme>
-  <programme start="20261206165000 +0200" stop="20261206173000 +0200" channel="sportfm_tv1">
-    <title lang="el">Παναθηναϊκός – Άρης PRE GAME (LIVE)</title>
-    <desc lang="el">SHOW</desc>
-  </programme>
-  <programme start="20261206173000 +0200" stop="20261206193000 +0200" channel="sportfm_tv1">
-    <title lang="el">Παναθηναϊκός – Άρης (LIVE)</title>
-    <desc lang="el">Stoiximan Super League · 13η αγωνιστική · Κυριακή 6/12, 17:30 · Ζωντανά</desc>
-  </programme>
-  <programme start="20261206193000 +0200" stop="20261206200000 +0200" channel="sportfm_tv1">
-    <title lang="el">Παναθηναϊκός – Άρης POST GAME (LIVE)</title>
-    <desc lang="el">SHOW</desc>
-  </programme>
-  <programme start="20261206200000 +0200" stop="20261206210000 +0200" channel="sportfm_tv1">
-    <title lang="el">ΣΠΟΡ FM TV Highlights</title>
-    <desc lang="el">Στιγμιότυπα</desc>
-  </programme>
-  <programme start="20261206210000 +0200" stop="20261206230000 +0200" channel="sportfm_tv1">
-    <title lang="el">ΑΕΚ – Κολοσσός H Hotels Collection</title>
-    <desc lang="el">GBL MD9</desc>
-  </programme>
-  <programme start="20261206230000 +0200" stop="20261207010000 +0200" channel="sportfm_tv1">
-    <title lang="el">Περιστέρι Betsson – Καρδίτσα Ιαπωνική</title>
-    <desc lang="el">GBL MD9</desc>
-  </programme>
-  <programme start="20261207010000 +0200" stop="20261207030000 +0200" channel="sportfm_tv1">
-    <title lang="el">Μαρούσι – Ηρακλής</title>
-    <desc lang="el">GBL MD9</desc>
-  </programme>
-  <programme start="20261207030000 +0200" stop="20261207050000 +0200" channel="sportfm_tv1">
-    <title lang="el">Άρης – VIKOS ΦALCONS</title>
-    <desc lang="el">GBL MD9</desc>
-  </programme>
-  <programme start="20261207050000 +0200" stop="20261207060000 +0200" channel="sportfm_tv1">
-    <title lang="el">ΣΠΟΡ FM TV Highlights</title>
-    <desc lang="el">Στιγμιότυπα</desc>
-  </programme>
-  <programme start="20261207060000 +0200" stop="20261207080000 +0200" channel="sportfm_tv1">
-    <title lang="el">ΠΑΟΚ - Προμηθέας Πάτρας Βίκος Cola</title>
-    <desc lang="el">GBL MD9</desc>
-  </programme>
-  <programme start="20261207080000 +0200" stop="20261207100000 +0200" channel="sportfm_tv1">
-    <title lang="el">Καλαμάτα - ΠΑΟΚ</title>
-    <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
-  </programme>
-  <programme start="20261207100000 +0200" stop="20261207120000 +0200" channel="sportfm_tv1">
-    <title lang="el">ΑΕΚ - Κολοσσός H Hotels Collection</title>
-    <desc lang="el">GBL MD9</desc>
-  </programme>
   <programme start="20261207120000 +0200" stop="20261207140000 +0200" channel="sportfm_tv1">
     <title lang="el">ΑΕΚ - Αστέρας Aktor</title>
     <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
@@ -11717,9 +11657,43 @@
     <title lang="el">Άρης - Πανσερραϊκός</title>
     <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
   </programme>
-  <programme start="20261206173000 +0200" stop="20261206200000 +0200" channel="sportfm_tv2">
-    <title lang="el">Δόξα Λευκάδας – Ολυμπιακός (LIVE)</title>
-    <desc lang="el">Stoiximan GBL · 9η αγωνιστική · Κυριακή 6/12, 17:30 · Ζωντανά</desc>
+  <programme start="20261213120000 +0200" stop="20261213130000 +0200" channel="sportfm_tv1">
+    <title lang="el">HIGHLIGHTS</title>
+  </programme>
+  <programme start="20261213130000 +0200" stop="20261213150000 +0200" channel="sportfm_tv1">
+    <title lang="el">Ολυμπιακός - ΠΑΟΚ (LIVE)</title>
+    <desc lang="el">Stoiximan GBL | 10η αγωνιστική | Κυριακή 13/12/2026, 13:00 | Ζωντανά</desc>
+  </programme>
+  <programme start="20261213150000 +0200" stop="20261213160000 +0200" channel="sportfm_tv1">
+    <title lang="el">HIGHLIGHTS</title>
+  </programme>
+  <programme start="20261213160000 +0200" stop="20261213180000 +0200" channel="sportfm_tv1">
+    <title lang="el">Παναθηναϊκός Aktor - Ηρακλής (LIVE)</title>
+    <desc lang="el">Stoiximan GBL | 10η αγωνιστική | Κυριακή 13/12/2026, 16:00 | Ζωντανά</desc>
+  </programme>
+  <programme start="20261213180000 +0200" stop="20261213200000 +0200" channel="sportfm_tv1">
+    <title lang="el">Ηρακλής - Άρης</title>
+    <desc lang="el">Super League MD14</desc>
+  </programme>
+  <programme start="20261213200000 +0200" stop="20261213220000 +0200" channel="sportfm_tv1">
+    <title lang="el">Κολοσσός Hotels Collection - Άρης</title>
+    <desc lang="el">GBL MD10</desc>
+  </programme>
+  <programme start="20261213220000 +0200" stop="20261214000000 +0200" channel="sportfm_tv1">
+    <title lang="el">Προμηθέας Πατρας Βίκος Cola - Μύκονος Betsson</title>
+    <desc lang="el">GBL MD10</desc>
+  </programme>
+  <programme start="20261214000000 +0200" stop="20261214020000 +0200" channel="sportfm_tv1">
+    <title lang="el">Καρδίτσα Ιαπωνική - Μαρούσι</title>
+    <desc lang="el">GBL MD10</desc>
+  </programme>
+  <programme start="20261214020000 +0200" stop="20261214040000 +0200" channel="sportfm_tv1">
+    <title lang="el">Περιστέρι Betsson - ΑΕΚ</title>
+    <desc lang="el">GBL MD10</desc>
+  </programme>
+  <programme start="20261214040000 +0200" stop="20261214060000 +0200" channel="sportfm_tv1">
+    <title lang="el">Παναθηναϊκός - Άρης</title>
+    <desc lang="el">Super League MD13</desc>
   </programme>
   <programme start="20261209190000 +0200" stop="20261209213000 +0200" channel="sportfm_tv2">
     <title lang="el">Λοκομοτίβ Πλόβντιβ - Μύκονος Betsson (LIVE)</title>
@@ -11729,9 +11703,9 @@
     <title lang="el">Κολοσσός Hotels Collection - Άρης (LIVE)</title>
     <desc lang="el">Stoiximan GBL | 10η αγωνιστική | Σάββατο 12/12/2026, 16:00 | Ζωντανά</desc>
   </programme>
-  <programme start="20261206140000 +0200" stop="20261206163000 +0200" channel="sportfm_tv3">
-    <title lang="el">Μύκονος Betsson BC – Παναθηναϊκός AKTOR (LIVE)</title>
-    <desc lang="el">Stoiximan GBL · 9η αγωνιστική · Κυριακή 6/12, 14:00 · Ζωντανά</desc>
+  <programme start="20261213170000 +0200" stop="20261213193000 +0200" channel="sportfm_tv2">
+    <title lang="el">Vikos Φalcons - Δόξα Λευκάδας (LIVE)</title>
+    <desc lang="el">Stoiximan GBL | 10η αγωνιστική | Κυριακή 13/12/2026, 17:00 | Ζωντανά</desc>
   </programme>
   <programme start="20261209200000 +0200" stop="20261209230000 +0200" channel="sportfm_tv3">
     <title lang="el">Τζίκι - Ηρακλής (LIVE)</title>
@@ -11740,6 +11714,10 @@
   <programme start="20261212173000 +0200" stop="20261212193000 +0200" channel="sportfm_tv3">
     <title lang="el">Περιστέρι Betsson - ΑΕΚ (LIVE)</title>
     <desc lang="el">Stoiximan GBL | 10η αγωνιστική | Σάββατο 12/12/2026, 17:30 | Ζωντανά</desc>
+  </programme>
+  <programme start="20261213180000 +0200" stop="20261213210000 +0200" channel="sportfm_tv3">
+    <title lang="el">Παναθηναϊκός - Άρης (LIVE)</title>
+    <desc lang="el">Volley League Γυναικών | 10η αγωνιστική | Κυριακή 13/12/2026, 18:00 | Ζωντανά</desc>
   </programme>
   <programme start="20261209180000 +0200" stop="20261209210000 +0200" channel="sportfm_tv4">
     <title lang="el">Μπατούμι - Προμηθέας Πάτρας Βίκος Cola (LIVE)</title>
