@@ -11359,60 +11359,6 @@
     <desc lang="el">Agustin Tapia : Hacia La Cima</desc>
     <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261210180000 +0200" stop="20261210200000 +0200" channel="sportfm_tv1">
-    <title lang="el">Ολυμπιακός - Παναθηναϊκός</title>
-    <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
-  </programme>
-  <programme start="20261210200000 +0200" stop="20261210214500 +0200" channel="sportfm_tv1">
-    <title lang="el">Δόξα Λευκάδας - Ολυμπιακός</title>
-    <desc lang="el">GBL MD9</desc>
-  </programme>
-  <programme start="20261210214500 +0200" stop="20261210233000 +0200" channel="sportfm_tv1">
-    <title lang="el">THE BALL BOYS (LIVE)</title>
-  </programme>
-  <programme start="20261210233000 +0200" stop="20261211000000 +0200" channel="sportfm_tv1">
-    <title lang="el">HIGHLIGHTS</title>
-  </programme>
-  <programme start="20261211000000 +0200" stop="20261211020000 +0200" channel="sportfm_tv1">
-    <title lang="el">Ηρακλής - Παναιτωλικός</title>
-    <desc lang="el">Super League MD12</desc>
-  </programme>
-  <programme start="20261211020000 +0200" stop="20261211040000 +0200" channel="sportfm_tv1">
-    <title lang="el">Νίκη Βόλου - Μαρκό</title>
-    <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
-  </programme>
-  <programme start="20261211040000 +0200" stop="20261211060000 +0200" channel="sportfm_tv1">
-    <title lang="el">ΠΑΟΚ - Προμηθέας Πάτρας Βίκος Cola</title>
-    <desc lang="el">GBL MD9</desc>
-  </programme>
-  <programme start="20261211060000 +0200" stop="20261211080000 +0200" channel="sportfm_tv1">
-    <title lang="el">ΑΕΚ - Κολοσσός H Hotels Collection</title>
-    <desc lang="el">GBL MD9</desc>
-  </programme>
-  <programme start="20261211080000 +0200" stop="20261211100000 +0200" channel="sportfm_tv1">
-    <title lang="el">Καλαμάτα - ΠΑΟΚ</title>
-    <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
-  </programme>
-  <programme start="20261211100000 +0200" stop="20261211120000 +0200" channel="sportfm_tv1">
-    <title lang="el">Περιστέρι Betsson - Καρδίτσα Ιαπωνική</title>
-    <desc lang="el">GBL MD9</desc>
-  </programme>
-  <programme start="20261211120000 +0200" stop="20261211140000 +0200" channel="sportfm_tv1">
-    <title lang="el">Ατρόμητος - Νέστος Χρυσούπολης</title>
-    <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
-  </programme>
-  <programme start="20261211140000 +0200" stop="20261211160000 +0200" channel="sportfm_tv1">
-    <title lang="el">Μαρούσι - Ηρακλής</title>
-    <desc lang="el">GBL MD9</desc>
-  </programme>
-  <programme start="20261211160000 +0200" stop="20261211180000 +0200" channel="sportfm_tv1">
-    <title lang="el">ΟΦΗ - Βόλος</title>
-    <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
-  </programme>
-  <programme start="20261211180000 +0200" stop="20261211200000 +0200" channel="sportfm_tv1">
-    <title lang="el">Άρης- Vikos Φalcons</title>
-    <desc lang="el">GBL MD9</desc>
-  </programme>
   <programme start="20261211200000 +0200" stop="20261211210000 +0200" channel="sportfm_tv1">
     <title lang="el">HIGHLIGHTS</title>
   </programme>
@@ -11708,6 +11654,57 @@
   <programme start="20261217160000 +0200" stop="20261217180000 +0200" channel="sportfm_tv1">
     <title lang="el">Άρης - Πανσερραϊκός</title>
     <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
+  </programme>
+  <programme start="20261217180000 +0200" stop="20261217200000 +0200" channel="sportfm_tv1">
+    <title lang="el">Ολυμπιακός - Παναθηναϊκός</title>
+    <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
+  </programme>
+  <programme start="20261217200000 +0200" stop="20261217220000 +0200" channel="sportfm_tv1">
+    <title lang="el">Παναθηναϊκός Aktor - Ηρακλής</title>
+    <desc lang="el">GBL MD10</desc>
+  </programme>
+  <programme start="20261217220000 +0200" stop="20261218000000 +0200" channel="sportfm_tv1">
+    <title lang="el">Oλυμπιακός - ΠΑΟΚ</title>
+    <desc lang="el">GBL MD10</desc>
+  </programme>
+  <programme start="20261218000000 +0200" stop="20261218020000 +0200" channel="sportfm_tv1">
+    <title lang="el">THE BALL BOYS (LIVE)</title>
+  </programme>
+  <programme start="20261218020000 +0200" stop="20261218040000 +0200" channel="sportfm_tv1">
+    <title lang="el">Νίκη Βόλου - Μαρκό</title>
+    <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
+  </programme>
+  <programme start="20261218040000 +0200" stop="20261218060000 +0200" channel="sportfm_tv1">
+    <title lang="el">Ηρακλής - Άρης</title>
+    <desc lang="el">Super League MD14</desc>
+  </programme>
+  <programme start="20261218060000 +0200" stop="20261218080000 +0200" channel="sportfm_tv1">
+    <title lang="el">Κολοσσός Hotels Collection - Άρης</title>
+    <desc lang="el">GBL MD10</desc>
+  </programme>
+  <programme start="20261218080000 +0200" stop="20261218100000 +0200" channel="sportfm_tv1">
+    <title lang="el">Καλαμάτα - ΠΑΟΚ</title>
+    <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
+  </programme>
+  <programme start="20261218100000 +0200" stop="20261218120000 +0200" channel="sportfm_tv1">
+    <title lang="el">Προμηθέας Πατρας Βίκος Cola - Μύκονος Betsson</title>
+    <desc lang="el">GBL MD10</desc>
+  </programme>
+  <programme start="20261218120000 +0200" stop="20261218140000 +0200" channel="sportfm_tv1">
+    <title lang="el">Ατρόμητος - Νέστος Χρυσούπολης</title>
+    <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
+  </programme>
+  <programme start="20261218140000 +0200" stop="20261218160000 +0200" channel="sportfm_tv1">
+    <title lang="el">Καρδίτσα Ιαπωνική - Μαρούσι</title>
+    <desc lang="el">GBL MD10</desc>
+  </programme>
+  <programme start="20261218160000 +0200" stop="20261218180000 +0200" channel="sportfm_tv1">
+    <title lang="el">ΟΦΗ - Βόλος</title>
+    <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
+  </programme>
+  <programme start="20261218180000 +0200" stop="20261218200000 +0200" channel="sportfm_tv1">
+    <title lang="el">Oλυμπιακός - ΠΑΟΚ</title>
+    <desc lang="el">GBL MD10</desc>
   </programme>
   <programme start="20261212160000 +0200" stop="20261212190000 +0200" channel="sportfm_tv2">
     <title lang="el">Κολοσσός Hotels Collection - Άρης (LIVE)</title>
