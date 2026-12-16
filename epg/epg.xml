@@ -61,88 +61,6 @@
     <display-name>SPORT FM TV 6</display-name>
     <icon src="https://static.yinzcam.com/api/venues/pao/prod/assets/channel-logos/channel-6.svg"/>
   </channel>
-  <programme start="20261215050000 +0200" stop="20261215053000 +0200" channel="ant1">
-    <title lang="el">ΝΤΑΝΤΑ ΓΙΑ ΟΛΕΣ ΤΙΣ ΔΟΥΛΕΙΕΣ</title>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261215053000 +0200" stop="20261215060000 +0200" channel="ant1">
-    <title lang="el">ΝΤΑΝΤΑ ΓΙΑ ΟΛΕΣ ΤΙΣ ΔΟΥΛΕΙΕΣ</title>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261215060000 +0200" stop="20261215095000 +0200" channel="ant1">
-    <title lang="el">ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ</title>
-    <category lang="el">ΛΟΙΠΕΣ ΕΝΗΜΕΡΩΤ. ΕΚΠΟΜΠΕΣ</category>
-    <icon src="https://www.antenna.gr/imgHandler/1000/f467f6bb-6a75-417a-9f09-cd2b0754d8c4.jpg"/>
-  </programme>
-  <programme start="20261215095000 +0200" stop="20261215130000 +0200" channel="ant1">
-    <title lang="el">ΤΟ ΠΡΩΙΝΟ</title>
-    <category lang="el">ΛΟΙΠΕΣ ΨΥΧΑΓΩΓΙΚΕΣ ΕΚΠΟΜΠΕΣ</category>
-    <icon src="https://www.antenna.gr/imgHandler/1000/d23a317a-4505-4eb1-ae69-0915de929db6.jpg"/>
-  </programme>
-  <programme start="20261215130000 +0200" stop="20261215133000 +0200" channel="ant1">
-    <title lang="el">ANT1 NEWS</title>
-    <category lang="el">ΕΙΔΗΣΕΙΣ</category>
-  </programme>
-  <programme start="20261215133000 +0200" stop="20261215135000 +0200" channel="ant1">
-    <title lang="el">SMART FUTURE</title>
-    <category lang="el">ΛΟΙΠΕΣ ΕΝΗΜΕΡΩΤ. ΕΚΠΟΜΠΕΣ</category>
-  </programme>
-  <programme start="20261215135000 +0200" stop="20261215140000 +0200" channel="ant1">
-    <title lang="el">ANT1 NEWS - ΔΕΛΤΙΟ ΣΤΗ ΝΟΗΜΑΤΙΚΗ</title>
-    <category lang="el">ΕΙΔΗΣΕΙΣ</category>
-  </programme>
-  <programme start="20261215140000 +0200" stop="20261215163000 +0200" channel="ant1">
-    <title lang="el">ΑΠΟΚΑΛΥΨΕΙΣ</title>
-    <category lang="el">ΛΟΙΠΕΣ ΕΝΗΜΕΡΩΤ. ΕΚΠΟΜΠΕΣ</category>
-    <icon src="https://www.antenna.gr/imgHandler/1000/72208b76-f379-4209-ba5b-0e5cdb256b0e.jpg"/>
-  </programme>
-  <programme start="20261215163000 +0200" stop="20261215173000 +0200" channel="ant1">
-    <title lang="el">ΚΩΝΣΤΑΝΤΙΝΟΥ ΚΑΙ ΕΛΕΝΗΣ</title>
-    <desc lang="el">ΣΕΝΑΡΙΟ: Χάρης Ρώμας Αννα Χατζησοφιά ΣΚΗΝΟΘΕΣΙΑ:Κώστας Λυχναράς ΒΟΗΘΟΣ ΣΚΗΝΟΘΕΤΗ:Σίσσυ Σμυριλίου</desc>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261215173000 +0200" stop="20261215184500 +0200" channel="ant1">
-    <title lang="el">ΣΟΥΠΕΡ ΗΡΩΕΣ</title>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261215184500 +0200" stop="20261215194000 +0200" channel="ant1">
-    <title lang="el">ANT1 NEWS - ΚΕΝΤΡΙΚΟ ΔΕΛΤΙΟ</title>
-    <category lang="el">ΕΙΔΗΣΕΙΣ</category>
-  </programme>
-  <programme start="20261215194000 +0200" stop="20261215200000 +0200" channel="ant1">
-    <title lang="el">ANT1 SPORTS</title>
-  </programme>
-  <programme start="20261215200000 +0200" stop="20261215210000 +0200" channel="ant1">
-    <title lang="el">ΠΟΙΟΣ ΘΕΛΕΙ ΝΑ ΓΙΝΕΙ ΕΚΑΤΟΜΜΥΡΙΟΥΧΟΣ</title>
-    <category lang="el">ΤΗΛΕΠΑΙΧΝΙΔΙ</category>
-    <icon src="https://www.antenna.gr/imgHandler/1000/8fd10b22-c9bf-42a2-89b2-526382d870c1.jpg"/>
-  </programme>
-  <programme start="20261215210000 +0200" stop="20261215223000 +0200" channel="ant1">
-    <title lang="el">ΚΡΙΝΟ ΚΑΙ ΑΓΚΑΘΙ</title>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261215223000 +0200" stop="20261216000000 +0200" channel="ant1">
-    <title lang="el">ΝΤΕΡΤΙ</title>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261216000000 +0200" stop="20261216020000 +0200" channel="ant1">
-    <title lang="el">THE 2NIGHT SHOW</title>
-    <category lang="el">ΛΟΙΠΕΣ ΨΥΧΑΓΩΓΙΚΕΣ ΕΚΠΟΜΠΕΣ</category>
-    <icon src="https://www.antenna.gr/imgHandler/1000/179a055c-331d-4dd8-87e0-6b0327ec14ee.jpg"/>
-  </programme>
-  <programme start="20261216020000 +0200" stop="20261216031500 +0200" channel="ant1">
-    <title lang="el">ΠΑΓΙΔΕΥΜΕΝΟΙ</title>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
-    <icon src="https://www.antenna.gr/imgHandler/1000/4ed54092-049c-4be8-ba7c-56d32509028e.jpg"/>
-  </programme>
-  <programme start="20261216031500 +0200" stop="20261216040000 +0200" channel="ant1">
-    <title lang="el">ΤΗΣ ΑΓΑΠΗΣ ΜΑΧΑΙΡΙΑ</title>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261216040000 +0200" stop="20261216050000 +0200" channel="ant1">
-    <title lang="el">ΠΑΡΘΕΝΑ ΖΩΗ</title>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
-  </programme>
   <programme start="20261216050000 +0200" stop="20261216053000 +0200" channel="ant1">
     <title lang="el">ΝΤΑΝΤΑ ΓΙΑ ΟΛΕΣ ΤΙΣ ΔΟΥΛΕΙΕΣ</title>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
@@ -614,113 +532,77 @@
     <title lang="el">ΠΑΡΘΕΝΑ ΖΩΗ</title>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215060000 +0200" stop="20261215070000 +0200" channel="makedonia_tv">
-    <title lang="el">LOVE IT OR LIST IT</title>
-    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
+  <programme start="20261222050000 +0200" stop="20261222053000 +0200" channel="ant1">
+    <title lang="el">ΝΤΑΝΤΑ ΓΙΑ ΟΛΕΣ ΤΙΣ ΔΟΥΛΕΙΕΣ</title>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215070000 +0200" stop="20261215080000 +0200" channel="makedonia_tv">
-    <title lang="el">LOVE IT OR LIST IT</title>
-    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
+  <programme start="20261222053000 +0200" stop="20261222060000 +0200" channel="ant1">
+    <title lang="el">ΝΤΑΝΤΑ ΓΙΑ ΟΛΕΣ ΤΙΣ ΔΟΥΛΕΙΕΣ</title>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215080000 +0200" stop="20261215083000 +0200" channel="makedonia_tv">
-    <title lang="el">STORAGE WARS</title>
-    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
+  <programme start="20261222060000 +0200" stop="20261222095000 +0200" channel="ant1">
+    <title lang="el">ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ</title>
+    <category lang="el">ΛΟΙΠΕΣ ΕΝΗΜΕΡΩΤ. ΕΚΠΟΜΠΕΣ</category>
+    <icon src="https://www.antenna.gr/imgHandler/1000/f467f6bb-6a75-417a-9f09-cd2b0754d8c4.jpg"/>
   </programme>
-  <programme start="20261215083000 +0200" stop="20261215090000 +0200" channel="makedonia_tv">
-    <title lang="el">STORAGE WARS</title>
-    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
+  <programme start="20261222095000 +0200" stop="20261222130000 +0200" channel="ant1">
+    <title lang="el">ΤΟ ΠΡΩΙΝΟ</title>
+    <category lang="el">ΛΟΙΠΕΣ ΨΥΧΑΓΩΓΙΚΕΣ ΕΚΠΟΜΠΕΣ</category>
+    <icon src="https://www.antenna.gr/imgHandler/1000/d23a317a-4505-4eb1-ae69-0915de929db6.jpg"/>
   </programme>
-  <programme start="20261215090000 +0200" stop="20261215100000 +0200" channel="makedonia_tv">
-    <title lang="el">ΤΗΛΕΠΩΛΗΣΕΙΣ</title>
+  <programme start="20261222130000 +0200" stop="20261222133000 +0200" channel="ant1">
+    <title lang="el">ANT1 NEWS</title>
+    <category lang="el">ΕΙΔΗΣΕΙΣ</category>
+  </programme>
+  <programme start="20261222133000 +0200" stop="20261222135000 +0200" channel="ant1">
+    <title lang="el">SMART FUTURE</title>
+    <category lang="el">ΛΟΙΠΕΣ ΕΝΗΜΕΡΩΤ. ΕΚΠΟΜΠΕΣ</category>
+  </programme>
+  <programme start="20261222135000 +0200" stop="20261222140000 +0200" channel="ant1">
+    <title lang="el">ANT1 NEWS - ΔΕΛΤΙΟ ΣΤΗ ΝΟΗΜΑΤΙΚΗ</title>
+    <category lang="el">ΕΙΔΗΣΕΙΣ</category>
+  </programme>
+  <programme start="20261222140000 +0200" stop="20261222163000 +0200" channel="ant1">
+    <title lang="el">ΑΠΟΚΑΛΥΨΕΙΣ</title>
+    <category lang="el">ΛΟΙΠΕΣ ΕΝΗΜΕΡΩΤ. ΕΚΠΟΜΠΕΣ</category>
+    <icon src="https://www.antenna.gr/imgHandler/1000/72208b76-f379-4209-ba5b-0e5cdb256b0e.jpg"/>
+  </programme>
+  <programme start="20261222163000 +0200" stop="20261222173000 +0200" channel="ant1">
+    <title lang="el">ΚΩΝΣΤΑΝΤΙΝΟΥ ΚΑΙ ΕΛΕΝΗΣ</title>
+    <desc lang="el">ΣΕΝΑΡΙΟ: Χάρης Ρώμας Αννα Χατζησοφιά ΣΚΗΝΟΘΕΣΙΑ:Κώστας Λυχναράς ΒΟΗΘΟΣ ΣΚΗΝΟΘΕΤΗ:Σίσσυ Σμυριλίου</desc>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  </programme>
+  <programme start="20261222173000 +0200" stop="20261222184500 +0200" channel="ant1">
+    <title lang="el">ΣΟΥΠΕΡ ΗΡΩΕΣ</title>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  </programme>
+  <programme start="20261222184500 +0200" stop="20261222194000 +0200" channel="ant1">
+    <title lang="el">ANT1 NEWS - ΚΕΝΤΡΙΚΟ ΔΕΛΤΙΟ</title>
+    <category lang="el">ΕΙΔΗΣΕΙΣ</category>
+  </programme>
+  <programme start="20261222194000 +0200" stop="20261222200000 +0200" channel="ant1">
+    <title lang="el">ANT1 SPORTS</title>
+  </programme>
+  <programme start="20261222200000 +0200" stop="20261222210000 +0200" channel="ant1">
+    <title lang="el">ΠΟΙΟΣ ΘΕΛΕΙ ΝΑ ΓΙΝΕΙ ΕΚΑΤΟΜΜΥΡΙΟΥΧΟΣ</title>
+    <category lang="el">ΤΗΛΕΠΑΙΧΝΙΔΙ</category>
+    <icon src="https://www.antenna.gr/imgHandler/1000/8fd10b22-c9bf-42a2-89b2-526382d870c1.jpg"/>
+  </programme>
+  <programme start="20261222210000 +0200" stop="20261222234500 +0200" channel="ant1">
+    <title lang="el">ΑΓΑΠΗ ΕΙΝΑΙ</title>
+    <category lang="el">ΞΕΝΗ ΤΑΙΝΙΑ</category>
+  </programme>
+  <programme start="20261222234500 +0200" stop="20261223023000 +0200" channel="ant1">
+    <title lang="el">MOMENTS</title>
     <category lang="el">ΛΟΙΠΕΣ ΨΥΧΑΓΩΓΙΚΕΣ ΕΚΠΟΜΠΕΣ</category>
   </programme>
-  <programme start="20261215100000 +0200" stop="20261215110000 +0200" channel="makedonia_tv">
-    <title lang="el">ΤΗΛΕΠΩΛΗΣΕΙΣ</title>
-    <category lang="el">ΛΟΙΠΕΣ ΨΥΧΑΓΩΓΙΚΕΣ ΕΚΠΟΜΠΕΣ</category>
-  </programme>
-  <programme start="20261215110000 +0200" stop="20261215120000 +0200" channel="makedonia_tv">
-    <title lang="el">ΤΗΛΕΠΩΛΗΣΕΙΣ</title>
-    <category lang="el">ΛΟΙΠΕΣ ΨΥΧΑΓΩΓΙΚΕΣ ΕΚΠΟΜΠΕΣ</category>
-  </programme>
-  <programme start="20261215120000 +0200" stop="20261215130000 +0200" channel="makedonia_tv">
-    <title lang="el">THE BIGGEST LOSER</title>
-    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261215130000 +0200" stop="20261215140000 +0200" channel="makedonia_tv">
-    <title lang="el">ΤΟ ΚΑΦΕ ΤΗΣ ΧΑΡΑΣ</title>
+  <programme start="20261223023000 +0200" stop="20261223040000 +0200" channel="ant1">
+    <title lang="el">ΤΗΣ ΑΓΑΠΗΣ ΜΑΧΑΙΡΙΑ</title>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215140000 +0200" stop="20261215150000 +0200" channel="makedonia_tv">
-    <title lang="el">ΑΚΡΩΣ ΟΙΚΟΓΕΝΕΙΑΚΟΝ</title>
+  <programme start="20261223040000 +0200" stop="20261223050000 +0200" channel="ant1">
+    <title lang="el">ΠΑΡΘΕΝΑ ΖΩΗ</title>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261215150000 +0200" stop="20261215160000 +0200" channel="makedonia_tv">
-    <title lang="el">ΑΚΡΩΣ ΟΙΚΟΓΕΝΕΙΑΚΟΝ</title>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261215160000 +0200" stop="20261215170000 +0200" channel="makedonia_tv">
-    <title lang="el">ΤΟ ΚΑΦΕ ΤΗΣ ΧΑΡΑΣ</title>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261215170000 +0200" stop="20261215180000 +0200" channel="makedonia_tv">
-    <title lang="el">ΤΟ ΚΑΦΕ ΤΗΣ ΧΑΡΑΣ</title>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261215180000 +0200" stop="20261215190000 +0200" channel="makedonia_tv">
-    <title lang="el">ΔΕΛΗΓΙΑΝΝΕΙΟ ΠΑΡΘΕΝΑΓΩΓΕΙΟ</title>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261215190000 +0200" stop="20261215200000 +0200" channel="makedonia_tv">
-    <title lang="el">ΕΡΓΑΖΟΜΕΝΗ ΓΥΝΑΙΚΑ</title>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261215200000 +0200" stop="20261215210000 +0200" channel="makedonia_tv">
-    <title lang="el">ΝΤΕΤΕΚΤΙΒ ΜΟΝΚ</title>
-    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261215210000 +0200" stop="20261215220000 +0200" channel="makedonia_tv">
-    <title lang="el">THE MENTALIST</title>
-    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261215220000 +0200" stop="20261215230000 +0200" channel="makedonia_tv">
-    <title lang="el">THE MENTALIST</title>
-    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261215230000 +0200" stop="20261216000000 +0200" channel="makedonia_tv">
-    <title lang="el">THE ROOKIE</title>
-    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261216000000 +0200" stop="20261216010000 +0200" channel="makedonia_tv">
-    <title lang="el">CRIMINAL MINDS</title>
-    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261216010000 +0200" stop="20261216014500 +0200" channel="makedonia_tv">
-    <title lang="el">ΝΟΜΟΣ ΚΑΙ ΤΑΞΗ: ΕΙΔΙΚΗ ΟΜΑΔΑ</title>
-    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261216014500 +0200" stop="20261216023000 +0200" channel="makedonia_tv">
-    <title lang="el">ΝΟΜΟΣ ΚΑΙ ΤΑΞΗ:ΑΣΤΥΝΟΜΙΚΕΣ ΙΣΤΟΡΙΕΣ</title>
-    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261216023000 +0200" stop="20261216031500 +0200" channel="makedonia_tv">
-    <title lang="el">ΝΟΜΟΣ ΚΑΙ ΤΑΞΗ:ΑΣΤΥΝΟΜΙΚΕΣ ΙΣΤΟΡΙΕΣ</title>
-    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261216031500 +0200" stop="20261216040000 +0200" channel="makedonia_tv">
-    <title lang="el">THE MENTALIST</title>
-    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261216040000 +0200" stop="20261216044500 +0200" channel="makedonia_tv">
-    <title lang="el">THE MENTALIST</title>
-    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261216044500 +0200" stop="20261216051500 +0200" channel="makedonia_tv">
-    <title lang="el">CRIMINAL MINDS</title>
-    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261216051500 +0200" stop="20261216060000 +0200" channel="makedonia_tv">
-    <title lang="el">ΝΟΜΟΣ ΚΑΙ ΤΑΞΗ: ΕΙΔΙΚΗ ΟΜΑΔΑ</title>
-    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
   </programme>
   <programme start="20261216060000 +0200" stop="20261216070000 +0200" channel="makedonia_tv">
     <title lang="el">LOVE IT OR LIST IT</title>
@@ -1370,162 +1252,113 @@
     <title lang="el">ΝΟΜΟΣ ΚΑΙ ΤΑΞΗ: ΕΙΔΙΚΗ ΟΜΑΔΑ</title>
     <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215060000 +0200" stop="20261215064500 +0200" channel="ant1_comedy">
-    <title lang="el">ΟΙ ΣΤΑΒΛΟΙ ΤΗΣ ΕΡΙΕΤΑΣ ΖΑΪΜΗ</title>
-    <desc lang="el">ΣΚΗΝΟΘΕΣΙΑ:Αλέξανδρος Ρήγας ΣΕΝΑΡΙΟ: Αλέξανδρος Ρήγας - Δημήτρης Αποστόλου ΔΙΕΥΘΥΝΣΗ ΦΩΤΟΓΡΑΦΙΑΣ :</desc>
+  <programme start="20261222060000 +0200" stop="20261222070000 +0200" channel="makedonia_tv">
+    <title lang="el">LOVE IT OR LIST IT</title>
+    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
+  </programme>
+  <programme start="20261222070000 +0200" stop="20261222080000 +0200" channel="makedonia_tv">
+    <title lang="el">LOVE IT OR LIST IT - AUSTRALIA</title>
+    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
+  </programme>
+  <programme start="20261222080000 +0200" stop="20261222083000 +0200" channel="makedonia_tv">
+    <title lang="el">STORAGE WARS</title>
+    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
+  </programme>
+  <programme start="20261222083000 +0200" stop="20261222090000 +0200" channel="makedonia_tv">
+    <title lang="el">STORAGE WARS</title>
+    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
+  </programme>
+  <programme start="20261222090000 +0200" stop="20261222100000 +0200" channel="makedonia_tv">
+    <title lang="el">ΤΗΛΕΠΩΛΗΣΕΙΣ</title>
+    <category lang="el">ΛΟΙΠΕΣ ΨΥΧΑΓΩΓΙΚΕΣ ΕΚΠΟΜΠΕΣ</category>
+  </programme>
+  <programme start="20261222100000 +0200" stop="20261222110000 +0200" channel="makedonia_tv">
+    <title lang="el">ΤΗΛΕΠΩΛΗΣΕΙΣ</title>
+    <category lang="el">ΛΟΙΠΕΣ ΨΥΧΑΓΩΓΙΚΕΣ ΕΚΠΟΜΠΕΣ</category>
+  </programme>
+  <programme start="20261222110000 +0200" stop="20261222120000 +0200" channel="makedonia_tv">
+    <title lang="el">ΤΗΛΕΠΩΛΗΣΕΙΣ</title>
+    <category lang="el">ΛΟΙΠΕΣ ΨΥΧΑΓΩΓΙΚΕΣ ΕΚΠΟΜΠΕΣ</category>
+  </programme>
+  <programme start="20261222120000 +0200" stop="20261222130000 +0200" channel="makedonia_tv">
+    <title lang="el">THE BIGGEST LOSER</title>
+    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
+  </programme>
+  <programme start="20261222130000 +0200" stop="20261222140000 +0200" channel="makedonia_tv">
+    <title lang="el">ΤΟ ΚΑΦΕ ΤΗΣ ΧΑΡΑΣ</title>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215064500 +0200" stop="20261215073000 +0200" channel="ant1_comedy">
-    <title lang="el">ΦΙΛΑ ΤΟ ΒΑΤΡΑΧΟ ΣΟΥ</title>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261215073000 +0200" stop="20261215081500 +0200" channel="ant1_comedy">
-    <title lang="el">ΚΑΙ ΟΙ ΠΑΝΤΡΕΜΕΝΟΙ ΕΧΟΥΝ ΨΥΧΗ</title>
-    <desc lang="el">ΣΕΝΑΡΙΟ : Λευτέρης Καπώνης ΣΚΗΝΟΘΕΣΙΑ : Αντώνης Τέμπος ΠΑΙΖΟΥΝ : Αντώνης Καφετζόπουλος, Γιώργος</desc>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261215081500 +0200" stop="20261215090000 +0200" channel="ant1_comedy">
-    <title lang="el">ΕΛΛΑΣ ΤΟ ΜΕΓΑΛΕΙΟ ΣΟΥ</title>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261215090000 +0200" stop="20261215094500 +0200" channel="ant1_comedy">
+  <programme start="20261222140000 +0200" stop="20261222150000 +0200" channel="makedonia_tv">
     <title lang="el">ΑΚΡΩΣ ΟΙΚΟΓΕΝΕΙΑΚΟΝ</title>
-    <desc lang="el">2ος Κύκλος ΣΚΗΝΟΘΕΣΙΑ : Ανδρέας Μορφονιός ΣΕΝΑΡΙΟ : Ρένα Ρίγγα, Πάνος Αμαραντίδης ΣΚΗΝΟΓΡΑΦΟΣ :</desc>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215094500 +0200" stop="20261215103000 +0200" channel="ant1_comedy">
-    <title lang="el">ΓΙΑ ΜΙΑ ΓΥΝΑΙΚΑ ΚΑΙ ΕΝΑ ΑΥΤΟΚΙΝΗΤΟ</title>
-    <desc lang="el">ΠΡΩΤΑΓΩΝΙΣΤΟΥΝ: Πάνος Μιχαλόπουλος Λίνα Σακκά Γιώργος Χρανιώτης Τασσώ Καββαδία Αθηνόδωρο</desc>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261215103000 +0200" stop="20261215111500 +0200" channel="ant1_comedy">
-    <title lang="el">ΚΩΝΣΤΑΝΤΙΝΟΥ ΚΑΙ ΕΛΕΝΗΣ</title>
-    <desc lang="el">ΣΕΝΑΡΙΟ: Χάρης Ρώμας Αννα Χατζησοφιά ΣΚΗΝΟΘΕΣΙΑ:Κώστας Λυχναράς ΒΟΗΘΟΣ ΣΚΗΝΟΘΕΤΗ:Σίσσυ Σμυριλίου</desc>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261215111500 +0200" stop="20261215114500 +0200" channel="ant1_comedy">
-    <title lang="el">ΟΙ ΜΕΝ ΚΑΙ ΟΙ ΔΕΝ</title>
-    <desc lang="el">ΣΕΝΑΡIΟ : Χάρης Ρώμας Άνvα Χατζησoφιά ΣΚΗΝΟΘΕΣIΑ : Φωτειvή Κoτρώτση Δ/ΝΣΗ ΦΩΤΟΓΡΑΦIΑΣ : Τά</desc>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261215114500 +0200" stop="20261215121500 +0200" channel="ant1_comedy">
-    <title lang="el">ΟΙ ΜΕΝ ΚΑΙ ΟΙ ΔΕΝ</title>
-    <desc lang="el">ΣΕΝΑΡIΟ : Χάρης Ρώμας Άνvα Χατζησoφιά ΣΚΗΝΟΘΕΣIΑ : Φωτειvή Κoτρώτση Δ/ΝΣΗ ΦΩΤΟΓΡΑΦIΑΣ : Τά</desc>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261215121500 +0200" stop="20261215130000 +0200" channel="ant1_comedy">
-    <title lang="el">ΟΙ ΣΤΑΒΛΟΙ ΤΗΣ ΕΡΙΕΤΑΣ ΖΑΪΜΗ</title>
-    <desc lang="el">ΣΚΗΝΟΘΕΣΙΑ:Αλέξανδρος Ρήγας ΣΕΝΑΡΙΟ: Αλέξανδρος Ρήγας - Δημήτρης Αποστόλου ΔΙΕΥΘΥΝΣΗ ΦΩΤΟΓΡΑΦΙΑΣ :</desc>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261215130000 +0200" stop="20261215134500 +0200" channel="ant1_comedy">
-    <title lang="el">ΦΙΛΑ ΤΟ ΒΑΤΡΑΧΟ ΣΟΥ</title>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261215134500 +0200" stop="20261215143000 +0200" channel="ant1_comedy">
-    <title lang="el">ΚΑΙ ΟΙ ΠΑΝΤΡΕΜΕΝΟΙ ΕΧΟΥΝ ΨΥΧΗ</title>
-    <desc lang="el">ΣΕΝΑΡΙΟ : Λευτέρης Καπώνης ΣΚΗΝΟΘΕΣΙΑ : Αντώνης Τέμπος ΠΑΙΖΟΥΝ : Αντώνης Καφετζόπουλος, Γιώργος</desc>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261215143000 +0200" stop="20261215151500 +0200" channel="ant1_comedy">
-    <title lang="el">ΕΛΛΑΣ ΤΟ ΜΕΓΑΛΕΙΟ ΣΟΥ</title>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261215151500 +0200" stop="20261215160000 +0200" channel="ant1_comedy">
+  <programme start="20261222150000 +0200" stop="20261222160000 +0200" channel="makedonia_tv">
     <title lang="el">ΑΚΡΩΣ ΟΙΚΟΓΕΝΕΙΑΚΟΝ</title>
-    <desc lang="el">2ος Κύκλος ΣΚΗΝΟΘΕΣΙΑ : Ανδρέας Μορφονιός ΣΕΝΑΡΙΟ : Ρένα Ρίγγα, Πάνος Αμαραντίδης ΣΚΗΝΟΓΡΑΦΟΣ :</desc>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215160000 +0200" stop="20261215164500 +0200" channel="ant1_comedy">
-    <title lang="el">ΓΙΑ ΜΙΑ ΓΥΝΑΙΚΑ ΚΑΙ ΕΝΑ ΑΥΤΟΚΙΝΗΤΟ</title>
-    <desc lang="el">ΠΡΩΤΑΓΩΝΙΣΤΟΥΝ: Πάνος Μιχαλόπουλος Λίνα Σακκά Γιώργος Χρανιώτης Τασσώ Καββαδία Αθηνόδωρο</desc>
+  <programme start="20261222160000 +0200" stop="20261222170000 +0200" channel="makedonia_tv">
+    <title lang="el">ΤΟ ΚΑΦΕ ΤΗΣ ΧΑΡΑΣ</title>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215164500 +0200" stop="20261215173000 +0200" channel="ant1_comedy">
-    <title lang="el">ΚΩΝΣΤΑΝΤΙΝΟΥ ΚΑΙ ΕΛΕΝΗΣ</title>
-    <desc lang="el">ΣΕΝΑΡΙΟ: Χάρης Ρώμας Αννα Χατζησοφιά ΣΚΗΝΟΘΕΣΙΑ:Κώστας Λυχναράς ΒΟΗΘΟΣ ΣΚΗΝΟΘΕΤΗ:Σίσσυ Σμυριλίου</desc>
+  <programme start="20261222170000 +0200" stop="20261222180000 +0200" channel="makedonia_tv">
+    <title lang="el">ΤΟ ΚΑΦΕ ΤΗΣ ΧΑΡΑΣ</title>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215173000 +0200" stop="20261215180000 +0200" channel="ant1_comedy">
-    <title lang="el">ΟΙ ΜΕΝ ΚΑΙ ΟΙ ΔΕΝ</title>
-    <desc lang="el">ΣΕΝΑΡIΟ : Χάρης Ρώμας Άνvα Χατζησoφιά ΣΚΗΝΟΘΕΣIΑ : Φωτειvή Κoτρώτση Δ/ΝΣΗ ΦΩΤΟΓΡΑΦIΑΣ : Τά</desc>
+  <programme start="20261222180000 +0200" stop="20261222190000 +0200" channel="makedonia_tv">
+    <title lang="el">VIΠ: ΚΑΛΆ ΓΕΡΆΜΑΤΑ!</title>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215180000 +0200" stop="20261215183000 +0200" channel="ant1_comedy">
-    <title lang="el">ΟΙ ΜΕΝ ΚΑΙ ΟΙ ΔΕΝ</title>
-    <desc lang="el">ΣΕΝΑΡIΟ : Χάρης Ρώμας Άνvα Χατζησoφιά ΣΚΗΝΟΘΕΣIΑ : Φωτειvή Κoτρώτση Δ/ΝΣΗ ΦΩΤΟΓΡΑΦIΑΣ : Τά</desc>
+  <programme start="20261222190000 +0200" stop="20261222200000 +0200" channel="makedonia_tv">
+    <title lang="el">ΕΡΓΑΖΟΜΕΝΗ ΓΥΝΑΙΚΑ</title>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215183000 +0200" stop="20261215191500 +0200" channel="ant1_comedy">
-    <title lang="el">ΟΙ ΣΤΑΒΛΟΙ ΤΗΣ ΕΡΙΕΤΑΣ ΖΑΪΜΗ</title>
-    <desc lang="el">ΣΚΗΝΟΘΕΣΙΑ:Αλέξανδρος Ρήγας ΣΕΝΑΡΙΟ: Αλέξανδρος Ρήγας - Δημήτρης Αποστόλου ΔΙΕΥΘΥΝΣΗ ΦΩΤΟΓΡΑΦΙΑΣ :</desc>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  <programme start="20261222200000 +0200" stop="20261222210000 +0200" channel="makedonia_tv">
+    <title lang="el">ΝΤΕΤΕΚΤΙΒ ΜΟΝΚ</title>
+    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215191500 +0200" stop="20261215201500 +0200" channel="ant1_comedy">
-    <title lang="el">ΦΙΛΑ ΤΟ ΒΑΤΡΑΧΟ ΣΟΥ</title>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  <programme start="20261222210000 +0200" stop="20261222220000 +0200" channel="makedonia_tv">
+    <title lang="el">THE MENTALIST</title>
+    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215201500 +0200" stop="20261215210000 +0200" channel="ant1_comedy">
-    <title lang="el">ΚΑΙ ΟΙ ΠΑΝΤΡΕΜΕΝΟΙ ΕΧΟΥΝ ΨΥΧΗ</title>
-    <desc lang="el">ΣΕΝΑΡΙΟ : Λευτέρης Καπώνης ΣΚΗΝΟΘΕΣΙΑ : Αντώνης Τέμπος ΠΑΙΖΟΥΝ : Αντώνης Καφετζόπουλος, Γιώργος</desc>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  <programme start="20261222220000 +0200" stop="20261222230000 +0200" channel="makedonia_tv">
+    <title lang="el">THE MENTALIST</title>
+    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215210000 +0200" stop="20261215214500 +0200" channel="ant1_comedy">
-    <title lang="el">ΕΛΛΑΣ ΤΟ ΜΕΓΑΛΕΙΟ ΣΟΥ</title>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  <programme start="20261222230000 +0200" stop="20261223000000 +0200" channel="makedonia_tv">
+    <title lang="el">THE ROOKIE</title>
+    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215214500 +0200" stop="20261215223000 +0200" channel="ant1_comedy">
-    <title lang="el">ΑΚΡΩΣ ΟΙΚΟΓΕΝΕΙΑΚΟΝ</title>
-    <desc lang="el">2ος Κύκλος ΣΚΗΝΟΘΕΣΙΑ : Ανδρέας Μορφονιός ΣΕΝΑΡΙΟ : Ρένα Ρίγγα, Πάνος Αμαραντίδης ΣΚΗΝΟΓΡΑΦΟΣ :</desc>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  <programme start="20261223000000 +0200" stop="20261223010000 +0200" channel="makedonia_tv">
+    <title lang="el">CRIMINAL MINDS</title>
+    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215223000 +0200" stop="20261215231500 +0200" channel="ant1_comedy">
-    <title lang="el">ΓΙΑ ΜΙΑ ΓΥΝΑΙΚΑ ΚΑΙ ΕΝΑ ΑΥΤΟΚΙΝΗΤΟ</title>
-    <desc lang="el">ΠΡΩΤΑΓΩΝΙΣΤΟΥΝ: Πάνος Μιχαλόπουλος Λίνα Σακκά Γιώργος Χρανιώτης Τασσώ Καββαδία Αθηνόδωρο</desc>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  <programme start="20261223010000 +0200" stop="20261223014500 +0200" channel="makedonia_tv">
+    <title lang="el">ΝΟΜΟΣ ΚΑΙ ΤΑΞΗ: ΕΙΔΙΚΗ ΟΜΑΔΑ</title>
+    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215231500 +0200" stop="20261216001000 +0200" channel="ant1_comedy">
-    <title lang="el">ΚΩΝΣΤΑΝΤΙΝΟΥ ΚΑΙ ΕΛΕΝΗΣ</title>
-    <desc lang="el">ΣΕΝΑΡΙΟ: Χάρης Ρώμας Αννα Χατζησοφιά ΣΚΗΝΟΘΕΣΙΑ:Κώστας Λυχναράς ΒΟΗΘΟΣ ΣΚΗΝΟΘΕΤΗ:Σίσσυ Σμυριλίου</desc>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  <programme start="20261223014500 +0200" stop="20261223023000 +0200" channel="makedonia_tv">
+    <title lang="el">ΝΟΜΟΣ ΚΑΙ ΤΑΞΗ:ΑΣΤΥΝΟΜΙΚΕΣ ΙΣΤΟΡΙΕΣ</title>
+    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261216001000 +0200" stop="20261216004000 +0200" channel="ant1_comedy">
-    <title lang="el">ΟΙ ΜΕΝ ΚΑΙ ΟΙ ΔΕΝ</title>
-    <desc lang="el">ΣΕΝΑΡIΟ : Χάρης Ρώμας Άνvα Χατζησoφιά ΣΚΗΝΟΘΕΣIΑ : Φωτειvή Κoτρώτση Δ/ΝΣΗ ΦΩΤΟΓΡΑΦIΑΣ : Τά</desc>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  <programme start="20261223023000 +0200" stop="20261223031500 +0200" channel="makedonia_tv">
+    <title lang="el">ΝΟΜΟΣ ΚΑΙ ΤΑΞΗ:ΑΣΤΥΝΟΜΙΚΕΣ ΙΣΤΟΡΙΕΣ</title>
+    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261216004000 +0200" stop="20261216011500 +0200" channel="ant1_comedy">
-    <title lang="el">ΟΙ ΜΕΝ ΚΑΙ ΟΙ ΔΕΝ</title>
-    <desc lang="el">ΣΕΝΑΡIΟ : Χάρης Ρώμας Άνvα Χατζησoφιά ΣΚΗΝΟΘΕΣIΑ : Φωτειvή Κoτρώτση Δ/ΝΣΗ ΦΩΤΟΓΡΑΦIΑΣ : Τά</desc>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  <programme start="20261223031500 +0200" stop="20261223040000 +0200" channel="makedonia_tv">
+    <title lang="el">THE MENTALIST</title>
+    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261216011500 +0200" stop="20261216020000 +0200" channel="ant1_comedy">
-    <title lang="el">ΟΙ ΣΤΑΒΛΟΙ ΤΗΣ ΕΡΙΕΤΑΣ ΖΑΪΜΗ</title>
-    <desc lang="el">ΣΚΗΝΟΘΕΣΙΑ:Αλέξανδρος Ρήγας ΣΕΝΑΡΙΟ: Αλέξανδρος Ρήγας - Δημήτρης Αποστόλου ΔΙΕΥΘΥΝΣΗ ΦΩΤΟΓΡΑΦΙΑΣ :</desc>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  <programme start="20261223040000 +0200" stop="20261223044500 +0200" channel="makedonia_tv">
+    <title lang="el">THE MENTALIST</title>
+    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261216020000 +0200" stop="20261216024500 +0200" channel="ant1_comedy">
-    <title lang="el">ΦΙΛΑ ΤΟ ΒΑΤΡΑΧΟ ΣΟΥ</title>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  <programme start="20261223044500 +0200" stop="20261223051500 +0200" channel="makedonia_tv">
+    <title lang="el">CRIMINAL MINDS</title>
+    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261216024500 +0200" stop="20261216033000 +0200" channel="ant1_comedy">
-    <title lang="el">ΚΑΙ ΟΙ ΠΑΝΤΡΕΜΕΝΟΙ ΕΧΟΥΝ ΨΥΧΗ</title>
-    <desc lang="el">ΣΕΝΑΡΙΟ : Λευτέρης Καπώνης ΣΚΗΝΟΘΕΣΙΑ : Αντώνης Τέμπος ΠΑΙΖΟΥΝ : Αντώνης Καφετζόπουλος, Γιώργος</desc>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261216033000 +0200" stop="20261216041500 +0200" channel="ant1_comedy">
-    <title lang="el">ΕΛΛΑΣ ΤΟ ΜΕΓΑΛΕΙΟ ΣΟΥ</title>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261216041500 +0200" stop="20261216050000 +0200" channel="ant1_comedy">
-    <title lang="el">ΑΚΡΩΣ ΟΙΚΟΓΕΝΕΙΑΚΟΝ</title>
-    <desc lang="el">2ος Κύκλος ΣΚΗΝΟΘΕΣΙΑ : Ανδρέας Μορφονιός ΣΕΝΑΡΙΟ : Ρένα Ρίγγα, Πάνος Αμαραντίδης ΣΚΗΝΟΓΡΑΦΟΣ :</desc>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
-  </programme>
-  <programme start="20261216050000 +0200" stop="20261216060000 +0200" channel="ant1_comedy">
-    <title lang="el">ΓΙΑ ΜΙΑ ΓΥΝΑΙΚΑ ΚΑΙ ΕΝΑ ΑΥΤΟΚΙΝΗΤΟ</title>
-    <desc lang="el">ΠΡΩΤΑΓΩΝΙΣΤΟΥΝ: Πάνος Μιχαλόπουλος Λίνα Σακκά Γιώργος Χρανιώτης Τασσώ Καββαδία Αθηνόδωρο</desc>
-    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  <programme start="20261223051500 +0200" stop="20261223060000 +0200" channel="makedonia_tv">
+    <title lang="el">ΝΟΜΟΣ ΚΑΙ ΤΑΞΗ: ΕΙΔΙΚΗ ΟΜΑΔΑ</title>
+    <category lang="el">ΞΕΝΗ ΣΕΙΡΑ</category>
   </programme>
   <programme start="20261216060000 +0200" stop="20261216064500 +0200" channel="ant1_comedy">
     <title lang="el">ΟΙ ΣΤΑΒΛΟΙ ΤΗΣ ΕΡΙΕΤΑΣ ΖΑΪΜΗ</title>
@@ -2469,133 +2302,162 @@
     <desc lang="el">ΠΡΩΤΑΓΩΝΙΣΤΟΥΝ: Πάνος Μιχαλόπουλος Λίνα Σακκά Γιώργος Χρανιώτης Τασσώ Καββαδία Αθηνόδωρο</desc>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215060000 +0200" stop="20261215064500 +0200" channel="ant1_drama">
-    <title lang="el">ΜΠΡΟΥΣΚΟ</title>
+  <programme start="20261222060000 +0200" stop="20261222064500 +0200" channel="ant1_comedy">
+    <title lang="el">ΟΙ ΣΤΑΒΛΟΙ ΤΗΣ ΕΡΙΕΤΑΣ ΖΑΪΜΗ</title>
+    <desc lang="el">ΣΚΗΝΟΘΕΣΙΑ:Αλέξανδρος Ρήγας ΣΕΝΑΡΙΟ: Αλέξανδρος Ρήγας - Δημήτρης Αποστόλου ΔΙΕΥΘΥΝΣΗ ΦΩΤΟΓΡΑΦΙΑΣ :</desc>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215064500 +0200" stop="20261215073000 +0200" channel="ant1_drama">
-    <title lang="el">ΜΗ ΜΟΥ ΛΕΣ ΑΝΤΙΟ</title>
+  <programme start="20261222064500 +0200" stop="20261222073000 +0200" channel="ant1_comedy">
+    <title lang="el">ΦΙΛΑ ΤΟ ΒΑΤΡΑΧΟ ΣΟΥ</title>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215073000 +0200" stop="20261215081500 +0200" channel="ant1_drama">
-    <title lang="el">Η ΕΚΔΡΟΜΗ</title>
+  <programme start="20261222073000 +0200" stop="20261222081500 +0200" channel="ant1_comedy">
+    <title lang="el">ΚΑΙ ΟΙ ΠΑΝΤΡΕΜΕΝΟΙ ΕΧΟΥΝ ΨΥΧΗ</title>
+    <desc lang="el">ΣΕΝΑΡΙΟ : Λευτέρης Καπώνης ΣΚΗΝΟΘΕΣΙΑ : Αντώνης Τέμπος ΠΑΙΖΟΥΝ : Αντώνης Καφετζόπουλος, Γιώργος</desc>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215081500 +0200" stop="20261215090000 +0200" channel="ant1_drama">
-    <title lang="el">ΚΑΡΜΑ</title>
+  <programme start="20261222081500 +0200" stop="20261222090000 +0200" channel="ant1_comedy">
+    <title lang="el">ΕΛΛΑΣ ΤΟ ΜΕΓΑΛΕΙΟ ΣΟΥ</title>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215090000 +0200" stop="20261215094500 +0200" channel="ant1_drama">
-    <title lang="el">ΑΓΓΙΓΜΑ ΨΥΧΗΣ</title>
-    <desc lang="el">ΣΕΝΑΡΙΟ: Σταύρος Αβδούλος - Ειρήνη Ριτσώνη ΣΚΗΝΟΘΕΣΙΑ: Μανούσος Μανουσάκης ΜΟΥΣΙΚΗ: Χατζηνάσιου</desc>
+  <programme start="20261222090000 +0200" stop="20261222094500 +0200" channel="ant1_comedy">
+    <title lang="el">ΑΚΡΩΣ ΟΙΚΟΓΕΝΕΙΑΚΟΝ</title>
+    <desc lang="el">2ος Κύκλος ΣΚΗΝΟΘΕΣΙΑ : Ανδρέας Μορφονιός ΣΕΝΑΡΙΟ : Ρένα Ρίγγα, Πάνος Αμαραντίδης ΣΚΗΝΟΓΡΑΦΟΣ :</desc>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215094500 +0200" stop="20261215103000 +0200" channel="ant1_drama">
-    <title lang="el">ΤΗΣ ΑΓΑΠΗΣ ΜΑΧΑΙΡΙΑ</title>
+  <programme start="20261222094500 +0200" stop="20261222103000 +0200" channel="ant1_comedy">
+    <title lang="el">ΓΙΑ ΜΙΑ ΓΥΝΑΙΚΑ ΚΑΙ ΕΝΑ ΑΥΤΟΚΙΝΗΤΟ</title>
+    <desc lang="el">ΠΡΩΤΑΓΩΝΙΣΤΟΥΝ: Πάνος Μιχαλόπουλος Λίνα Σακκά Γιώργος Χρανιώτης Τασσώ Καββαδία Αθηνόδωρο</desc>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215103000 +0200" stop="20261215111500 +0200" channel="ant1_drama">
-    <title lang="el">ΣΥΝΟΡΑ ΑΓΑΠΗΣ</title>
+  <programme start="20261222103000 +0200" stop="20261222111500 +0200" channel="ant1_comedy">
+    <title lang="el">ΚΩΝΣΤΑΝΤΙΝΟΥ ΚΑΙ ΕΛΕΝΗΣ</title>
+    <desc lang="el">ΣΕΝΑΡΙΟ: Χάρης Ρώμας Αννα Χατζησοφιά ΣΚΗΝΟΘΕΣΙΑ:Κώστας Λυχναράς ΒΟΗΘΟΣ ΣΚΗΝΟΘΕΤΗ:Σίσσυ Σμυριλίου</desc>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215111500 +0200" stop="20261215120000 +0200" channel="ant1_drama">
-    <title lang="el">ΒΑΜΜΈΝΑ ΚΌΚΚΙΝΑ ΜΑΛΛΙΆ</title>
-  </programme>
-  <programme start="20261215120000 +0200" stop="20261215124500 +0200" channel="ant1_drama">
-    <title lang="el">ΜΠΡΟΥΣΚΟ</title>
+  <programme start="20261222111500 +0200" stop="20261222114500 +0200" channel="ant1_comedy">
+    <title lang="el">ΟΙ ΜΕΝ ΚΑΙ ΟΙ ΔΕΝ</title>
+    <desc lang="el">ΣΕΝΑΡIΟ : Χάρης Ρώμας Άνvα Χατζησoφιά ΣΚΗΝΟΘΕΣIΑ : Φωτειvή Κoτρώτση Δ/ΝΣΗ ΦΩΤΟΓΡΑΦIΑΣ : Τά</desc>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215124500 +0200" stop="20261215133000 +0200" channel="ant1_drama">
-    <title lang="el">ΜΗ ΜΟΥ ΛΕΣ ΑΝΤΙΟ</title>
+  <programme start="20261222114500 +0200" stop="20261222121500 +0200" channel="ant1_comedy">
+    <title lang="el">ΟΙ ΜΕΝ ΚΑΙ ΟΙ ΔΕΝ</title>
+    <desc lang="el">ΣΕΝΑΡIΟ : Χάρης Ρώμας Άνvα Χατζησoφιά ΣΚΗΝΟΘΕΣIΑ : Φωτειvή Κoτρώτση Δ/ΝΣΗ ΦΩΤΟΓΡΑΦIΑΣ : Τά</desc>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215133000 +0200" stop="20261215141500 +0200" channel="ant1_drama">
-    <title lang="el">Η ΕΚΔΡΟΜΗ</title>
+  <programme start="20261222121500 +0200" stop="20261222130000 +0200" channel="ant1_comedy">
+    <title lang="el">ΟΙ ΣΤΑΒΛΟΙ ΤΗΣ ΕΡΙΕΤΑΣ ΖΑΪΜΗ</title>
+    <desc lang="el">ΣΚΗΝΟΘΕΣΙΑ:Αλέξανδρος Ρήγας ΣΕΝΑΡΙΟ: Αλέξανδρος Ρήγας - Δημήτρης Αποστόλου ΔΙΕΥΘΥΝΣΗ ΦΩΤΟΓΡΑΦΙΑΣ :</desc>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215141500 +0200" stop="20261215150000 +0200" channel="ant1_drama">
-    <title lang="el">ΚΑΡΜΑ</title>
+  <programme start="20261222130000 +0200" stop="20261222134500 +0200" channel="ant1_comedy">
+    <title lang="el">ΦΙΛΑ ΤΟ ΒΑΤΡΑΧΟ ΣΟΥ</title>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215150000 +0200" stop="20261215154500 +0200" channel="ant1_drama">
-    <title lang="el">ΑΓΓΙΓΜΑ ΨΥΧΗΣ</title>
-    <desc lang="el">ΣΕΝΑΡΙΟ: Σταύρος Αβδούλος - Ειρήνη Ριτσώνη ΣΚΗΝΟΘΕΣΙΑ: Μανούσος Μανουσάκης ΜΟΥΣΙΚΗ: Χατζηνάσιου</desc>
+  <programme start="20261222134500 +0200" stop="20261222143000 +0200" channel="ant1_comedy">
+    <title lang="el">ΚΑΙ ΟΙ ΠΑΝΤΡΕΜΕΝΟΙ ΕΧΟΥΝ ΨΥΧΗ</title>
+    <desc lang="el">ΣΕΝΑΡΙΟ : Λευτέρης Καπώνης ΣΚΗΝΟΘΕΣΙΑ : Αντώνης Τέμπος ΠΑΙΖΟΥΝ : Αντώνης Καφετζόπουλος, Γιώργος</desc>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215154500 +0200" stop="20261215163000 +0200" channel="ant1_drama">
-    <title lang="el">ΤΗΣ ΑΓΑΠΗΣ ΜΑΧΑΙΡΙΑ</title>
+  <programme start="20261222143000 +0200" stop="20261222151500 +0200" channel="ant1_comedy">
+    <title lang="el">ΕΛΛΑΣ ΤΟ ΜΕΓΑΛΕΙΟ ΣΟΥ</title>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215163000 +0200" stop="20261215171500 +0200" channel="ant1_drama">
-    <title lang="el">ΣΥΝΟΡΑ ΑΓΑΠΗΣ</title>
+  <programme start="20261222151500 +0200" stop="20261222160000 +0200" channel="ant1_comedy">
+    <title lang="el">ΑΚΡΩΣ ΟΙΚΟΓΕΝΕΙΑΚΟΝ</title>
+    <desc lang="el">2ος Κύκλος ΣΚΗΝΟΘΕΣΙΑ : Ανδρέας Μορφονιός ΣΕΝΑΡΙΟ : Ρένα Ρίγγα, Πάνος Αμαραντίδης ΣΚΗΝΟΓΡΑΦΟΣ :</desc>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215171500 +0200" stop="20261215180000 +0200" channel="ant1_drama">
-    <title lang="el">ΒΑΜΜΈΝΑ ΚΌΚΚΙΝΑ ΜΑΛΛΙΆ</title>
-  </programme>
-  <programme start="20261215180000 +0200" stop="20261215184500 +0200" channel="ant1_drama">
-    <title lang="el">ΜΠΡΟΥΣΚΟ</title>
+  <programme start="20261222160000 +0200" stop="20261222164500 +0200" channel="ant1_comedy">
+    <title lang="el">ΓΙΑ ΜΙΑ ΓΥΝΑΙΚΑ ΚΑΙ ΕΝΑ ΑΥΤΟΚΙΝΗΤΟ</title>
+    <desc lang="el">ΠΡΩΤΑΓΩΝΙΣΤΟΥΝ: Πάνος Μιχαλόπουλος Λίνα Σακκά Γιώργος Χρανιώτης Τασσώ Καββαδία Αθηνόδωρο</desc>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215184500 +0200" stop="20261215193000 +0200" channel="ant1_drama">
-    <title lang="el">ΜΗ ΜΟΥ ΛΕΣ ΑΝΤΙΟ</title>
+  <programme start="20261222164500 +0200" stop="20261222173000 +0200" channel="ant1_comedy">
+    <title lang="el">ΚΩΝΣΤΑΝΤΙΝΟΥ ΚΑΙ ΕΛΕΝΗΣ</title>
+    <desc lang="el">ΣΕΝΑΡΙΟ: Χάρης Ρώμας Αννα Χατζησοφιά ΣΚΗΝΟΘΕΣΙΑ:Κώστας Λυχναράς ΒΟΗΘΟΣ ΣΚΗΝΟΘΕΤΗ:Σίσσυ Σμυριλίου</desc>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215193000 +0200" stop="20261215201500 +0200" channel="ant1_drama">
-    <title lang="el">Η ΕΚΔΡΟΜΗ</title>
+  <programme start="20261222173000 +0200" stop="20261222180000 +0200" channel="ant1_comedy">
+    <title lang="el">ΟΙ ΜΕΝ ΚΑΙ ΟΙ ΔΕΝ</title>
+    <desc lang="el">ΣΕΝΑΡIΟ : Χάρης Ρώμας Άνvα Χατζησoφιά ΣΚΗΝΟΘΕΣIΑ : Φωτειvή Κoτρώτση Δ/ΝΣΗ ΦΩΤΟΓΡΑΦIΑΣ : Τά</desc>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215201500 +0200" stop="20261215210000 +0200" channel="ant1_drama">
-    <title lang="el">ΚΑΡΜΑ</title>
+  <programme start="20261222180000 +0200" stop="20261222183000 +0200" channel="ant1_comedy">
+    <title lang="el">ΟΙ ΜΕΝ ΚΑΙ ΟΙ ΔΕΝ</title>
+    <desc lang="el">ΣΕΝΑΡIΟ : Χάρης Ρώμας Άνvα Χατζησoφιά ΣΚΗΝΟΘΕΣIΑ : Φωτειvή Κoτρώτση Δ/ΝΣΗ ΦΩΤΟΓΡΑΦIΑΣ : Τά</desc>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215210000 +0200" stop="20261215214500 +0200" channel="ant1_drama">
-    <title lang="el">ΑΓΓΙΓΜΑ ΨΥΧΗΣ</title>
-    <desc lang="el">ΣΕΝΑΡΙΟ: Σταύρος Αβδούλος - Ειρήνη Ριτσώνη ΣΚΗΝΟΘΕΣΙΑ: Μανούσος Μανουσάκης ΜΟΥΣΙΚΗ: Χατζηνάσιου</desc>
+  <programme start="20261222183000 +0200" stop="20261222191500 +0200" channel="ant1_comedy">
+    <title lang="el">ΟΙ ΣΤΑΒΛΟΙ ΤΗΣ ΕΡΙΕΤΑΣ ΖΑΪΜΗ</title>
+    <desc lang="el">ΣΚΗΝΟΘΕΣΙΑ:Αλέξανδρος Ρήγας ΣΕΝΑΡΙΟ: Αλέξανδρος Ρήγας - Δημήτρης Αποστόλου ΔΙΕΥΘΥΝΣΗ ΦΩΤΟΓΡΑΦΙΑΣ :</desc>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215214500 +0200" stop="20261215223000 +0200" channel="ant1_drama">
-    <title lang="el">ΤΗΣ ΑΓΑΠΗΣ ΜΑΧΑΙΡΙΑ</title>
+  <programme start="20261222191500 +0200" stop="20261222201500 +0200" channel="ant1_comedy">
+    <title lang="el">ΦΙΛΑ ΤΟ ΒΑΤΡΑΧΟ ΣΟΥ</title>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215223000 +0200" stop="20261215231500 +0200" channel="ant1_drama">
-    <title lang="el">ΣΥΝΟΡΑ ΑΓΑΠΗΣ</title>
+  <programme start="20261222201500 +0200" stop="20261222210000 +0200" channel="ant1_comedy">
+    <title lang="el">ΚΑΙ ΟΙ ΠΑΝΤΡΕΜΕΝΟΙ ΕΧΟΥΝ ΨΥΧΗ</title>
+    <desc lang="el">ΣΕΝΑΡΙΟ : Λευτέρης Καπώνης ΣΚΗΝΟΘΕΣΙΑ : Αντώνης Τέμπος ΠΑΙΖΟΥΝ : Αντώνης Καφετζόπουλος, Γιώργος</desc>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215231500 +0200" stop="20261216000000 +0200" channel="ant1_drama">
-    <title lang="el">ΒΑΜΜΈΝΑ ΚΌΚΚΙΝΑ ΜΑΛΛΙΆ</title>
-  </programme>
-  <programme start="20261216000000 +0200" stop="20261216004500 +0200" channel="ant1_drama">
-    <title lang="el">ΜΠΡΟΥΣΚΟ</title>
+  <programme start="20261222210000 +0200" stop="20261222214500 +0200" channel="ant1_comedy">
+    <title lang="el">ΕΛΛΑΣ ΤΟ ΜΕΓΑΛΕΙΟ ΣΟΥ</title>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261216004500 +0200" stop="20261216013000 +0200" channel="ant1_drama">
-    <title lang="el">ΜΗ ΜΟΥ ΛΕΣ ΑΝΤΙΟ</title>
+  <programme start="20261222214500 +0200" stop="20261222223000 +0200" channel="ant1_comedy">
+    <title lang="el">ΑΚΡΩΣ ΟΙΚΟΓΕΝΕΙΑΚΟΝ</title>
+    <desc lang="el">2ος Κύκλος ΣΚΗΝΟΘΕΣΙΑ : Ανδρέας Μορφονιός ΣΕΝΑΡΙΟ : Ρένα Ρίγγα, Πάνος Αμαραντίδης ΣΚΗΝΟΓΡΑΦΟΣ :</desc>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261216013000 +0200" stop="20261216021500 +0200" channel="ant1_drama">
-    <title lang="el">Η ΕΚΔΡΟΜΗ</title>
+  <programme start="20261222223000 +0200" stop="20261222231500 +0200" channel="ant1_comedy">
+    <title lang="el">ΓΙΑ ΜΙΑ ΓΥΝΑΙΚΑ ΚΑΙ ΕΝΑ ΑΥΤΟΚΙΝΗΤΟ</title>
+    <desc lang="el">ΠΡΩΤΑΓΩΝΙΣΤΟΥΝ: Πάνος Μιχαλόπουλος Λίνα Σακκά Γιώργος Χρανιώτης Τασσώ Καββαδία Αθηνόδωρο</desc>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261216021500 +0200" stop="20261216030000 +0200" channel="ant1_drama">
-    <title lang="el">ΚΑΡΜΑ</title>
+  <programme start="20261222231500 +0200" stop="20261223001000 +0200" channel="ant1_comedy">
+    <title lang="el">ΚΩΝΣΤΑΝΤΙΝΟΥ ΚΑΙ ΕΛΕΝΗΣ</title>
+    <desc lang="el">ΣΕΝΑΡΙΟ: Χάρης Ρώμας Αννα Χατζησοφιά ΣΚΗΝΟΘΕΣΙΑ:Κώστας Λυχναράς ΒΟΗΘΟΣ ΣΚΗΝΟΘΕΤΗ:Σίσσυ Σμυριλίου</desc>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261216030000 +0200" stop="20261216034500 +0200" channel="ant1_drama">
-    <title lang="el">ΑΓΓΙΓΜΑ ΨΥΧΗΣ</title>
-    <desc lang="el">ΣΕΝΑΡΙΟ: Σταύρος Αβδούλος - Ειρήνη Ριτσώνη ΣΚΗΝΟΘΕΣΙΑ: Μανούσος Μανουσάκης ΜΟΥΣΙΚΗ: Χατζηνάσιου</desc>
+  <programme start="20261223001000 +0200" stop="20261223004000 +0200" channel="ant1_comedy">
+    <title lang="el">ΟΙ ΜΕΝ ΚΑΙ ΟΙ ΔΕΝ</title>
+    <desc lang="el">ΣΕΝΑΡIΟ : Χάρης Ρώμας Άνvα Χατζησoφιά ΣΚΗΝΟΘΕΣIΑ : Φωτειvή Κoτρώτση Δ/ΝΣΗ ΦΩΤΟΓΡΑΦIΑΣ : Τά</desc>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261216034500 +0200" stop="20261216043000 +0200" channel="ant1_drama">
-    <title lang="el">ΤΗΣ ΑΓΑΠΗΣ ΜΑΧΑΙΡΙΑ</title>
+  <programme start="20261223004000 +0200" stop="20261223011500 +0200" channel="ant1_comedy">
+    <title lang="el">ΟΙ ΜΕΝ ΚΑΙ ΟΙ ΔΕΝ</title>
+    <desc lang="el">ΣΕΝΑΡIΟ : Χάρης Ρώμας Άνvα Χατζησoφιά ΣΚΗΝΟΘΕΣIΑ : Φωτειvή Κoτρώτση Δ/ΝΣΗ ΦΩΤΟΓΡΑΦIΑΣ : Τά</desc>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261216043000 +0200" stop="20261216051500 +0200" channel="ant1_drama">
-    <title lang="el">ΣΥΝΟΡΑ ΑΓΑΠΗΣ</title>
+  <programme start="20261223011500 +0200" stop="20261223020000 +0200" channel="ant1_comedy">
+    <title lang="el">ΟΙ ΣΤΑΒΛΟΙ ΤΗΣ ΕΡΙΕΤΑΣ ΖΑΪΜΗ</title>
+    <desc lang="el">ΣΚΗΝΟΘΕΣΙΑ:Αλέξανδρος Ρήγας ΣΕΝΑΡΙΟ: Αλέξανδρος Ρήγας - Δημήτρης Αποστόλου ΔΙΕΥΘΥΝΣΗ ΦΩΤΟΓΡΑΦΙΑΣ :</desc>
     <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261216051500 +0200" stop="20261216060000 +0200" channel="ant1_drama">
-    <title lang="el">ΒΑΜΜΈΝΑ ΚΌΚΚΙΝΑ ΜΑΛΛΙΆ</title>
+  <programme start="20261223020000 +0200" stop="20261223024500 +0200" channel="ant1_comedy">
+    <title lang="el">ΦΙΛΑ ΤΟ ΒΑΤΡΑΧΟ ΣΟΥ</title>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  </programme>
+  <programme start="20261223024500 +0200" stop="20261223033000 +0200" channel="ant1_comedy">
+    <title lang="el">ΚΑΙ ΟΙ ΠΑΝΤΡΕΜΕΝΟΙ ΕΧΟΥΝ ΨΥΧΗ</title>
+    <desc lang="el">ΣΕΝΑΡΙΟ : Λευτέρης Καπώνης ΣΚΗΝΟΘΕΣΙΑ : Αντώνης Τέμπος ΠΑΙΖΟΥΝ : Αντώνης Καφετζόπουλος, Γιώργος</desc>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  </programme>
+  <programme start="20261223033000 +0200" stop="20261223041500 +0200" channel="ant1_comedy">
+    <title lang="el">ΕΛΛΑΣ ΤΟ ΜΕΓΑΛΕΙΟ ΣΟΥ</title>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  </programme>
+  <programme start="20261223041500 +0200" stop="20261223050000 +0200" channel="ant1_comedy">
+    <title lang="el">ΑΚΡΩΣ ΟΙΚΟΓΕΝΕΙΑΚΟΝ</title>
+    <desc lang="el">2ος Κύκλος ΣΚΗΝΟΘΕΣΙΑ : Ανδρέας Μορφονιός ΣΕΝΑΡΙΟ : Ρένα Ρίγγα, Πάνος Αμαραντίδης ΣΚΗΝΟΓΡΑΦΟΣ :</desc>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  </programme>
+  <programme start="20261223050000 +0200" stop="20261223060000 +0200" channel="ant1_comedy">
+    <title lang="el">ΓΙΑ ΜΙΑ ΓΥΝΑΙΚΑ ΚΑΙ ΕΝΑ ΑΥΤΟΚΙΝΗΤΟ</title>
+    <desc lang="el">ΠΡΩΤΑΓΩΝΙΣΤΟΥΝ: Πάνος Μιχαλόπουλος Λίνα Σακκά Γιώργος Χρανιώτης Τασσώ Καββαδία Αθηνόδωρο</desc>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
   <programme start="20261216060000 +0200" stop="20261216064500 +0200" channel="ant1_drama">
     <title lang="el">ΜΠΡΟΥΣΚΟ</title>
@@ -3365,49 +3227,133 @@
   <programme start="20261222051500 +0200" stop="20261222060000 +0200" channel="ant1_drama">
     <title lang="el">ΒΑΜΜΈΝΑ ΚΌΚΚΙΝΑ ΜΑΛΛΙΆ</title>
   </programme>
-  <programme start="20261215060000 +0200" stop="20261215100000 +0200" channel="ant1plus_sports1">
-    <title lang="el">SPORTS CARD 1 | Sports Card 1</title>
-    <category lang="el">ΑΘΛΗΤΙΚΑ</category>
+  <programme start="20261222060000 +0200" stop="20261222064500 +0200" channel="ant1_drama">
+    <title lang="el">ΜΠΡΟΥΣΚΟ</title>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215100000 +0200" stop="20261215120000 +0200" channel="ant1plus_sports1">
-    <title lang="el">PREMIUM EVENTS | FIA FR GT F4 - Macau 2026 - Highlights</title>
-    <category lang="el">ΑΘΛΗΤΙΚΑ</category>
+  <programme start="20261222064500 +0200" stop="20261222073000 +0200" channel="ant1_drama">
+    <title lang="el">ΜΗ ΜΟΥ ΛΕΣ ΑΝΤΙΟ</title>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215120000 +0200" stop="20261215162000 +0200" channel="ant1plus_sports1">
-    <title lang="el">FORMULA 1 REVIEW | Season Review 2014</title>
-    <category lang="el">ΑΘΛΗΤΙΚΑ</category>
+  <programme start="20261222073000 +0200" stop="20261222081500 +0200" channel="ant1_drama">
+    <title lang="el">Η ΕΚΔΡΟΜΗ</title>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215162000 +0200" stop="20261215163000 +0200" channel="ant1plus_sports1">
-    <title lang="el">RED BULL ERZBERGRODEO | Practising for erzberg</title>
-    <category lang="el">ΑΘΛΗΤΙΚΑ</category>
+  <programme start="20261222081500 +0200" stop="20261222090000 +0200" channel="ant1_drama">
+    <title lang="el">ΚΑΡΜΑ</title>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215163000 +0200" stop="20261215185000 +0200" channel="ant1plus_sports1">
-    <title lang="el">F1 KIDS | F1 Kids Singaore - Race</title>
-    <category lang="el">ΑΘΛΗΤΙΚΑ</category>
+  <programme start="20261222090000 +0200" stop="20261222094500 +0200" channel="ant1_drama">
+    <title lang="el">ΑΓΓΙΓΜΑ ΨΥΧΗΣ</title>
+    <desc lang="el">ΣΕΝΑΡΙΟ: Σταύρος Αβδούλος - Ειρήνη Ριτσώνη ΣΚΗΝΟΘΕΣΙΑ: Μανούσος Μανουσάκης ΜΟΥΣΙΚΗ: Χατζηνάσιου</desc>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215185000 +0200" stop="20261215195000 +0200" channel="ant1plus_sports1">
-    <title lang="el">SUPERBIKES 2026 | World SBK Season Review 2026</title>
-    <category lang="el">ΑΘΛΗΤΙΚΑ</category>
+  <programme start="20261222094500 +0200" stop="20261222103000 +0200" channel="ant1_drama">
+    <title lang="el">ΤΗΣ ΑΓΑΠΗΣ ΜΑΧΑΙΡΙΑ</title>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215195000 +0200" stop="20261215214000 +0200" channel="ant1plus_sports1">
-    <title lang="el">PREMIUM EVENTS | GT World Challenge Europe - Round 9 Barcelona - Ra</title>
-    <category lang="el">ΑΘΛΗΤΙΚΑ</category>
+  <programme start="20261222103000 +0200" stop="20261222111500 +0200" channel="ant1_drama">
+    <title lang="el">ΣΥΝΟΡΑ ΑΓΑΠΗΣ</title>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261215214000 +0200" stop="20261215231000 +0200" channel="ant1plus_sports1">
-    <title lang="el">NASCAR EURO SERIES | Italy - Semi Finals - V8GP Race 1</title>
-    <category lang="el">ΑΘΛΗΤΙΚΑ</category>
+  <programme start="20261222111500 +0200" stop="20261222120000 +0200" channel="ant1_drama">
+    <title lang="el">ΒΑΜΜΈΝΑ ΚΌΚΚΙΝΑ ΜΑΛΛΙΆ</title>
   </programme>
-  <programme start="20261215231000 +0200" stop="20261216005000 +0200" channel="ant1plus_sports1">
-    <title lang="el">NASCAR EURO SERIES | Italy - Semi Finals - V8GP Race 2</title>
-    <category lang="el">ΑΘΛΗΤΙΚΑ</category>
+  <programme start="20261222120000 +0200" stop="20261222124500 +0200" channel="ant1_drama">
+    <title lang="el">ΜΠΡΟΥΣΚΟ</title>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261216005000 +0200" stop="20261216044000 +0200" channel="ant1plus_sports1">
-    <title lang="el">FORMULA 1 | FEATURE RACE Μαλαισία</title>
-    <category lang="el">ΑΘΛΗΤΙΚΑ</category>
+  <programme start="20261222124500 +0200" stop="20261222133000 +0200" channel="ant1_drama">
+    <title lang="el">ΜΗ ΜΟΥ ΛΕΣ ΑΝΤΙΟ</title>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
   </programme>
-  <programme start="20261216044000 +0200" stop="20261216060000 +0200" channel="ant1plus_sports1">
-    <title lang="el">FORMULA 1 REVIEW | Season Review 1990</title>
-    <category lang="el">ΑΘΛΗΤΙΚΑ</category>
+  <programme start="20261222133000 +0200" stop="20261222141500 +0200" channel="ant1_drama">
+    <title lang="el">Η ΕΚΔΡΟΜΗ</title>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  </programme>
+  <programme start="20261222141500 +0200" stop="20261222150000 +0200" channel="ant1_drama">
+    <title lang="el">ΚΑΡΜΑ</title>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  </programme>
+  <programme start="20261222150000 +0200" stop="20261222154500 +0200" channel="ant1_drama">
+    <title lang="el">ΑΓΓΙΓΜΑ ΨΥΧΗΣ</title>
+    <desc lang="el">ΣΕΝΑΡΙΟ: Σταύρος Αβδούλος - Ειρήνη Ριτσώνη ΣΚΗΝΟΘΕΣΙΑ: Μανούσος Μανουσάκης ΜΟΥΣΙΚΗ: Χατζηνάσιου</desc>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  </programme>
+  <programme start="20261222154500 +0200" stop="20261222163000 +0200" channel="ant1_drama">
+    <title lang="el">ΤΗΣ ΑΓΑΠΗΣ ΜΑΧΑΙΡΙΑ</title>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  </programme>
+  <programme start="20261222163000 +0200" stop="20261222171500 +0200" channel="ant1_drama">
+    <title lang="el">ΣΥΝΟΡΑ ΑΓΑΠΗΣ</title>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  </programme>
+  <programme start="20261222171500 +0200" stop="20261222180000 +0200" channel="ant1_drama">
+    <title lang="el">ΒΑΜΜΈΝΑ ΚΌΚΚΙΝΑ ΜΑΛΛΙΆ</title>
+  </programme>
+  <programme start="20261222180000 +0200" stop="20261222184500 +0200" channel="ant1_drama">
+    <title lang="el">ΜΠΡΟΥΣΚΟ</title>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  </programme>
+  <programme start="20261222184500 +0200" stop="20261222193000 +0200" channel="ant1_drama">
+    <title lang="el">ΜΗ ΜΟΥ ΛΕΣ ΑΝΤΙΟ</title>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  </programme>
+  <programme start="20261222193000 +0200" stop="20261222201500 +0200" channel="ant1_drama">
+    <title lang="el">Η ΕΚΔΡΟΜΗ</title>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  </programme>
+  <programme start="20261222201500 +0200" stop="20261222210000 +0200" channel="ant1_drama">
+    <title lang="el">ΚΑΡΜΑ</title>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  </programme>
+  <programme start="20261222210000 +0200" stop="20261222214500 +0200" channel="ant1_drama">
+    <title lang="el">ΑΓΓΙΓΜΑ ΨΥΧΗΣ</title>
+    <desc lang="el">ΣΕΝΑΡΙΟ: Σταύρος Αβδούλος - Ειρήνη Ριτσώνη ΣΚΗΝΟΘΕΣΙΑ: Μανούσος Μανουσάκης ΜΟΥΣΙΚΗ: Χατζηνάσιου</desc>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  </programme>
+  <programme start="20261222214500 +0200" stop="20261222223000 +0200" channel="ant1_drama">
+    <title lang="el">ΤΗΣ ΑΓΑΠΗΣ ΜΑΧΑΙΡΙΑ</title>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  </programme>
+  <programme start="20261222223000 +0200" stop="20261222231500 +0200" channel="ant1_drama">
+    <title lang="el">ΣΥΝΟΡΑ ΑΓΑΠΗΣ</title>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  </programme>
+  <programme start="20261222231500 +0200" stop="20261223000000 +0200" channel="ant1_drama">
+    <title lang="el">ΒΑΜΜΈΝΑ ΚΌΚΚΙΝΑ ΜΑΛΛΙΆ</title>
+  </programme>
+  <programme start="20261223000000 +0200" stop="20261223004500 +0200" channel="ant1_drama">
+    <title lang="el">ΜΠΡΟΥΣΚΟ</title>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  </programme>
+  <programme start="20261223004500 +0200" stop="20261223013000 +0200" channel="ant1_drama">
+    <title lang="el">ΜΗ ΜΟΥ ΛΕΣ ΑΝΤΙΟ</title>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  </programme>
+  <programme start="20261223013000 +0200" stop="20261223021500 +0200" channel="ant1_drama">
+    <title lang="el">Η ΕΚΔΡΟΜΗ</title>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  </programme>
+  <programme start="20261223021500 +0200" stop="20261223030000 +0200" channel="ant1_drama">
+    <title lang="el">ΚΑΡΜΑ</title>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  </programme>
+  <programme start="20261223030000 +0200" stop="20261223034500 +0200" channel="ant1_drama">
+    <title lang="el">ΑΓΓΙΓΜΑ ΨΥΧΗΣ</title>
+    <desc lang="el">ΣΕΝΑΡΙΟ: Σταύρος Αβδούλος - Ειρήνη Ριτσώνη ΣΚΗΝΟΘΕΣΙΑ: Μανούσος Μανουσάκης ΜΟΥΣΙΚΗ: Χατζηνάσιου</desc>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  </programme>
+  <programme start="20261223034500 +0200" stop="20261223043000 +0200" channel="ant1_drama">
+    <title lang="el">ΤΗΣ ΑΓΑΠΗΣ ΜΑΧΑΙΡΙΑ</title>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  </programme>
+  <programme start="20261223043000 +0200" stop="20261223051500 +0200" channel="ant1_drama">
+    <title lang="el">ΣΥΝΟΡΑ ΑΓΑΠΗΣ</title>
+    <category lang="el">ΕΛΛΗΝΙΚΗ ΣΕΙΡΑ</category>
+  </programme>
+  <programme start="20261223051500 +0200" stop="20261224060000 +0200" channel="ant1_drama">
+    <title lang="el">ΒΑΜΜΈΝΑ ΚΌΚΚΙΝΑ ΜΑΛΛΙΆ</title>
   </programme>
   <programme start="20261216060000 +0200" stop="20261216064000 +0200" channel="ant1plus_sports1">
     <title lang="el">FORMULA 1 REVIEW | Season Review 1990</title>
@@ -3693,48 +3639,6 @@
     <title lang="el">SPORTS CARD 1 | Sports Card 1</title>
     <category lang="el">ΑΘΛΗΤΙΚΑ</category>
   </programme>
-  <programme start="20261215060000 +0200" stop="20261215100000 +0200" channel="ant1plus_sports2">
-    <title lang="el">SPORTS CARD 2</title>
-    <desc lang="el">Sports Card 2</desc>
-  </programme>
-  <programme start="20261215100000 +0200" stop="20261215103000 +0200" channel="ant1plus_sports2">
-    <title lang="el">RED BULL SPORTS</title>
-    <desc lang="el">Red Bull Ultimate Rush Ep19</desc>
-  </programme>
-  <programme start="20261215103000 +0200" stop="20261215110000 +0200" channel="ant1plus_sports2">
-    <title lang="el">RED BULL SPORTS</title>
-    <desc lang="el">Red Bull Ultimate Rush Ep20</desc>
-  </programme>
-  <programme start="20261215110000 +0200" stop="20261215125000 +0200" channel="ant1plus_sports2">
-    <title lang="el">RED BULL CLIFF DIVING WORLD SERIES</title>
-    <desc lang="el">Red Bull Cliff Diving World Series 2024 Stop 1 - A</desc>
-  </programme>
-  <programme start="20261215125000 +0200" stop="20261215145000 +0200" channel="ant1plus_sports2">
-    <title lang="el">RED BULL CLIFF DIVING WORLD SERIES</title>
-    <desc lang="el">Red Bull Cliff Diving World Series 2024 Stop 2 - B</desc>
-  </programme>
-  <programme start="20261215145000 +0200" stop="20261215153000 +0200" channel="ant1plus_sports2">
-    <title lang="el">MCP WARRIOR</title>
-    <desc lang="el">Episode 13</desc>
-    <category lang="el">ΑΘΛΗΤΙΚΕΣ ΜΕΤΑΔΟΣΕΙΣ</category>
-  </programme>
-  <programme start="20261215153000 +0200" stop="20261215163000 +0200" channel="ant1plus_sports2">
-    <title lang="el">MCP WARRIOR</title>
-    <desc lang="el">Episode 14</desc>
-    <category lang="el">ΑΘΛΗΤΙΚΕΣ ΜΕΤΑΔΟΣΕΙΣ</category>
-  </programme>
-  <programme start="20261215163000 +0200" stop="20261215202000 +0200" channel="ant1plus_sports2">
-    <title lang="el">PREMIUM EVENTS</title>
-    <desc lang="el">MCP 16: NIGHT OF THE WARRIORS</desc>
-  </programme>
-  <programme start="20261215202000 +0200" stop="20261216003000 +0200" channel="ant1plus_sports2">
-    <title lang="el">CAGE WARRIORS</title>
-    <desc lang="el">Cage Warriors 216</desc>
-  </programme>
-  <programme start="20261216003000 +0200" stop="20261216060000 +0200" channel="ant1plus_sports2">
-    <title lang="el">PFL MMA</title>
-    <desc lang="el">Rkena Hosting PFL</desc>
-  </programme>
   <programme start="20261217060000 +0200" stop="20261217063000 +0200" channel="ant1plus_sports2">
     <title lang="el">PFL MMA</title>
     <desc lang="el">PFL 2026 - PFL top 30 Finishes</desc>
@@ -3884,146 +3788,6 @@
   <programme start="20261221023000 +0200" stop="20261221060000 +0200" channel="ant1plus_sports2">
     <title lang="el">CAGE WARRIORS</title>
     <desc lang="el">Cage Warriors 215</desc>
-  </programme>
-  <programme start="20261215000000 +0200" stop="20261215003000 +0200" channel="ant1plus_fight">
-    <title lang="el">Retrospective - Tommy Dreamer Part 2</title>
-    <desc lang="el">Part 2 of a 2-part series profiling hardcore wrestling legend Tommy Dreamer. Original series featuri</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215003000 +0200" stop="20261215010000 +0200" channel="ant1plus_fight">
-    <title lang="el">After The Fight - GLORY 55 New York</title>
-    <desc lang="el">An inside look at the behind-the-scenes aftermath following GLORY 55 New York on July 20, 2018.</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215010000 +0200" stop="20261215013000 +0200" channel="ant1plus_fight">
-    <title lang="el">Diary: Kay Hansen</title>
-    <desc lang="el">For the first time, Kay Hansen details her troubled upbringing and why it lead to a career in mixed</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215013000 +0200" stop="20261215020000 +0200" channel="ant1plus_fight">
-    <title lang="el">Immersed - Order 4: Part 1</title>
-    <desc lang="el">Meet Order 4, the Mustafa Ali-led faction whose bonds and ambitions reveal the power of unity in pro</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215020000 +0200" stop="20261215033000 +0200" channel="ant1plus_fight">
-    <title lang="el">Carjitsu Championship</title>
-    <desc lang="el">Two fighters, one car, zero-escape. Jiu-jitsu matches in a sedan, presented by Pro League Network.</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215033000 +0200" stop="20261215053000 +0200" channel="ant1plus_fight">
-    <title lang="el">SlapFIGHT Championship: Friday Night Fights</title>
-    <desc lang="el">June 21, 2025. Showcasing the world&apos;s first underground slap fighting league, presented by PLN.</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215053000 +0200" stop="20261215060000 +0200" channel="ant1plus_fight">
-    <title lang="el">Tristar Stories - GSP and the Next Generation</title>
-    <desc lang="el">Georges St-Pierre sheds his secrets with the next generation of Tristar Gym competitors.</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215060000 +0200" stop="20261215063000 +0200" channel="ant1plus_fight">
-    <title lang="el">Retrospective - Tommy Dreamer Part 2</title>
-    <desc lang="el">Part 2 of a 2-part series profiling hardcore wrestling legend Tommy Dreamer. Original series featuri</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215063000 +0200" stop="20261215070000 +0200" channel="ant1plus_fight">
-    <title lang="el">After The Fight - GLORY 55 New York</title>
-    <desc lang="el">An inside look at the behind-the-scenes aftermath following GLORY 55 New York on July 20, 2018.</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215070000 +0200" stop="20261215073000 +0200" channel="ant1plus_fight">
-    <title lang="el">Diary: Kay Hansen</title>
-    <desc lang="el">For the first time, Kay Hansen details her troubled upbringing and why it lead to a career in mixed</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215073000 +0200" stop="20261215080000 +0200" channel="ant1plus_fight">
-    <title lang="el">Immersed - Order 4: Part 1</title>
-    <desc lang="el">Meet Order 4, the Mustafa Ali-led faction whose bonds and ambitions reveal the power of unity in pro</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215080000 +0200" stop="20261215090000 +0200" channel="ant1plus_fight">
-    <title lang="el">Fight Network Recharged - Malaipet Sasiprapa Part 1</title>
-    <desc lang="el">Featuring the best fights from multiple time kickboxing and Muay Thai champion Malaipet Sasiprapa.</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215090000 +0200" stop="20261215100000 +0200" channel="ant1plus_fight">
-    <title lang="el">Fight Network Recharged - Malaipet Sasiprapa Part 2</title>
-    <desc lang="el">Featuring the best fights from multiple time kickboxing and Muay Thai champion Malaipet Sasiprapa.</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215100000 +0200" stop="20261215110000 +0200" channel="ant1plus_fight">
-    <title lang="el">Fight Network Recharged - Yodsanklai Fairtex</title>
-    <desc lang="el">&quot;Winner of the first season of &quot;&quot;The Contender Asia&quot;&quot; Yodsanklai Fairtex is one of Muay Thai&apos;s most</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215110000 +0200" stop="20261215120000 +0200" channel="ant1plus_fight">
-    <title lang="el">Fight Network Recharged - Canadian Muay Thai</title>
-    <desc lang="el">A look at the top Canadian Muay Thai fighter to battle inside the Lion Fight ring.</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215120000 +0200" stop="20261215130000 +0200" channel="ant1plus_fight">
-    <title lang="el">Abu Dhabi Grand Slam Los Angeles 2017 Part 6/8</title>
-    <desc lang="el">Coverage of the 2017 Abu Dhabi Grand Slam from September 2017 in Los Angeles, Calif. Grappling event</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215130000 +0200" stop="20261215140000 +0200" channel="ant1plus_fight">
-    <title lang="el">It&apos;s Showtime Special</title>
-    <desc lang="el">The world&apos;s premier kickboxing organization featuring Badr Hari, Melvin Manhoef and Giorgio Petrosya</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215140000 +0200" stop="20261215150000 +0200" channel="ant1plus_fight">
-    <title lang="el">Fight Network Recharged - Malaipet Sasiprapa Part 2</title>
-    <desc lang="el">Featuring the best fights from multiple time kickboxing and Muay Thai champion Malaipet Sasiprapa.</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215150000 +0200" stop="20261215160000 +0200" channel="ant1plus_fight">
-    <title lang="el">Pancrase in 60 - The Triangle</title>
-    <desc lang="el">A collection of the slickest triangle choke submission finishes from the glory days of the Pancrase</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215160000 +0200" stop="20261215170000 +0200" channel="ant1plus_fight">
-    <title lang="el">PFL Vault</title>
-    <desc lang="el">Natan Schulte wins his first PFL Lightweight Championship in a career-defining trip through the 2018</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215170000 +0200" stop="20261215173000 +0200" channel="ant1plus_fight">
-    <title lang="el">Immersed - Order 4: Part 1</title>
-    <desc lang="el">Meet Order 4, the Mustafa Ali-led faction whose bonds and ambitions reveal the power of unity in pro</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215173000 +0200" stop="20261215180000 +0200" channel="ant1plus_fight">
-    <title lang="el">Diary: Kay Hansen</title>
-    <desc lang="el">For the first time, Kay Hansen details her troubled upbringing and why it lead to a career in mixed</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215180000 +0200" stop="20261215190000 +0200" channel="ant1plus_fight">
-    <title lang="el">ISKA 2026: US Open - Part 1/3</title>
-    <desc lang="el">July 2, 2026. Featuring the ISKA World Martial Arts Championship from Orlando, Florida.</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215190000 +0200" stop="20261215210000 +0200" channel="ant1plus_fight">
-    <title lang="el">Bellator 212</title>
-    <desc lang="el">December 14, 2018. Featuring Brent Primus vs. Michael Chandler rematch for Bellator lightweight titl</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215210000 +0200" stop="20261215213000 +0200" channel="ant1plus_fight">
-    <title lang="el">After The Fight - GLORY 55 New York</title>
-    <desc lang="el">An inside look at the behind-the-scenes aftermath following GLORY 55 New York on July 20, 2018.</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215213000 +0200" stop="20261215220000 +0200" channel="ant1plus_fight">
-    <title lang="el">Retrospective - Tommy Dreamer Part 2</title>
-    <desc lang="el">Part 2 of a 2-part series profiling hardcore wrestling legend Tommy Dreamer. Original series featuri</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215220000 +0200" stop="20261215230000 +0200" channel="ant1plus_fight">
-    <title lang="el">PFL Vault</title>
-    <desc lang="el">Emiliano Sordi returns for another shot at the $1 Million Champhionship, but faces a tough regular s</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215230000 +0200" stop="20261216013000 +0200" channel="ant1plus_fight">
-    <title lang="el">Bellator 213</title>
-    <desc lang="el">December 15, 2018. Featuring Ilima-Lei Macfarlane vs. Valerie Letourneau for Bellator women&apos;s flywei</desc>
-    <category lang="el">FIGHT</category>
   </programme>
   <programme start="20261216013000 +0200" stop="20261216020000 +0200" channel="ant1plus_fight">
     <title lang="el">Immersed - Elayna Black</title>
@@ -4710,924 +4474,134 @@
     <desc lang="el">A collection of the best fights showcasing Brazilian talent in the glory days of Pancrase in Japan.</desc>
     <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261215000100 +0200" stop="20261215001100 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</title>
-    <desc lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</desc>
+  <programme start="20261222000000 +0200" stop="20261222003000 +0200" channel="ant1plus_fight">
+    <title lang="el">Retrospective - Johny Hendricks</title>
+    <desc lang="el">Profiling former UFC welterweight champion Johny Hendricks. Original series featuring combat sports</desc>
     <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261215001100 +0200" stop="20261215001300 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+  <programme start="20261222003000 +0200" stop="20261222010000 +0200" channel="ant1plus_fight">
+    <title lang="el">After The Fight - GLORY 56 Denver</title>
+    <desc lang="el">A behind-the-scenes look at the post-fight aftermath following GLORY 56 Denver.</desc>
     <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261215001300 +0200" stop="20261215002500 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</title>
-    <desc lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</desc>
+  <programme start="20261222010000 +0200" stop="20261222013000 +0200" channel="ant1plus_fight">
+    <title lang="el">Diary: Trey Miguel</title>
+    <desc lang="el">Trey Miguel is on the cusp of becoming the face of a new generation of pro wrestling athletes. See h</desc>
     <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261215002500 +0200" stop="20261215002700 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+  <programme start="20261222013000 +0200" stop="20261222020000 +0200" channel="ant1plus_fight">
+    <title lang="el">Immersed - Order 4: Part 3</title>
+    <desc lang="el">The members of Order 4 face each other at TNA Wrestling&apos;s biggest event of the year Bound for Glory.</desc>
     <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261215002700 +0200" stop="20261215004000 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</title>
-    <desc lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</desc>
+  <programme start="20261222020000 +0200" stop="20261222030000 +0200" channel="ant1plus_fight">
+    <title lang="el">Carjitsu Championship</title>
+    <desc lang="el">Join us for CarJitsu 7 where two competitors, Isaac Spencer and Jonathan Chambers, are in desperate</desc>
     <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261215004000 +0200" stop="20261215004200 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+  <programme start="20261222030000 +0200" stop="20261222050000 +0200" channel="ant1plus_fight">
+    <title lang="el">SlapFIGHT Championship: PLN Friday Night Fights</title>
+    <desc lang="el">July 18, 2025. Showcasing the world&apos;s first underground slap fighting league, presented by PLN.</desc>
     <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261215004200 +0200" stop="20261215005500 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</title>
-    <desc lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</desc>
+  <programme start="20261222050000 +0200" stop="20261222060000 +0200" channel="ant1plus_fight">
+    <title lang="el">PFL Vault</title>
+    <desc lang="el">&quot;The Welterweights and Light Heavyweights open their 2021 Season and points are plentiful. The &quot;&quot;Red</desc>
     <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261215005500 +0200" stop="20261215005700 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+  <programme start="20261222060000 +0200" stop="20261222063000 +0200" channel="ant1plus_fight">
+    <title lang="el">Retrospective - Johny Hendricks</title>
+    <desc lang="el">Profiling former UFC welterweight champion Johny Hendricks. Original series featuring combat sports</desc>
     <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261215005700 +0200" stop="20261215010900 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</title>
-    <desc lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</desc>
+  <programme start="20261222063000 +0200" stop="20261222070000 +0200" channel="ant1plus_fight">
+    <title lang="el">After The Fight - GLORY 56 Denver</title>
+    <desc lang="el">A behind-the-scenes look at the post-fight aftermath following GLORY 56 Denver.</desc>
     <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261215010900 +0200" stop="20261215011100 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+  <programme start="20261222070000 +0200" stop="20261222073000 +0200" channel="ant1plus_fight">
+    <title lang="el">Diary: Trey Miguel</title>
+    <desc lang="el">Trey Miguel is on the cusp of becoming the face of a new generation of pro wrestling athletes. See h</desc>
     <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261215011100 +0200" stop="20261215012100 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</title>
-    <desc lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</desc>
+  <programme start="20261222073000 +0200" stop="20261222080000 +0200" channel="ant1plus_fight">
+    <title lang="el">Immersed - Order 4: Part 3</title>
+    <desc lang="el">The members of Order 4 face each other at TNA Wrestling&apos;s biggest event of the year Bound for Glory.</desc>
     <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261215012100 +0200" stop="20261215012300 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+  <programme start="20261222080000 +0200" stop="20261222090000 +0200" channel="ant1plus_fight">
+    <title lang="el">Fight Network Recharged - Cosmo Alexandre</title>
+    <desc lang="el">FN Recharged presents the best fights from Brazilian martial artist Cosmo Alexandre in the Lion Figh</desc>
     <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261215012300 +0200" stop="20261215013300 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</title>
-    <desc lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</desc>
+  <programme start="20261222090000 +0200" stop="20261222100000 +0200" channel="ant1plus_fight">
+    <title lang="el">Fight Network Recharged - Women of Muay Thai</title>
+    <desc lang="el">Featuring the top women to step foot inside the Lion Fight ring. Watch as Angela Hill, Tiffany Van S</desc>
     <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261215013300 +0200" stop="20261215013500 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+  <programme start="20261222100000 +0200" stop="20261222110000 +0200" channel="ant1plus_fight">
+    <title lang="el">Fight Network Recharged - Nick Chasteen</title>
+    <desc lang="el">A look back at the top fights from American Kickboxer and Muay Thai fighter Nick Chasteen</desc>
     <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261215013500 +0200" stop="20261215014900 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</title>
-    <desc lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</desc>
+  <programme start="20261222110000 +0200" stop="20261222120000 +0200" channel="ant1plus_fight">
+    <title lang="el">Fight Network Recharged - Gaston Bolanos Part 2</title>
+    <desc lang="el">A look back at the best moments from the Muay Thai career of &apos;The Dreamkiller&apos; Gaston Bolanos.</desc>
     <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261215014900 +0200" stop="20261215015100 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+  <programme start="20261222120000 +0200" stop="20261222130000 +0200" channel="ant1plus_fight">
+    <title lang="el">Abu Dhabi Grand Slam Los Angeles 2017 Part 7/8</title>
+    <desc lang="el">Coverage of the 2017 Abu Dhabi Grand Slam from September 2017 in Los Angeles, Calif. Grappling event</desc>
     <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261215015100 +0200" stop="20261215015900 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</title>
-    <desc lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</desc>
+  <programme start="20261222130000 +0200" stop="20261222140000 +0200" channel="ant1plus_fight">
+    <title lang="el">It&apos;s Showtime Special</title>
+    <desc lang="el">The world&apos;s premier kickboxing organization featuring Badr Hari, Melvin Manhoef and Giorgio Petrosya</desc>
     <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261215015900 +0200" stop="20261215020100 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+  <programme start="20261222140000 +0200" stop="20261222150000 +0200" channel="ant1plus_fight">
+    <title lang="el">Fight Network Recharged - Women of Muay Thai</title>
+    <desc lang="el">Featuring the top women to step foot inside the Lion Fight ring. Watch as Angela Hill, Tiffany Van S</desc>
     <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261215020100 +0200" stop="20261215022300 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</title>
-    <desc lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</desc>
+  <programme start="20261222150000 +0200" stop="20261222160000 +0200" channel="ant1plus_fight">
+    <title lang="el">Pancrase in 60 - Best of Brazil</title>
+    <desc lang="el">A collection of the best fights showcasing Brazilian talent in the glory days of Pancrase in Japan.</desc>
     <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261215022300 +0200" stop="20261215022500 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+  <programme start="20261222160000 +0200" stop="20261222170000 +0200" channel="ant1plus_fight">
+    <title lang="el">PFL Vault</title>
+    <desc lang="el">&quot;The Welterweights and Light Heavyweights open their 2021 Season and points are plentiful. The &quot;&quot;Red</desc>
     <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261215022500 +0200" stop="20261215023400 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</title>
-    <desc lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</desc>
+  <programme start="20261222170000 +0200" stop="20261222173000 +0200" channel="ant1plus_fight">
+    <title lang="el">Immersed - Order 4: Part 3</title>
+    <desc lang="el">The members of Order 4 face each other at TNA Wrestling&apos;s biggest event of the year Bound for Glory.</desc>
     <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261215023400 +0200" stop="20261215023600 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+  <programme start="20261222173000 +0200" stop="20261222180000 +0200" channel="ant1plus_fight">
+    <title lang="el">Diary: Trey Miguel</title>
+    <desc lang="el">Trey Miguel is on the cusp of becoming the face of a new generation of pro wrestling athletes. See h</desc>
     <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261215023600 +0200" stop="20261215025800 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</title>
-    <desc lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</desc>
+  <programme start="20261222180000 +0200" stop="20261222190000 +0200" channel="ant1plus_fight">
+    <title lang="el">ISKA 2026: US Open - Part 2/3</title>
+    <desc lang="el">July 3, 2026. Featuring the ISKA World Martial Arts Championship from Orlando, Florida.</desc>
     <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261215025800 +0200" stop="20261215030000 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+  <programme start="20261222190000 +0200" stop="20261222220000 +0200" channel="ant1plus_fight">
+    <title lang="el">Bellator 236</title>
+    <desc lang="el">December 21, 2019. Featuring Ilima-Lei Macfarlane vs. Kate Jackson for Bellator women&apos;s flyweight ti</desc>
     <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261215030000 +0200" stop="20261215030600 +0200" channel="ant1plus_padel">
-    <title lang="el">Alix Collombon - Beyond the glass 1</title>
-    <desc lang="el">Alix Collombon - Beyond the glass 1</desc>
+  <programme start="20261222220000 +0200" stop="20261222230000 +0200" channel="ant1plus_fight">
+    <title lang="el">PFL Vault</title>
+    <desc lang="el">Two monster Heavyweigts take to the SmartCage while BJJ World Champion Antonio Carlos Jr makes his P</desc>
     <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261215030600 +0200" stop="20261215031100 +0200" channel="ant1plus_padel">
-    <title lang="el">Alix Collombon - Beyond the glass 2</title>
-    <desc lang="el">Alix Collombon - Beyond the glass 2</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215031100 +0200" stop="20261215031800 +0200" channel="ant1plus_padel">
-    <title lang="el">Alix Collombon - Beyond the glass 3</title>
-    <desc lang="el">Alix Collombon - Beyond the glass 3</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215031800 +0200" stop="20261215032000 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215032000 +0200" stop="20261215032700 +0200" channel="ant1plus_padel">
-    <title lang="el">Alix Collombon - Beyond the glass Ep.4</title>
-    <desc lang="el">Alix Collombon - Beyond the glass Ep.4</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215032700 +0200" stop="20261215033200 +0200" channel="ant1plus_padel">
-    <title lang="el">Alix Collombon - Beyond the glass 5</title>
-    <desc lang="el">Alix Collombon - Beyond the glass 5</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215033200 +0200" stop="20261215033400 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215033400 +0200" stop="20261215040500 +0200" channel="ant1plus_padel">
-    <title lang="el">Dani Hoyo - Padel in Pakistan</title>
-    <desc lang="el">Dani Hoyo - Padel in Pakistan</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215040500 +0200" stop="20261215040600 +0200" channel="ant1plus_padel">
-    <title lang="el">PADEL TIME</title>
-    <desc lang="el">Filler content</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215040600 +0200" stop="20261215040800 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215040800 +0200" stop="20261215041900 +0200" channel="ant1plus_padel">
-    <title lang="el">Dani Hoyo - Don&apos;t play fancy shots</title>
-    <desc lang="el">Dani Hoyo - Don&apos;t play fancy shots</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215041900 +0200" stop="20261215042100 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215042100 +0200" stop="20261215045800 +0200" channel="ant1plus_padel">
-    <title lang="el">Dani Hoyo - In Malaysia to teach new coaches</title>
-    <desc lang="el">Dani Hoyo - In Malaysia to teach new coaches</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215045800 +0200" stop="20261215050000 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215050000 +0200" stop="20261215051800 +0200" channel="ant1plus_padel">
-    <title lang="el">Dani Hoyo - This is how I built my own Padel Academy</title>
-    <desc lang="el">Dani Hoyo - This is how I built my own Padel Academy</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215051800 +0200" stop="20261215052000 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215052000 +0200" stop="20261215053400 +0200" channel="ant1plus_padel">
-    <title lang="el">Dani Hoyo - Padel World Summit in Barcelona</title>
-    <desc lang="el">Dani Hoyo - Padel World Summit in Barcelona</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215053400 +0200" stop="20261215053600 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215053600 +0200" stop="20261215062700 +0200" channel="ant1plus_padel">
-    <title lang="el">Dani Hoyo - I Went to South Korea to teach</title>
-    <desc lang="el">Dani Hoyo - I Went to South Korea to teach</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215062700 +0200" stop="20261215062900 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215062900 +0200" stop="20261215072400 +0200" channel="ant1plus_padel">
-    <title lang="el">Dani Hoyo - Padel in Japan</title>
-    <desc lang="el">Dani Hoyo - Padel in Japan</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215072400 +0200" stop="20261215072600 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215072600 +0200" stop="20261215073600 +0200" channel="ant1plus_padel">
-    <title lang="el">Pro Padel League Highlights - Playa Del Carmen men&apos;s final</title>
-    <desc lang="el">Pro Padel League Highlights - Playa Del Carmen men&apos;s final</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215073600 +0200" stop="20261215073800 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215073800 +0200" stop="20261215074800 +0200" channel="ant1plus_padel">
-    <title lang="el">Pro Padel League Highlights - Playa Del Carmen women&apos;s final</title>
-    <desc lang="el">Pro Padel League Highlights - Playa Del Carmen women&apos;s final</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215074800 +0200" stop="20261215075000 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215075000 +0200" stop="20261215080000 +0200" channel="ant1plus_padel">
-    <title lang="el">Pro Padel League Highlights - Las Vegas women&apos;s final</title>
-    <desc lang="el">Pro Padel League Highlights - Las Vegas women&apos;s final</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215080000 +0200" stop="20261215080200 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215080200 +0200" stop="20261215081200 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;Pro Padel League Highlights - Las Vegas men&apos;s final &quot;</title>
-    <desc lang="el">&quot;Pro Padel League Highlights - Las Vegas men&apos;s final &quot;</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215081200 +0200" stop="20261215081400 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215081400 +0200" stop="20261215082600 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;Hexagon Cup 2026</title>
-    <desc lang="el">&quot;Hexagon Cup 2026</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215082600 +0200" stop="20261215082800 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215082800 +0200" stop="20261215084200 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;Hexagon Cup 2026</title>
-    <desc lang="el">&quot;Hexagon Cup 2026</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215084200 +0200" stop="20261215084400 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215084400 +0200" stop="20261215085700 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;Hexagon Cup 2026</title>
-    <desc lang="el">&quot;Hexagon Cup 2026</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215085700 +0200" stop="20261215085900 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215085900 +0200" stop="20261215091200 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;Hexagon Cup 2026</title>
-    <desc lang="el">&quot;Hexagon Cup 2026</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215091200 +0200" stop="20261215091400 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215091400 +0200" stop="20261215092800 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;Hexagon Cup 2026</title>
-    <desc lang="el">&quot;Hexagon Cup 2026</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215092800 +0200" stop="20261215093000 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215093000 +0200" stop="20261215093900 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;Hexagon Cup 2026</title>
-    <desc lang="el">&quot;Hexagon Cup 2026</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215093900 +0200" stop="20261215094100 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215094100 +0200" stop="20261215094400 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;Hexagon Cup 2026</title>
-    <desc lang="el">&quot;Hexagon Cup 2026</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215094400 +0200" stop="20261215094600 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215094600 +0200" stop="20261215104400 +0200" channel="ant1plus_padel">
-    <title lang="el">Agustin Tapia : Hacia La Cima</title>
-    <desc lang="el">Agustin Tapia : Hacia La Cima</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215104400 +0200" stop="20261215104600 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215104600 +0200" stop="20261215104800 +0200" channel="ant1plus_padel">
-    <title lang="el">PADEL TIME</title>
-    <desc lang="el">Filler content</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215104800 +0200" stop="20261215105000 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215105000 +0200" stop="20261215112700 +0200" channel="ant1plus_padel">
-    <title lang="el">Padelable - Why Belasteguín Was My Toughest Opponent</title>
-    <desc lang="el">Padelable - Why Belasteguin Was My Toughest Opponent</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215112700 +0200" stop="20261215112900 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215112900 +0200" stop="20261215120900 +0200" channel="ant1plus_padel">
-    <title lang="el">Padelable - Playing For A Spot In The World Cup Qualification In Madrid</title>
-    <desc lang="el">Padelable - Playing For A Spot In The World Cup Qualification In Madrid</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215120900 +0200" stop="20261215121100 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215121100 +0200" stop="20261215122300 +0200" channel="ant1plus_padel">
-    <title lang="el">Defending - Mauri Andrini</title>
-    <desc lang="el">Defending - Mauri Andrini</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215122300 +0200" stop="20261215122600 +0200" channel="ant1plus_padel">
-    <title lang="el">After Chiquita Shot - Mauri Andrini</title>
-    <desc lang="el">After Chiquita Shot - Mauri Andrini</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215122600 +0200" stop="20261215122800 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215122800 +0200" stop="20261215123200 +0200" channel="ant1plus_padel">
-    <title lang="el">Preparation for back wall - Mauri Andrini</title>
-    <desc lang="el">Preparation for back wall - Mauri Andrini</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215123200 +0200" stop="20261215123600 +0200" channel="ant1plus_padel">
-    <title lang="el">Paralell smash - Mauri Andrini</title>
-    <desc lang="el">Paralell smash - Mauri Andrini</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215123600 +0200" stop="20261215124000 +0200" channel="ant1plus_padel">
-    <title lang="el">The Fence - Mauri Andrini</title>
-    <desc lang="el">The Fence - Mauri Andrini</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215124000 +0200" stop="20261215124200 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215124200 +0200" stop="20261215125200 +0200" channel="ant1plus_padel">
-    <title lang="el">Smash - Mauri Andrini</title>
-    <desc lang="el">Smash - Mauri Andrini</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215125200 +0200" stop="20261215125500 +0200" channel="ant1plus_padel">
-    <title lang="el">Fake smash - Mauri Andrini</title>
-    <desc lang="el">Fake smash - Mauri Andrini</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215125500 +0200" stop="20261215125700 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215125700 +0200" stop="20261215131100 +0200" channel="ant1plus_padel">
-    <title lang="el">Smash Par 3 - Mauri Andrini</title>
-    <desc lang="el">Smash Par 3 - Mauri Andrini</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215131100 +0200" stop="20261215131300 +0200" channel="ant1plus_padel">
-    <title lang="el">Volley to Volley - Mauri Andrini</title>
-    <desc lang="el">Volley to Volley - Mauri Andrini</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215131300 +0200" stop="20261215131500 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215131500 +0200" stop="20261215132000 +0200" channel="ant1plus_padel">
-    <title lang="el">Tips for the Lobs - Mauri Andrini</title>
-    <desc lang="el">Tips for the Lobs - Mauri Andrini</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215132000 +0200" stop="20261215132400 +0200" channel="ant1plus_padel">
-    <title lang="el">The net - Mauri Andrini</title>
-    <desc lang="el">The net - Mauri Andrini</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215132400 +0200" stop="20261215132800 +0200" channel="ant1plus_padel">
-    <title lang="el">Bandeja : Preparation and Execution - Agustin Gutierrez</title>
-    <desc lang="el">Bandeja : Preparation and Execution - Agustin Gutierrez</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215132800 +0200" stop="20261215133000 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215133000 +0200" stop="20261215134100 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</title>
-    <desc lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215134100 +0200" stop="20261215134300 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215134300 +0200" stop="20261215135400 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</title>
-    <desc lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215135400 +0200" stop="20261215135600 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215135600 +0200" stop="20261215140600 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</title>
-    <desc lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215140600 +0200" stop="20261215140800 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215140800 +0200" stop="20261215142000 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</title>
-    <desc lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215142000 +0200" stop="20261215142200 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215142200 +0200" stop="20261215143500 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</title>
-    <desc lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215143500 +0200" stop="20261215143700 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215143700 +0200" stop="20261215145000 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</title>
-    <desc lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215145000 +0200" stop="20261215145200 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215145200 +0200" stop="20261215150300 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</title>
-    <desc lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215150300 +0200" stop="20261215150500 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215150500 +0200" stop="20261215151600 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</title>
-    <desc lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215151600 +0200" stop="20261215151800 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215151800 +0200" stop="20261215152800 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</title>
-    <desc lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215152800 +0200" stop="20261215153000 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215153000 +0200" stop="20261215154400 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</title>
-    <desc lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215154400 +0200" stop="20261215154600 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215154600 +0200" stop="20261215155400 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</title>
-    <desc lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215155400 +0200" stop="20261215155600 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215155600 +0200" stop="20261215161800 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</title>
-    <desc lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215161800 +0200" stop="20261215162000 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215162000 +0200" stop="20261215162800 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</title>
-    <desc lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215162800 +0200" stop="20261215163000 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215163000 +0200" stop="20261215165200 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</title>
-    <desc lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215165200 +0200" stop="20261215165400 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215165400 +0200" stop="20261215172100 +0200" channel="ant1plus_padel">
-    <title lang="el">Martin Di Nenno - Farewell with Tello at the Premier Padel in Malaga</title>
-    <desc lang="el">Martin Di Nenno - Farewell with Tello at the Premier Padel in Malaga</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215172100 +0200" stop="20261215172300 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215172300 +0200" stop="20261215174800 +0200" channel="ant1plus_padel">
-    <title lang="el">Martin Di Nenno - P1 Tarragona Premier Padel</title>
-    <desc lang="el">Martin Di Nenno - P1 Tarragona Premier Padel</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215174800 +0200" stop="20261215175000 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215175000 +0200" stop="20261215175600 +0200" channel="ant1plus_padel">
-    <title lang="el">Martin Di Nenno - Injury at the Rome Major Premier Padel</title>
-    <desc lang="el">Martin Di Nenno - Injury at the Rome Major Premier Padel</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215175600 +0200" stop="20261215175800 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215175800 +0200" stop="20261215181300 +0200" channel="ant1plus_padel">
-    <title lang="el">Semi-final Swedish Open 2022 - Lebron - Galan vs Garrido - Campagnolo</title>
-    <desc lang="el">Semi-final Swedish Open 2022 - Lebron - Galan vs Garrido - Campagnolo</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215181300 +0200" stop="20261215181500 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215181500 +0200" stop="20261215183900 +0200" channel="ant1plus_padel">
-    <title lang="el">Semi-final Swedish Open 2022 - Coello - Belasteguin vs Navarro - Di Nenno</title>
-    <desc lang="el">Semi-final Swedish Open 2022 - Coello - Belasteguin vs Navarro - Di Nenno</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215183900 +0200" stop="20261215184100 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215184100 +0200" stop="20261215184500 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;WPT Swedish Open - Final - Lebron-Galan/Paquito-Di Nenno</title>
-    <desc lang="el">&quot;WPT Swedish Open - Final - Lebron-Galan/Paquito-Di Nenno</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215184500 +0200" stop="20261215185500 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;WPT Swedish Open - Final - Lebron-Galan/Paquito-Di Nenno</title>
-    <desc lang="el">&quot;WPT Swedish Open - Final - Lebron-Galan/Paquito-Di Nenno</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215185500 +0200" stop="20261215185700 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215185700 +0200" stop="20261215190400 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;WPT Swedish Open - Final - Lebron-Galan/Paquito-Di Nenno</title>
-    <desc lang="el">&quot;WPT Swedish Open - Final - Lebron-Galan/Paquito-Di Nenno</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215190400 +0200" stop="20261215191200 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;WPT Swedish Open - Final - Lebron-Galan/Paquito-Di Nenno</title>
-    <desc lang="el">&quot;WPT Swedish Open - Final - Lebron-Galan/Paquito-Di Nenno</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215191200 +0200" stop="20261215191400 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215191400 +0200" stop="20261215192600 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;WPT Swedish Open - Final - Lebron-Galan/Paquito-Di Nenno</title>
-    <desc lang="el">&quot;WPT Swedish Open - Final - Lebron-Galan/Paquito-Di Nenno</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215192600 +0200" stop="20261215192800 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215192800 +0200" stop="20261215193800 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;WPT Swedish Open - Final - Lebron-Galan/Paquito-Di Nenno</title>
-    <desc lang="el">&quot;WPT Swedish Open - Final - Lebron-Galan/Paquito-Di Nenno</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215193800 +0200" stop="20261215194000 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215194000 +0200" stop="20261215195400 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;WPT Swedish Open - Final - Lebron-Galan/Paquito-Di Nenno</title>
-    <desc lang="el">&quot;WPT Swedish Open - Final - Lebron-Galan/Paquito-Di Nenno</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215195400 +0200" stop="20261215195600 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215195600 +0200" stop="20261215200700 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;WPT Swedish Open - Final - Lebron-Galan/Paquito-Di Nenno</title>
-    <desc lang="el">&quot;WPT Swedish Open - Final - Lebron-Galan/Paquito-Di Nenno</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215200700 +0200" stop="20261215200900 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215200900 +0200" stop="20261215201600 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;WPT Swedish Open - Final - Lebron-Galan/Paquito-Di Nenno</title>
-    <desc lang="el">&quot;WPT Swedish Open - Final - Lebron-Galan/Paquito-Di Nenno</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215201600 +0200" stop="20261215202100 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;WPT Swedish Open - Final - Lebron-Galan/Paquito-Di Nenno</title>
-    <desc lang="el">&quot;WPT Swedish Open - Final - Lebron-Galan/Paquito-Di Nenno</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215202100 +0200" stop="20261215202300 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215202300 +0200" stop="20261215202700 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;WPT Swedish Open - Final - Lebron-Galan/Paquito-Di Nenno</title>
-    <desc lang="el">&quot;WPT Swedish Open - Final - Lebron-Galan/Paquito-Di Nenno</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215202700 +0200" stop="20261215203900 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;WPT Swedish Open - Final - Lebron-Galan/Paquito-Di Nenno</title>
-    <desc lang="el">&quot;WPT Swedish Open - Final - Lebron-Galan/Paquito-Di Nenno</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215203900 +0200" stop="20261215204100 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215204100 +0200" stop="20261215204800 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;WPT Swedish Open - Final - Lebron-Galan/Paquito-Di Nenno</title>
-    <desc lang="el">&quot;WPT Swedish Open - Final - Lebron-Galan/Paquito-Di Nenno</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215204800 +0200" stop="20261215205600 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;WPT Swedish Open - Final - Lebron-Galan/Paquito-Di Nenno</title>
-    <desc lang="el">&quot;WPT Swedish Open - Final - Lebron-Galan/Paquito-Di Nenno</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215205600 +0200" stop="20261215205800 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215205800 +0200" stop="20261215211400 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;PPL FINALS D3 - MIAMI v FLOWRIDA</title>
-    <desc lang="el">&quot;PPL FINALS D3 - MIAMI v FLOWRIDA</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215211400 +0200" stop="20261215211600 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215211600 +0200" stop="20261215212600 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;PPL FINALS D3 - MIAMI v FLOWRIDA</title>
-    <desc lang="el">&quot;PPL FINALS D3 - MIAMI v FLOWRIDA</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215212600 +0200" stop="20261215212800 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215212800 +0200" stop="20261215214100 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;PPL FINALS D3 - MIAMI v FLOWRIDA</title>
-    <desc lang="el">&quot;PPL FINALS D3 - MIAMI v FLOWRIDA</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215214100 +0200" stop="20261215214300 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215214300 +0200" stop="20261215215900 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;PPL FINALS D3 - MIAMI v FLOWRIDA</title>
-    <desc lang="el">&quot;PPL FINALS D3 - MIAMI v FLOWRIDA</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215215900 +0200" stop="20261215220100 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215220100 +0200" stop="20261215221600 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;PPL FINALS D3 - MIAMI v FLOWRIDA</title>
-    <desc lang="el">&quot;PPL FINALS D3 - MIAMI v FLOWRIDA</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215221600 +0200" stop="20261215221800 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215221800 +0200" stop="20261215222700 +0200" channel="ant1plus_padel">
-    <title lang="el">&quot;PPL FINALS D3 - MIAMI v FLOWRIDA</title>
-    <desc lang="el">&quot;PPL FINALS D3 - MIAMI v FLOWRIDA</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215222700 +0200" stop="20261215222900 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215222900 +0200" stop="20261215223600 +0200" channel="ant1plus_padel">
-    <title lang="el">5 ways to beat your rival - Rodrigo Ovide</title>
-    <desc lang="el">5 ways to beat your rival - Rodrigo Ovide</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215223600 +0200" stop="20261215223800 +0200" channel="ant1plus_padel">
-    <title lang="el">Smash a la reja - Rodrigo Ovide</title>
-    <desc lang="el">Smash a la reja - Rodrigo Ovide</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215223800 +0200" stop="20261215224200 +0200" channel="ant1plus_padel">
-    <title lang="el">Defend the fence</title>
-    <desc lang="el">Defend the fence</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215224200 +0200" stop="20261215224400 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215224400 +0200" stop="20261215224700 +0200" channel="ant1plus_padel">
-    <title lang="el">Be decisive in points - Rodrigo Ovide</title>
-    <desc lang="el">Be decisive in points - Rodrigo Ovide</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215224700 +0200" stop="20261215225200 +0200" channel="ant1plus_padel">
-    <title lang="el">Cover the pista en equipo - Rodrigo Ovide</title>
-    <desc lang="el">Cover the pista en equipo - Rodrigo Ovide</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215225200 +0200" stop="20261215225600 +0200" channel="ant1plus_padel">
-    <title lang="el">Best Dejadas - Rodrigo Ovide</title>
-    <desc lang="el">Best Dejadas - Rodrigo Ovide</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215225600 +0200" stop="20261215225800 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215225800 +0200" stop="20261215231000 +0200" channel="ant1plus_padel">
-    <title lang="el">Inside Italy Major - Rodrigo Ovide</title>
-    <desc lang="el">Inside Italy Major - Rodrigo Ovide</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215231000 +0200" stop="20261215231300 +0200" channel="ant1plus_padel">
-    <title lang="el">Smash Par 4 - Rodrigo Ovide</title>
-    <desc lang="el">Smash Par 4 - Rodrigo Ovide</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215231300 +0200" stop="20261215231600 +0200" channel="ant1plus_padel">
-    <title lang="el">Dominate the Attack - Rodrigo Ovide</title>
-    <desc lang="el">Dominate the Attack - Rodrigo Ovide</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215231600 +0200" stop="20261215231800 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215231800 +0200" stop="20261215232100 +0200" channel="ant1plus_padel">
-    <title lang="el">Error in defense - Rodrigo Ovide</title>
-    <desc lang="el">Error in defense - Rodrigo Ovide</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215232100 +0200" stop="20261215232600 +0200" channel="ant1plus_padel">
-    <title lang="el">Defensive position - Rodrigo Ovide</title>
-    <desc lang="el">Defensive position - Rodrigo Ovide</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215232600 +0200" stop="20261215233100 +0200" channel="ant1plus_padel">
-    <title lang="el">Lob - Rodrigo Ovide</title>
-    <desc lang="el">Lob - Rodrigo Ovide</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215233100 +0200" stop="20261215233500 +0200" channel="ant1plus_padel">
-    <title lang="el">La bandeja - Rodrigo Ovide</title>
-    <desc lang="el">La bandeja - Rodrigo Ovide</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215233500 +0200" stop="20261215233700 +0200" channel="ant1plus_padel">
-    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
-    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
-    <category lang="el">FIGHT</category>
-  </programme>
-  <programme start="20261215233700 +0200" stop="20261216000100 +0200" channel="ant1plus_padel">
-    <title lang="el">Martin Di Nenno - First semi-final with Tello</title>
-    <desc lang="el">Martin Di Nenno - First semi-final with Tello</desc>
+  <programme start="20261222230000 +0200" stop="20261223010000 +0200" channel="ant1plus_fight">
+    <title lang="el">Bellator 237</title>
+    <desc lang="el">&quot;December 28, 2019. Featuring Fedor Emelianenko vs. Quinton &quot;&quot;Rampage&quot;&quot; Jackson in the main event, p</desc>
     <category lang="el">FIGHT</category>
   </programme>
   <programme start="20261216000100 +0200" stop="20261216000300 +0200" channel="ant1plus_padel">
@@ -11425,36 +10399,985 @@
     <desc lang="el">Dani Hoyo - Padel needs strategy</desc>
     <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261215214500 +0200" stop="20261215234500 +0200" channel="sportfm_tv1">
-    <title lang="el">Oλυμπιακός - ΠΑΟΚ</title>
-    <desc lang="el">GBL MD10</desc>
+  <programme start="20261222000200 +0200" stop="20261222000400 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261215234500 +0200" stop="20261216020000 +0200" channel="sportfm_tv1">
-    <title lang="el">THE BALL BOYS (LIVE)</title>
+  <programme start="20261222000400 +0200" stop="20261222001700 +0200" channel="ant1plus_padel">
+    <title lang="el">Dani Hoyo - Padel World Summit in Barcelona</title>
+    <desc lang="el">Dani Hoyo - Padel World Summit in Barcelona</desc>
+    <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261216020000 +0200" stop="20261216040000 +0200" channel="sportfm_tv1">
-    <title lang="el">ΑΕΚ - Αστέρας Aktor</title>
-    <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
+  <programme start="20261222001700 +0200" stop="20261222001900 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261216040000 +0200" stop="20261216060000 +0200" channel="sportfm_tv1">
-    <title lang="el">Ηρακλής - Άρης</title>
-    <desc lang="el">Super League MD14</desc>
+  <programme start="20261222001900 +0200" stop="20261222003100 +0200" channel="ant1plus_padel">
+    <title lang="el">Dani Hoyo - Don&apos;t play fancy shots</title>
+    <desc lang="el">Dani Hoyo - Don&apos;t play fancy shots</desc>
+    <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261216060000 +0200" stop="20261216080000 +0200" channel="sportfm_tv1">
-    <title lang="el">Καρδίτσα Ιαπωνική - Μαρούσι</title>
-    <desc lang="el">GBL MD10</desc>
+  <programme start="20261222003100 +0200" stop="20261222003300 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261216080000 +0200" stop="20261216100000 +0200" channel="sportfm_tv1">
-    <title lang="el">Ατρόμητος - Νέστος Χρυσούπολης</title>
-    <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
+  <programme start="20261222003300 +0200" stop="20261222004600 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Semi-final - Stupaczuk - Sanz / Esbri - Joffre</title>
+    <desc lang="el">&quot;FIP Lyon Semi-final - Stupaczuk - Sanz / Esbri - Joffre</desc>
+    <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261216100000 +0200" stop="20261216120000 +0200" channel="sportfm_tv1">
-    <title lang="el">Παναθηναϊκός - Άρης</title>
-    <desc lang="el">Super League MD13</desc>
+  <programme start="20261222004600 +0200" stop="20261222004800 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261216120000 +0200" stop="20261216140000 +0200" channel="sportfm_tv1">
-    <title lang="el">ΟΦΗ - Βόλος</title>
-    <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
+  <programme start="20261222004800 +0200" stop="20261222010100 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Semi-final - Stupaczuk - Sanz / Esbri - Joffre</title>
+    <desc lang="el">&quot;FIP Lyon Semi-final - Stupaczuk - Sanz / Esbri - Joffre</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222010100 +0200" stop="20261222010300 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222010300 +0200" stop="20261222011800 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Semi-final - Stupaczuk - Sanz / Esbri - Joffre</title>
+    <desc lang="el">&quot;FIP Lyon Semi-final - Stupaczuk - Sanz / Esbri - Joffre</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222011800 +0200" stop="20261222012000 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222012000 +0200" stop="20261222014200 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Semi-final - Stupaczuk - Sanz / Esbri - Joffre</title>
+    <desc lang="el">&quot;FIP Lyon Semi-final - Stupaczuk - Sanz / Esbri - Joffre</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222014200 +0200" stop="20261222014400 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222014400 +0200" stop="20261222020100 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Semi-final - Stupaczuk - Sanz / Esbri - Joffre</title>
+    <desc lang="el">&quot;FIP Lyon Semi-final - Stupaczuk - Sanz / Esbri - Joffre</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222020100 +0200" stop="20261222020300 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222020300 +0200" stop="20261222022400 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Semi-final - Stupaczuk - Sanz / Esbri - Joffre</title>
+    <desc lang="el">&quot;FIP Lyon Semi-final - Stupaczuk - Sanz / Esbri - Joffre</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222022400 +0200" stop="20261222022600 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222022600 +0200" stop="20261222023900 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Semi-final - Stupaczuk - Sanz / Esbri - Joffre</title>
+    <desc lang="el">&quot;FIP Lyon Semi-final - Stupaczuk - Sanz / Esbri - Joffre</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222023900 +0200" stop="20261222024100 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222024100 +0200" stop="20261222025400 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Semi-final - Stupaczuk - Sanz / Esbri - Joffre</title>
+    <desc lang="el">&quot;FIP Lyon Semi-final - Stupaczuk - Sanz / Esbri - Joffre</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222025400 +0200" stop="20261222025600 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222025600 +0200" stop="20261222031200 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Semi-final - Gonzalez - Campagnolo / Leal - Guerrero</title>
+    <desc lang="el">&quot;FIP Lyon Semi-final - Gonzalez - Campagnolo / Leal - Guerrero</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222031200 +0200" stop="20261222031400 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222031400 +0200" stop="20261222032500 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Semi-final - Gonzalez - Campagnolo / Leal - Guerrero</title>
+    <desc lang="el">&quot;FIP Lyon Semi-final - Gonzalez - Campagnolo / Leal - Guerrero</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222032500 +0200" stop="20261222032700 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222032700 +0200" stop="20261222034100 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Semi-final - Gonzalez - Campagnolo / Leal - Guerrero</title>
+    <desc lang="el">&quot;FIP Lyon Semi-final - Gonzalez - Campagnolo / Leal - Guerrero</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222034100 +0200" stop="20261222034300 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222034300 +0200" stop="20261222040200 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Semi-final - Gonzalez - Campagnolo / Leal - Guerrero</title>
+    <desc lang="el">&quot;FIP Lyon Semi-final - Gonzalez - Campagnolo / Leal - Guerrero</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222040200 +0200" stop="20261222040400 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222040400 +0200" stop="20261222041700 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Semi-final - Gonzalez - Campagnolo / Leal - Guerrero</title>
+    <desc lang="el">&quot;FIP Lyon Semi-final - Gonzalez - Campagnolo / Leal - Guerrero</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222041700 +0200" stop="20261222041900 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222041900 +0200" stop="20261222043400 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Semi-final - Gonzalez - Campagnolo / Leal - Guerrero</title>
+    <desc lang="el">&quot;FIP Lyon Semi-final - Gonzalez - Campagnolo / Leal - Guerrero</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222043400 +0200" stop="20261222043600 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222043600 +0200" stop="20261222045100 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Semi-final - Gonzalez - Campagnolo / Leal - Guerrero</title>
+    <desc lang="el">&quot;FIP Lyon Semi-final - Gonzalez - Campagnolo / Leal - Guerrero</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222045100 +0200" stop="20261222045300 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222045300 +0200" stop="20261222051000 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Semi-final - Gonzalez - Campagnolo / Leal - Guerrero</title>
+    <desc lang="el">&quot;FIP Lyon Semi-final - Gonzalez - Campagnolo / Leal - Guerrero</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222051000 +0200" stop="20261222051200 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222051200 +0200" stop="20261222061000 +0200" channel="ant1plus_padel">
+    <title lang="el">Agustin Tapia : Hacia La Cima</title>
+    <desc lang="el">Agustin Tapia : Hacia La Cima</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222061000 +0200" stop="20261222061200 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222061200 +0200" stop="20261222062700 +0200" channel="ant1plus_padel">
+    <title lang="el">Semi-final Swedish Open 2022 - Lebron - Galan vs Garrido - Campagnolo</title>
+    <desc lang="el">Semi-final Swedish Open 2022 - Lebron - Galan vs Garrido - Campagnolo</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222062700 +0200" stop="20261222062900 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222062900 +0200" stop="20261222065400 +0200" channel="ant1plus_padel">
+    <title lang="el">Semi-final Swedish Open 2022 - Coello - Belasteguin vs Navarro - Di Nenno</title>
+    <desc lang="el">Semi-final Swedish Open 2022 - Coello - Belasteguin vs Navarro - Di Nenno</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222065400 +0200" stop="20261222065600 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222065600 +0200" stop="20261222072100 +0200" channel="ant1plus_padel">
+    <title lang="el">Final Swedish Open 2022 - Lebron - Galan vs Navarro - Di Nenno</title>
+    <desc lang="el">Final Swedish Open 2022 - Lebron - Galan vs Navarro - Di Nenno</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222072100 +0200" stop="20261222072300 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222072300 +0200" stop="20261222073700 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Final - Leal - Guerrero / Stupaczuk - Sanz</title>
+    <desc lang="el">&quot;FIP Lyon Final - Leal - Guerrero / Stupaczuk - Sanz</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222073700 +0200" stop="20261222073900 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222073900 +0200" stop="20261222075400 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Final - Leal - Guerrero / Stupaczuk - Sanz</title>
+    <desc lang="el">&quot;FIP Lyon Final - Leal - Guerrero / Stupaczuk - Sanz</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222075400 +0200" stop="20261222075600 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222075600 +0200" stop="20261222081100 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Final - Leal - Guerrero / Stupaczuk - Sanz</title>
+    <desc lang="el">&quot;FIP Lyon Final - Leal - Guerrero / Stupaczuk - Sanz</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222081100 +0200" stop="20261222081300 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222081300 +0200" stop="20261222083100 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Final - Leal - Guerrero / Stupaczuk - Sanz</title>
+    <desc lang="el">&quot;FIP Lyon Final - Leal - Guerrero / Stupaczuk - Sanz</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222083100 +0200" stop="20261222083300 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222083300 +0200" stop="20261222084700 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Final - Leal - Guerrero / Stupaczuk - Sanz</title>
+    <desc lang="el">&quot;FIP Lyon Final - Leal - Guerrero / Stupaczuk - Sanz</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222084700 +0200" stop="20261222084900 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222084900 +0200" stop="20261222090200 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Final - Leal - Guerrero / Stupaczuk - Sanz</title>
+    <desc lang="el">&quot;FIP Lyon Final - Leal - Guerrero / Stupaczuk - Sanz</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222090200 +0200" stop="20261222090400 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222090400 +0200" stop="20261222091700 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Final - Leal - Guerrero / Stupaczuk - Sanz</title>
+    <desc lang="el">&quot;FIP Lyon Final - Leal - Guerrero / Stupaczuk - Sanz</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222091700 +0200" stop="20261222091900 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222091900 +0200" stop="20261222093000 +0200" channel="ant1plus_padel">
+    <title lang="el">Pro Padel League Highlights - Playa Del Carmen women&apos;s final</title>
+    <desc lang="el">Pro Padel League Highlights - Playa Del Carmen women&apos;s final</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222093000 +0200" stop="20261222093200 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222093200 +0200" stop="20261222094200 +0200" channel="ant1plus_padel">
+    <title lang="el">Pro Padel League Highlights - Playa Del Carmen men&apos;s final</title>
+    <desc lang="el">Pro Padel League Highlights - Playa Del Carmen men&apos;s final</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222094200 +0200" stop="20261222094400 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222094400 +0200" stop="20261222095300 +0200" channel="ant1plus_padel">
+    <title lang="el">Pro Padel League Highlights - Las Vegas women&apos;s final</title>
+    <desc lang="el">Pro Padel League Highlights - Las Vegas women&apos;s final</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222095300 +0200" stop="20261222095500 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222095500 +0200" stop="20261222100500 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;Pro Padel League Highlights - Las Vegas men&apos;s final &quot;</title>
+    <desc lang="el">&quot;Pro Padel League Highlights - Las Vegas men&apos;s final &quot;</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222100500 +0200" stop="20261222100700 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222100700 +0200" stop="20261222101200 +0200" channel="ant1plus_padel">
+    <title lang="el">Alix Collombon - Beyond the glass 1</title>
+    <desc lang="el">Alix Collombon - Beyond the glass 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222101200 +0200" stop="20261222101800 +0200" channel="ant1plus_padel">
+    <title lang="el">Alix Collombon - Beyond the glass 2</title>
+    <desc lang="el">Alix Collombon - Beyond the glass 2</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222101800 +0200" stop="20261222102500 +0200" channel="ant1plus_padel">
+    <title lang="el">Alix Collombon - Beyond the glass 3</title>
+    <desc lang="el">Alix Collombon - Beyond the glass 3</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222102500 +0200" stop="20261222102700 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222102700 +0200" stop="20261222103400 +0200" channel="ant1plus_padel">
+    <title lang="el">Alix Collombon - Beyond the glass Ep.4</title>
+    <desc lang="el">Alix Collombon - Beyond the glass Ep.4</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222103400 +0200" stop="20261222103900 +0200" channel="ant1plus_padel">
+    <title lang="el">Alix Collombon - Beyond the glass 5</title>
+    <desc lang="el">Alix Collombon - Beyond the glass 5</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222103900 +0200" stop="20261222104100 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222104100 +0200" stop="20261222105300 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Semi-final - Caldera- Goenaga / Collombon - Sharifova</title>
+    <desc lang="el">&quot;FIP Lyon Semi-final - Caldera- Goenaga / Collombon - Sharifova</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222105300 +0200" stop="20261222105500 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222105500 +0200" stop="20261222110800 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Semi-final - Caldera- Goenaga / Collombon - Sharifova</title>
+    <desc lang="el">&quot;FIP Lyon Semi-final - Caldera- Goenaga / Collombon - Sharifova</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222110800 +0200" stop="20261222111000 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222111000 +0200" stop="20261222112200 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Semi-final - Caldera- Goenaga / Collombon - Sharifova</title>
+    <desc lang="el">&quot;FIP Lyon Semi-final - Caldera- Goenaga / Collombon - Sharifova</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222112200 +0200" stop="20261222112400 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222112400 +0200" stop="20261222114200 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Semi-final - Caldera- Goenaga / Collombon - Sharifova</title>
+    <desc lang="el">&quot;FIP Lyon Semi-final - Caldera- Goenaga / Collombon - Sharifova</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222114200 +0200" stop="20261222114400 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222114400 +0200" stop="20261222115600 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Semi-final - Caldera- Goenaga / Collombon - Sharifova</title>
+    <desc lang="el">&quot;FIP Lyon Semi-final - Caldera- Goenaga / Collombon - Sharifova</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222115600 +0200" stop="20261222115800 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222115800 +0200" stop="20261222121200 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Semi-final - Caldera- Goenaga / Collombon - Sharifova</title>
+    <desc lang="el">&quot;FIP Lyon Semi-final - Caldera- Goenaga / Collombon - Sharifova</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222121200 +0200" stop="20261222121400 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222121400 +0200" stop="20261222121600 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Semi-final - Caldera- Goenaga / Collombon - Sharifova</title>
+    <desc lang="el">&quot;FIP Lyon Semi-final - Caldera- Goenaga / Collombon - Sharifova</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222121600 +0200" stop="20261222121800 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222121800 +0200" stop="20261222122100 +0200" channel="ant1plus_padel">
+    <title lang="el">Improve Precision - Rodrigo Ovide</title>
+    <desc lang="el">Improve Precision - Rodrigo Ovide</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222122100 +0200" stop="20261222122400 +0200" channel="ant1plus_padel">
+    <title lang="el">Serving tips - Rodrigo Ovide</title>
+    <desc lang="el">Serving tips - Rodrigo Ovide</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222122400 +0200" stop="20261222122600 +0200" channel="ant1plus_padel">
+    <title lang="el">PADEL TIME</title>
+    <desc lang="el">Filler content</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222122600 +0200" stop="20261222122900 +0200" channel="ant1plus_padel">
+    <title lang="el">Choose the lob - Rodrigo Ovide</title>
+    <desc lang="el">Choose the lob - Rodrigo Ovide</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222122900 +0200" stop="20261222123100 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222123100 +0200" stop="20261222124500 +0200" channel="ant1plus_padel">
+    <title lang="el">Inside Premier Padel with Rodrigo Ovide</title>
+    <desc lang="el">Inside Premier Padel with Rodrigo Ovide</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222124500 +0200" stop="20261222124700 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222124700 +0200" stop="20261222125000 +0200" channel="ant1plus_padel">
+    <title lang="el">Tactic - Rodrigo Ovide</title>
+    <desc lang="el">Tactic - Rodrigo Ovide</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222125000 +0200" stop="20261222125300 +0200" channel="ant1plus_padel">
+    <title lang="el">Open angles in defense - Rodrigo Ovide</title>
+    <desc lang="el">Open angles in defense - Rodrigo Ovide</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222125300 +0200" stop="20261222125700 +0200" channel="ant1plus_padel">
+    <title lang="el">You&apos;re too much in this area - Rodrigo Ovide</title>
+    <desc lang="el">You&apos;re too much in this area - Rodrigo Ovide</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222125700 +0200" stop="20261222130100 +0200" channel="ant1plus_padel">
+    <title lang="el">Best Dejadas - Rodrigo Ovide</title>
+    <desc lang="el">Best Dejadas - Rodrigo Ovide</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222130100 +0200" stop="20261222130300 +0200" channel="ant1plus_padel">
+    <title lang="el">PADEL TIME</title>
+    <desc lang="el">Filler content</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222130300 +0200" stop="20261222130500 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222130500 +0200" stop="20261222130800 +0200" channel="ant1plus_padel">
+    <title lang="el">PADEL TIME</title>
+    <desc lang="el">Filler content</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222130800 +0200" stop="20261222131100 +0200" channel="ant1plus_padel">
+    <title lang="el">Easy Padel - Rodrigo Ovide</title>
+    <desc lang="el">Easy Padel - Rodrigo Ovide</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222131100 +0200" stop="20261222131300 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;Juan AND Paco</title>
+    <desc lang="el">&quot;Juan &amp; Paco</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222131300 +0200" stop="20261222131900 +0200" channel="ant1plus_padel">
+    <title lang="el">Tactic - Rodrigo Ovide</title>
+    <desc lang="el">Tactic - Rodrigo Ovide</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222131900 +0200" stop="20261222132200 +0200" channel="ant1plus_padel">
+    <title lang="el">AVOID THIS WAY - Rodrigo Ovide</title>
+    <desc lang="el">AVOID THIS WAY - Rodrigo Ovide</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222132200 +0200" stop="20261222132300 +0200" channel="ant1plus_padel">
+    <title lang="el">PADEL TIME</title>
+    <desc lang="el">Filler content</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222132300 +0200" stop="20261222132500 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222132500 +0200" stop="20261222142000 +0200" channel="ant1plus_padel">
+    <title lang="el">Hexagon Cup Highlight 2026</title>
+    <desc lang="el">Hexagon Cup Highlight 2026</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222142000 +0200" stop="20261222142200 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222142200 +0200" stop="20261222143500 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;BULLPADELSHOW 2025 Day 1</title>
+    <desc lang="el">&quot;BULLPADELSHOW 2025 Day 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222143500 +0200" stop="20261222143700 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222143700 +0200" stop="20261222144700 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;BULLPADELSHOW 2025 Day 1</title>
+    <desc lang="el">&quot;BULLPADELSHOW 2025 Day 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222144700 +0200" stop="20261222144900 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222144900 +0200" stop="20261222145900 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;BULLPADELSHOW 2025 Day 1</title>
+    <desc lang="el">&quot;BULLPADELSHOW 2025 Day 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222145900 +0200" stop="20261222150100 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222150100 +0200" stop="20261222151500 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;BULLPADELSHOW 2025 Day 1</title>
+    <desc lang="el">&quot;BULLPADELSHOW 2025 Day 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222151500 +0200" stop="20261222151700 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222151700 +0200" stop="20261222152900 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;BULLPADELSHOW 2025 Day 1</title>
+    <desc lang="el">&quot;BULLPADELSHOW 2025 Day 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222152900 +0200" stop="20261222153100 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222153100 +0200" stop="20261222153700 +0200" channel="ant1plus_padel">
+    <title lang="el">Highlight Bullpadel Show 06 2026</title>
+    <desc lang="el">Highlight Bullpadel Show 06 2026</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222153700 +0200" stop="20261222153900 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222153900 +0200" stop="20261222154900 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;Hexagon Cup 2026</title>
+    <desc lang="el">&quot;Hexagon Cup 2026</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222154900 +0200" stop="20261222155100 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222155100 +0200" stop="20261222160400 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;Hexagon Cup 2026</title>
+    <desc lang="el">&quot;Hexagon Cup 2026</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222160400 +0200" stop="20261222160600 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222160600 +0200" stop="20261222161800 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;Hexagon Cup 2026</title>
+    <desc lang="el">&quot;Hexagon Cup 2026</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222161800 +0200" stop="20261222162000 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222162000 +0200" stop="20261222163500 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;Hexagon Cup 2026</title>
+    <desc lang="el">&quot;Hexagon Cup 2026</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222163500 +0200" stop="20261222163700 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222163700 +0200" stop="20261222165200 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;Hexagon Cup 2026</title>
+    <desc lang="el">&quot;Hexagon Cup 2026</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222165200 +0200" stop="20261222165400 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222165400 +0200" stop="20261222170500 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;Hexagon Cup 2026</title>
+    <desc lang="el">&quot;Hexagon Cup 2026</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222170500 +0200" stop="20261222170700 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222170700 +0200" stop="20261222171900 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;Hexagon Cup 2026</title>
+    <desc lang="el">&quot;Hexagon Cup 2026</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222171900 +0200" stop="20261222172100 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222172100 +0200" stop="20261222173500 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;Hexagon Cup 2026</title>
+    <desc lang="el">&quot;Hexagon Cup 2026</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222173500 +0200" stop="20261222173700 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222173700 +0200" stop="20261222175300 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;PPL FINALS D3 - FLOWRIDA v NEW YORK</title>
+    <desc lang="el">&quot;PPL FINALS D3 - FLOWRIDA v NEW YORK</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222175300 +0200" stop="20261222175500 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222175500 +0200" stop="20261222180700 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;PPL FINALS D3 - FLOWRIDA v NEW YORK</title>
+    <desc lang="el">&quot;PPL FINALS D3 - FLOWRIDA v NEW YORK</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222180700 +0200" stop="20261222180900 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222180900 +0200" stop="20261222182200 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;PPL FINALS D3 - FLOWRIDA v NEW YORK</title>
+    <desc lang="el">&quot;PPL FINALS D3 - FLOWRIDA v NEW YORK</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222182200 +0200" stop="20261222182400 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222182400 +0200" stop="20261222183600 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;PPL FINALS D3 - FLOWRIDA v NEW YORK</title>
+    <desc lang="el">&quot;PPL FINALS D3 - FLOWRIDA v NEW YORK</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222183600 +0200" stop="20261222183800 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222183800 +0200" stop="20261222185400 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;PPL FINALS D3 - FLOWRIDA v NEW YORK</title>
+    <desc lang="el">&quot;PPL FINALS D3 - FLOWRIDA v NEW YORK</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222185400 +0200" stop="20261222185600 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222185600 +0200" stop="20261222190300 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;PPL FINALS D3 - FLOWRIDA v NEW YORK</title>
+    <desc lang="el">&quot;PPL FINALS D3 - FLOWRIDA v NEW YORK</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222190300 +0200" stop="20261222190500 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222190500 +0200" stop="20261222192100 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;PPL FINALS D3 - FLOWRIDA v NEW YORK</title>
+    <desc lang="el">&quot;PPL FINALS D3 - FLOWRIDA v NEW YORK</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222192100 +0200" stop="20261222192300 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222192300 +0200" stop="20261222193700 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;PPL FINALS D3 - FLOWRIDA v NEW YORK</title>
+    <desc lang="el">&quot;PPL FINALS D3 - FLOWRIDA v NEW YORK</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222193700 +0200" stop="20261222193900 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222193900 +0200" stop="20261222195200 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;PPL FINALS D3 - FLOWRIDA v NEW YORK</title>
+    <desc lang="el">&quot;PPL FINALS D3 - FLOWRIDA v NEW YORK</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222195200 +0200" stop="20261222195400 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222195400 +0200" stop="20261222200700 +0200" channel="ant1plus_padel">
+    <title lang="el">Defending - Mauri Andrini</title>
+    <desc lang="el">Defending - Mauri Andrini</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222200700 +0200" stop="20261222201000 +0200" channel="ant1plus_padel">
+    <title lang="el">After Chiquita Shot - Mauri Andrini</title>
+    <desc lang="el">After Chiquita Shot - Mauri Andrini</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222201000 +0200" stop="20261222201200 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222201200 +0200" stop="20261222201600 +0200" channel="ant1plus_padel">
+    <title lang="el">Preparation for back wall - Mauri Andrini</title>
+    <desc lang="el">Preparation for back wall - Mauri Andrini</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222201600 +0200" stop="20261222202000 +0200" channel="ant1plus_padel">
+    <title lang="el">Paralell smash - Mauri Andrini</title>
+    <desc lang="el">Paralell smash - Mauri Andrini</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222202000 +0200" stop="20261222202400 +0200" channel="ant1plus_padel">
+    <title lang="el">The Fence - Mauri Andrini</title>
+    <desc lang="el">The Fence - Mauri Andrini</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222202400 +0200" stop="20261222202600 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222202600 +0200" stop="20261222203500 +0200" channel="ant1plus_padel">
+    <title lang="el">Smash - Mauri Andrini</title>
+    <desc lang="el">Smash - Mauri Andrini</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222203500 +0200" stop="20261222203900 +0200" channel="ant1plus_padel">
+    <title lang="el">Fake smash - Mauri Andrini</title>
+    <desc lang="el">Fake smash - Mauri Andrini</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222203900 +0200" stop="20261222204100 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222204100 +0200" stop="20261222205400 +0200" channel="ant1plus_padel">
+    <title lang="el">Smash Par 3 - Mauri Andrini</title>
+    <desc lang="el">Smash Par 3 - Mauri Andrini</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222205400 +0200" stop="20261222205700 +0200" channel="ant1plus_padel">
+    <title lang="el">Volley to Volley - Mauri Andrini</title>
+    <desc lang="el">Volley to Volley - Mauri Andrini</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222205700 +0200" stop="20261222205900 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222205900 +0200" stop="20261222210300 +0200" channel="ant1plus_padel">
+    <title lang="el">Tips for the Lobs - Mauri Andrini</title>
+    <desc lang="el">Tips for the Lobs - Mauri Andrini</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222210300 +0200" stop="20261222210800 +0200" channel="ant1plus_padel">
+    <title lang="el">The net - Mauri Andrini</title>
+    <desc lang="el">The net - Mauri Andrini</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222210800 +0200" stop="20261222211100 +0200" channel="ant1plus_padel">
+    <title lang="el">Bandeja : Preparation and Execution - Agustin Gutierrez</title>
+    <desc lang="el">Bandeja : Preparation and Execution - Agustin Gutierrez</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222211100 +0200" stop="20261222211300 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222211300 +0200" stop="20261222212400 +0200" channel="ant1plus_padel">
+    <title lang="el">Pro Padel League Highlights - Playa Del Carmen women&apos;s final</title>
+    <desc lang="el">Pro Padel League Highlights - Playa Del Carmen women&apos;s final</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222212400 +0200" stop="20261222212600 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222212600 +0200" stop="20261222213600 +0200" channel="ant1plus_padel">
+    <title lang="el">Pro Padel League Highlights - Playa Del Carmen men&apos;s final</title>
+    <desc lang="el">Pro Padel League Highlights - Playa Del Carmen men&apos;s final</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222213600 +0200" stop="20261222213800 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222213800 +0200" stop="20261222214700 +0200" channel="ant1plus_padel">
+    <title lang="el">Pro Padel League Highlights - Las Vegas women&apos;s final</title>
+    <desc lang="el">Pro Padel League Highlights - Las Vegas women&apos;s final</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222214700 +0200" stop="20261222214900 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222214900 +0200" stop="20261222215900 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;Pro Padel League Highlights - Las Vegas men&apos;s final &quot;</title>
+    <desc lang="el">&quot;Pro Padel League Highlights - Las Vegas men&apos;s final &quot;</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222215900 +0200" stop="20261222220100 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222220100 +0200" stop="20261222222700 +0200" channel="ant1plus_padel">
+    <title lang="el">Martin Di Nenno - Farewell with Tello at the Premier Padel in Malaga</title>
+    <desc lang="el">Martin Di Nenno - Farewell with Tello at the Premier Padel in Malaga</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222222700 +0200" stop="20261222222900 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222222900 +0200" stop="20261222225500 +0200" channel="ant1plus_padel">
+    <title lang="el">Martin Di Nenno - Injury during the Rome Major Premier Padel</title>
+    <desc lang="el">Martin Di Nenno - Injury during the Rome Major Premier Padel</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222225500 +0200" stop="20261222225700 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222225700 +0200" stop="20261222230300 +0200" channel="ant1plus_padel">
+    <title lang="el">Martin Di Nenno.- New partner : Augsburger</title>
+    <desc lang="el">Martin Di Nenno.- New partner : Augsburger</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222230300 +0200" stop="20261222230500 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222230500 +0200" stop="20261222231600 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</title>
+    <desc lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222231600 +0200" stop="20261222231800 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222231800 +0200" stop="20261222232800 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</title>
+    <desc lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222232800 +0200" stop="20261222233000 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222233000 +0200" stop="20261222234000 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</title>
+    <desc lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222234000 +0200" stop="20261222234200 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222234200 +0200" stop="20261222235400 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</title>
+    <desc lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222235400 +0200" stop="20261222235600 +0200" channel="ant1plus_padel">
+    <title lang="el">trailer_padletimetv_2min.mp4 - 1</title>
+    <desc lang="el">trailer_padletimetv_2min.mp4 - 1</desc>
+    <category lang="el">FIGHT</category>
+  </programme>
+  <programme start="20261222235600 +0200" stop="20261223000900 +0200" channel="ant1plus_padel">
+    <title lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</title>
+    <desc lang="el">&quot;FIP Lyon Quarter final - Salazar - Osoro / Collombon - Sharifova</desc>
+    <category lang="el">FIGHT</category>
   </programme>
   <programme start="20261216140000 +0200" stop="20261216160000 +0200" channel="sportfm_tv1">
     <title lang="el">Άρης - Πανσερραϊκός</title>
@@ -11464,15 +11387,15 @@
     <title lang="el">Περιστέρι Betsson - ΑΕΚ</title>
     <desc lang="el">GBL MD10</desc>
   </programme>
-  <programme start="20261216180000 +0200" stop="20261216190000 +0200" channel="sportfm_tv1">
-    <title lang="el">PAO BC: The beginning of the legacy</title>
+  <programme start="20261216180000 +0200" stop="20261216193000 +0200" channel="sportfm_tv1">
+    <title lang="el">PAO BC: «1996 - The beginning of the legacy»</title>
     <desc lang="el">Η εκδήλωση της ΚΑΕ Παναθηναϊκός για τον εορτασμό των 30 ετών από την κατάκτηση της ευρωπαϊκής κορυφής</desc>
   </programme>
-  <programme start="20261216190000 +0200" stop="20261216213000 +0200" channel="sportfm_tv1">
-    <title lang="el">Προμηθέας Πατρας Βίκος Cola - Σπλιτ (LIVE)</title>
-    <desc lang="el">FIBA Europe Cup | 9η αγωνιστική | Τετάρτη 16/12/2026, 19:00 | Ζωντανά</desc>
+  <programme start="20261216193000 +0200" stop="20261216214500 +0200" channel="sportfm_tv1">
+    <title lang="el">Ηρακλής - Ταρτού (LIVE)</title>
+    <desc lang="el">FIBA Europe Cup | 9η αγωνιστική | Τετάρτη 16/12/2026, 19:30 | Ζωντανά</desc>
   </programme>
-  <programme start="20261216213000 +0200" stop="20261216231500 +0200" channel="sportfm_tv1">
+  <programme start="20261216214500 +0200" stop="20261216231500 +0200" channel="sportfm_tv1">
     <title lang="el">Oλυμπιακός - ΠΑΟΚ</title>
     <desc lang="el">GBL MD10</desc>
   </programme>
@@ -11690,9 +11613,118 @@
     <title lang="el">Vikos Φalcons - Περιστέρι Betsson</title>
     <desc lang="el">GBL MD11</desc>
   </programme>
-  <programme start="20261216193000 +0200" stop="20261216220000 +0200" channel="sportfm_tv2">
-    <title lang="el">Ηρακλής - Ταρτού (LIVE)</title>
-    <desc lang="el">FIBA Europe Cup | 9η αγωνιστική | Τετάρτη 16/12/2026, 19:30 | Ζωντανά</desc>
+  <programme start="20261221060000 +0200" stop="20261221080000 +0200" channel="sportfm_tv1">
+    <title lang="el">Ηρακλής - Άρης</title>
+    <desc lang="el">Super League MD14</desc>
+  </programme>
+  <programme start="20261221080000 +0200" stop="20261221100000 +0200" channel="sportfm_tv1">
+    <title lang="el">Καλαμάτα - ΠΑΟΚ</title>
+    <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
+  </programme>
+  <programme start="20261221100000 +0200" stop="20261221120000 +0200" channel="sportfm_tv1">
+    <title lang="el">Άρης - Προμηθέας Πάτρας Βίκος Cola</title>
+    <desc lang="el">GBL MD11</desc>
+  </programme>
+  <programme start="20261221120000 +0200" stop="20261221140000 +0200" channel="sportfm_tv1">
+    <title lang="el">ΑΕΚ - Αστέρας Aktor</title>
+    <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
+  </programme>
+  <programme start="20261221140000 +0200" stop="20261221160000 +0200" channel="sportfm_tv1">
+    <title lang="el">Μύκονος Betsson- Καρδίτσα Ιαπωνική</title>
+    <desc lang="el">GBL MD11</desc>
+  </programme>
+  <programme start="20261221160000 +0200" stop="20261221180000 +0200" channel="sportfm_tv1">
+    <title lang="el">Ατρόμητος - Νέστος Χρυσούπολης</title>
+    <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
+  </programme>
+  <programme start="20261221180000 +0200" stop="20261221200000 +0200" channel="sportfm_tv1">
+    <title lang="el">Ηρακλής - Κολοσσός H Hotels Collection</title>
+    <desc lang="el">GBL MD11</desc>
+  </programme>
+  <programme start="20261221200000 +0200" stop="20261221220000 +0200" channel="sportfm_tv1">
+    <title lang="el">Vikos Φalcons - Περιστέρι Betsson</title>
+    <desc lang="el">GBL MD11</desc>
+  </programme>
+  <programme start="20261221220000 +0200" stop="20261222000000 +0200" channel="sportfm_tv1">
+    <title lang="el">Ολυμπιακός - Παναθηναϊκός</title>
+    <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
+  </programme>
+  <programme start="20261222000000 +0200" stop="20261222020000 +0200" channel="sportfm_tv1">
+    <title lang="el">Μαρούσι - ΠΑΟΚ</title>
+    <desc lang="el">GBL MD11</desc>
+  </programme>
+  <programme start="20261222020000 +0200" stop="20261222040000 +0200" channel="sportfm_tv1">
+    <title lang="el">ΟΦΗ - Βόλος</title>
+    <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
+  </programme>
+  <programme start="20261222040000 +0200" stop="20261222060000 +0200" channel="sportfm_tv1">
+    <title lang="el">Άρης - Προμηθέας Πάτρας Βίκος Cola</title>
+    <desc lang="el">GBL MD11</desc>
+  </programme>
+  <programme start="20261222060000 +0200" stop="20261222080000 +0200" channel="sportfm_tv1">
+    <title lang="el">Παναθηναϊκός - Ηρακλής</title>
+    <desc lang="el">Super League MD15</desc>
+  </programme>
+  <programme start="20261222080000 +0200" stop="20261222100000 +0200" channel="sportfm_tv1">
+    <title lang="el">Άρης - Πανσερραϊκός</title>
+    <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
+  </programme>
+  <programme start="20261222100000 +0200" stop="20261222120000 +0200" channel="sportfm_tv1">
+    <title lang="el">Κηφισιά TUTU DEALS- ΑΕΛ NOVIBET</title>
+    <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
+  </programme>
+  <programme start="20261222140000 +0200" stop="20261222160000 +0200" channel="sportfm_tv1">
+    <title lang="el">Ηρακλής - Άρης</title>
+    <desc lang="el">Super League MD14</desc>
+  </programme>
+  <programme start="20261222160000 +0200" stop="20261222180000 +0200" channel="sportfm_tv1">
+    <title lang="el">Νίκη Βόλου - Μαρκό</title>
+    <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
+  </programme>
+  <programme start="20261222180000 +0200" stop="20261222203000 +0200" channel="sportfm_tv1">
+    <title lang="el">Κολοσσός H Hotels Collection - Ρίλσκι (LIVE)</title>
+    <desc lang="el">FIBA Europe Cup | 10η αγωνιστική | Τρίτη 22/12/2026, 18:00 | Ζωντανά</desc>
+  </programme>
+  <programme start="20261222203000 +0200" stop="20261222210000 +0200" channel="sportfm_tv1">
+    <title lang="el">HIGHLIGHTS</title>
+  </programme>
+  <programme start="20261222210000 +0200" stop="20261222230000 +0200" channel="sportfm_tv1">
+    <title lang="el">Παναθηναϊκός - Ηρακλής</title>
+    <desc lang="el">Super League MD15</desc>
+  </programme>
+  <programme start="20261222230000 +0200" stop="20261223020000 +0200" channel="sportfm_tv1">
+    <title lang="el">THE BALL BOYS (LIVE)</title>
+  </programme>
+  <programme start="20261223020000 +0200" stop="20261223040000 +0200" channel="sportfm_tv1">
+    <title lang="el">ΑΕΚ - Αστέρας Aktor</title>
+    <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
+  </programme>
+  <programme start="20261223040000 +0200" stop="20261223060000 +0200" channel="sportfm_tv1">
+    <title lang="el">Ηρακλής - Άρης</title>
+    <desc lang="el">Super League MD14</desc>
+  </programme>
+  <programme start="20261223060000 +0200" stop="20261223070000 +0200" channel="sportfm_tv1">
+    <title lang="el">HIGHLIGHTS</title>
+  </programme>
+  <programme start="20261223070000 +0200" stop="20261223090000 +0200" channel="sportfm_tv1">
+    <title lang="el">Ατρόμητος - Νέστος Χρυσούπολης</title>
+    <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
+  </programme>
+  <programme start="20261223090000 +0200" stop="20261223110000 +0200" channel="sportfm_tv1">
+    <title lang="el">Παναθηναϊκός - Ηρακλής</title>
+    <desc lang="el">Super League MD15</desc>
+  </programme>
+  <programme start="20261223110000 +0200" stop="20261223130000 +0200" channel="sportfm_tv1">
+    <title lang="el">ΟΦΗ - Βόλος</title>
+    <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
+  </programme>
+  <programme start="20261223130000 +0200" stop="20261223150000 +0200" channel="sportfm_tv1">
+    <title lang="el">Άρης - Πανσερραϊκός</title>
+    <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
+  </programme>
+  <programme start="20261216190000 +0200" stop="20261216213000 +0200" channel="sportfm_tv2">
+    <title lang="el">Προμηθέας Πατρας Βίκος Cola - Σπλιτ (LIVE)</title>
+    <desc lang="el">FIBA Europe Cup | 9η αγωνιστική | Τετάρτη 16/12/2026, 19:00 | Ζωντανά</desc>
   </programme>
   <programme start="20261219160000 +0200" stop="20261219190000 +0200" channel="sportfm_tv2">
     <title lang="el">Μύκονος Betsson- Καρδίτσα Ιαπωνική (LIVE)</title>
@@ -11701,6 +11733,10 @@
   <programme start="20261220200000 +0200" stop="20261220230000 +0200" channel="sportfm_tv2">
     <title lang="el">Παναθηναϊκός Aktor - Δόξα Λευκάδας Elabet (LIVE)</title>
     <desc lang="el">Stoiximan GBL | 11η αγωνιστική | Κυριακή 20/12/2026, 20:00 | Ζωντανά</desc>
+  </programme>
+  <programme start="20261223130000 +0200" stop="20261223150000 +0200" channel="sportfm_tv2">
+    <title lang="el">Παναθηναϊκός - Πανσερραικός (LIVE)</title>
+    <desc lang="el">Κύπελλο Ελλάδας Μπάσκετ Γυναικών | Τετάρτη 23/12/2026, 13:00 | Ζωντανά</desc>
   </programme>
   <programme start="20261216180000 +0200" stop="20261216203000 +0200" channel="sportfm_tv3">
     <title lang="el">Ερόκσπορ - Κολοσσός H Hotels Collection (LIVE)</title>
