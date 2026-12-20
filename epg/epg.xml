@@ -11617,52 +11617,6 @@
     <desc lang="el">Dani Hoyo - Padel needs strategy</desc>
     <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261219100000 +0200" stop="20261219120000 +0200" channel="sportfm_tv1">
-    <title lang="el">Oλυμπιακός - ΠΑΟΚ</title>
-    <desc lang="el">GBL MD10</desc>
-  </programme>
-  <programme start="20261219120000 +0200" stop="20261219140000 +0200" channel="sportfm_tv1">
-    <title lang="el">Κολοσσός Hotels Collection - Άρης</title>
-    <desc lang="el">GBL MD10</desc>
-  </programme>
-  <programme start="20261219140000 +0200" stop="20261219150000 +0200" channel="sportfm_tv1">
-    <title lang="el">HIGHLIGHTS</title>
-  </programme>
-  <programme start="20261219150000 +0200" stop="20261219173000 +0200" channel="sportfm_tv1">
-    <title lang="el">Άρης - Προμηθέας Πάτρας Βίκος Cola (LIVE)</title>
-    <desc lang="el">Stoiximan GBL | 11η αγωνιστική | Σάββατο 19/12/2026, 15:00 | Ζωντανά</desc>
-  </programme>
-  <programme start="20261219173000 +0200" stop="20261219200000 +0200" channel="sportfm_tv1">
-    <title lang="el">Μαρούσι - ΠΑΟΚ (LIVE)</title>
-    <desc lang="el">Stoiximan GBL | 11η αγωνιστική | Σάββατο 19/12/2026, 17:30 | Ζωντανά</desc>
-  </programme>
-  <programme start="20261219200000 +0200" stop="20261219210000 +0200" channel="sportfm_tv1">
-    <title lang="el">HIGHLIGHTS</title>
-  </programme>
-  <programme start="20261219210000 +0200" stop="20261219223000 +0200" channel="sportfm_tv1">
-    <title lang="el">Παναθηναϊκός - Γλυφάδα (LIVE)</title>
-    <desc lang="el">Waterpolo League | 13η αγωνιστική | Σάββατο 19/12/2026, 21:00 | Ζωντανά</desc>
-  </programme>
-  <programme start="20261219223000 +0200" stop="20261220003000 +0200" channel="sportfm_tv1">
-    <title lang="el">Άρης - Πανσερραϊκός</title>
-    <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
-  </programme>
-  <programme start="20261220003000 +0200" stop="20261220023000 +0200" channel="sportfm_tv1">
-    <title lang="el">Ολυμπιακός - Παναθηναϊκός</title>
-    <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
-  </programme>
-  <programme start="20261220023000 +0200" stop="20261220043000 +0200" channel="sportfm_tv1">
-    <title lang="el">Καλαμάτα - ΠΑΟΚ</title>
-    <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
-  </programme>
-  <programme start="20261220043000 +0200" stop="20261220063000 +0200" channel="sportfm_tv1">
-    <title lang="el">Ατρόμητος - Νέστος Χρυσούπολης</title>
-    <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
-  </programme>
-  <programme start="20261220063000 +0200" stop="20261220083000 +0200" channel="sportfm_tv1">
-    <title lang="el">Ολυμπιακός - Παναθηναϊκός</title>
-    <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
-  </programme>
   <programme start="20261220083000 +0200" stop="20261220103000 +0200" channel="sportfm_tv1">
     <title lang="el">ΑΕΚ - Αστέρας Aktor</title>
     <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
@@ -11773,6 +11727,9 @@
     <title lang="el">Κηφισιά TUTU DEALS- ΑΕΛ NOVIBET</title>
     <desc lang="el">League Phase Κύπελλο Ελλάδας</desc>
   </programme>
+  <programme start="20261222120000 +0200" stop="20261222140000 +0200" channel="sportfm_tv1">
+    <title lang="el">ΑΕΚ - Αστέρας Aktor</title>
+  </programme>
   <programme start="20261222140000 +0200" stop="20261222160000 +0200" channel="sportfm_tv1">
     <title lang="el">Ηρακλής - Άρης</title>
     <desc lang="el">Super League MD14</desc>
@@ -11829,11 +11786,14 @@
   <programme start="20261223173000 +0200" stop="20261223190000 +0200" channel="sportfm_tv1">
     <title lang="el">HIGHLIGHTS</title>
   </programme>
-  <programme start="20261223190000 +0200" stop="20261223210000 +0200" channel="sportfm_tv1">
+  <programme start="20261223190000 +0200" stop="20261223213000 +0200" channel="sportfm_tv1">
     <title lang="el">ΠΑΟΚ - ΑΕΛ NOVIBET (LIVE)</title>
     <desc lang="el">Superbet Κύπελλο Ελλάδας | Playoffs | Τετάρτη 23/12/2026, 19:00 | Ζωντανά</desc>
   </programme>
-  <programme start="20261223210000 +0200" stop="20261223230000 +0200" channel="sportfm_tv1">
+  <programme start="20261223213000 +0200" stop="20261223220000 +0200" channel="sportfm_tv1">
+    <title lang="el">HIGHLIGHTS</title>
+  </programme>
+  <programme start="20261223220000 +0200" stop="20261224000000 +0200" channel="sportfm_tv1">
     <title lang="el">THE BALL BOYS (LIVE)</title>
   </programme>
   <programme start="20261223230000 +0200" stop="20261224010000 +0200" channel="sportfm_tv1">
@@ -11955,9 +11915,53 @@
     <title lang="el">Μαρούσι - ΠΑΟΚ</title>
     <desc lang="el">GBL MD11</desc>
   </programme>
-  <programme start="20261219160000 +0200" stop="20261219190000 +0200" channel="sportfm_tv2">
-    <title lang="el">Μύκονος Betsson- Καρδίτσα Ιαπωνική (LIVE)</title>
-    <desc lang="el">Stoiximan GBL | 11η αγωνιστική | Σάββατο 19/12/2026, 16:00 | Ζωντανά</desc>
+  <programme start="20261226100000 +0200" stop="20261226120000 +0200" channel="sportfm_tv1">
+    <title lang="el">Παναθηναϊκός - Ηρακλής</title>
+    <desc lang="el">Super League MD15</desc>
+  </programme>
+  <programme start="20261226120000 +0200" stop="20261226140000 +0200" channel="sportfm_tv1">
+    <title lang="el">Άρης - Προμηθέας Πάτρας Βίκος Cola</title>
+    <desc lang="el">GBL MD11</desc>
+  </programme>
+  <programme start="20261226140000 +0200" stop="20261226160000 +0200" channel="sportfm_tv1">
+    <title lang="el">Κηφισιά Tutu Deals - Καλαμάτα</title>
+    <desc lang="el">PLAYOFFS Κύπελλο Ελλάδας</desc>
+  </programme>
+  <programme start="20261226160000 +0200" stop="20261226180000 +0200" channel="sportfm_tv1">
+    <title lang="el">ΠΑΟΚ- ΑΕΛ Novibet</title>
+    <desc lang="el">PLAYOFFS Κύπελλο Ελλάδας</desc>
+  </programme>
+  <programme start="20261226180000 +0200" stop="20261226200000 +0200" channel="sportfm_tv1">
+    <title lang="el">Παναθηναϊκός Aktor - Δόξα Λευκάδας</title>
+    <desc lang="el">GBL MD11</desc>
+  </programme>
+  <programme start="20261226200000 +0200" stop="20261226220000 +0200" channel="sportfm_tv1">
+    <title lang="el">Παναθηναϊκός - Ηρακλής</title>
+    <desc lang="el">Super League MD15</desc>
+  </programme>
+  <programme start="20261226220000 +0200" stop="20261227000000 +0200" channel="sportfm_tv1">
+    <title lang="el">ΑΕΚ - Ολυμπιακός</title>
+    <desc lang="el">GBL MD11</desc>
+  </programme>
+  <programme start="20261227000000 +0200" stop="20261227020000 +0200" channel="sportfm_tv1">
+    <title lang="el">Άρης - Νίκη Βόλου</title>
+    <desc lang="el">PLAYOFFS Κύπελλο Ελλάδας</desc>
+  </programme>
+  <programme start="20261227020000 +0200" stop="20261227040000 +0200" channel="sportfm_tv1">
+    <title lang="el">ΟΦΗ - Αστέρας Aktor</title>
+    <desc lang="el">PLAYOFFS Κύπελλο Ελλάδας</desc>
+  </programme>
+  <programme start="20261227040000 +0200" stop="20261227060000 +0200" channel="sportfm_tv1">
+    <title lang="el">Κηφισιά Tutu Deals - Καλαμάτα</title>
+    <desc lang="el">PLAYOFFS Κύπελλο Ελλάδας</desc>
+  </programme>
+  <programme start="20261227060000 +0200" stop="20261227080000 +0200" channel="sportfm_tv1">
+    <title lang="el">Παναθηναϊκός - Ηρακλής</title>
+    <desc lang="el">Super League MD15</desc>
+  </programme>
+  <programme start="20261227080000 +0200" stop="20261227100000 +0200" channel="sportfm_tv1">
+    <title lang="el">Κηφισιά Tutu Deals - Καλαμάτα</title>
+    <desc lang="el">PLAYOFFS Κύπελλο Ελλάδας</desc>
   </programme>
   <programme start="20261220200000 +0200" stop="20261220230000 +0200" channel="sportfm_tv2">
     <title lang="el">Παναθηναϊκός Aktor - Δόξα Λευκάδας Elabet (LIVE)</title>
@@ -11971,18 +11975,9 @@
     <title lang="el">ΟΦΗ - Αστέρας Aktor (LIVE)</title>
     <desc lang="el">Superbet Κύπελλο Ελλάδας | Playoffs | Τετάρτη 23/12/2026, 17:00 | Ζωντανά</desc>
   </programme>
-  <programme start="20261219160000 +0200" stop="20261219190000 +0200" channel="sportfm_tv3">
-    <title lang="el">Ηρακλής - Κολοσσός H Hotels Collection (LIVE)</title>
-    <desc lang="el">Stoiximan GBL | 11η αγωνιστική | Σάββατο 19/12/2026, 16:00 | Ζωντανά</desc>
-  </programme>
   <programme start="20261223170000 +0200" stop="20261223200000 +0200" channel="sportfm_tv3">
     <title lang="el">Κηφισιά Tutu Deals - Καλαμάτα (LIVE)</title>
     <desc lang="el">Superbet Κύπελλο Ελλάδας | Playoffs | Τετάρτη 23/12/2026, 17:00 | Ζωντανά</desc>
-  </programme>
-  <programme start="20261219160000 +0200" stop="20261219190000 +0200" channel="sportfm_tv4">
-    <title lang="el">Vikos Φalcons - Περιστέρι Betsson (LIVE)</title>
-    <desc lang="el">Stoiximan GBL | 11η αγωνιστική | Σάββατο 19/12/2026, 16:00 | Ζωντανά</desc>
-    <icon src="https://cmscdnus.yinzcam.com/graffiti/private/ott/events/thumbnails/1797498742907-vikos_peristeri_gbl_hero.png"/>
   </programme>
   <programme start="20261223190000 +0200" stop="20261223213000 +0200" channel="sportfm_tv4">
     <title lang="el">Οπάβα - Προμηθέας Πάτρας Βίκος Cola (LIVE)</title>
