@@ -9704,53 +9704,6 @@
     <desc lang="el">No data available for this date</desc>
     <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20261227100000 +0200" stop="20261227120000 +0200" channel="sportfm_tv1">
-    <title lang="el">ΑΕΚ - Ολυμπιακός</title>
-    <desc lang="el">GBL MD11</desc>
-  </programme>
-  <programme start="20261227120000 +0200" stop="20261227130000 +0200" channel="sportfm_tv1">
-    <title lang="el">HIGHLIGHTS</title>
-  </programme>
-  <programme start="20261227130000 +0200" stop="20261227153000 +0200" channel="sportfm_tv1">
-    <title lang="el">Ολυμπιακός - Μύκονος Betsson (LIVE)</title>
-    <desc lang="el">Stoiximan GBL | 12η αγωνιστική | Κυριακή 27/12/2026, 13:00 | Ζωντανά</desc>
-  </programme>
-  <programme start="20261227153000 +0200" stop="20261227173000 +0200" channel="sportfm_tv1">
-    <title lang="el">Παναθηναϊκός Aktor - Δόξα Λευκάδας</title>
-    <desc lang="el">GBL MD11</desc>
-  </programme>
-  <programme start="20261227173000 +0200" stop="20261227200000 +0200" channel="sportfm_tv1">
-    <title lang="el">ΠΑΟΚ- Παναθηναϊκός Aktor (LIVE)</title>
-    <desc lang="el">Stoiximan GBL | 12η αγωνιστική | Κυριακή 27/12/2026, 17:30 | Ζωντανά</desc>
-  </programme>
-  <programme start="20261227200000 +0200" stop="20261227220000 +0200" channel="sportfm_tv1">
-    <title lang="el">Παναθηναϊκός - Ηρακλής</title>
-    <desc lang="el">Super League MD15</desc>
-  </programme>
-  <programme start="20261227220000 +0200" stop="20261228000000 +0200" channel="sportfm_tv1">
-    <title lang="el">ΠΑΟΚ- ΑΕΛ Novibet</title>
-    <desc lang="el">PLAYOFFS Κύπελλο Ελλάδας</desc>
-  </programme>
-  <programme start="20261228000000 +0200" stop="20261228020000 +0200" channel="sportfm_tv1">
-    <title lang="el">Περιστέρι Betsson- Άρης</title>
-    <desc lang="el">GBL MD12</desc>
-  </programme>
-  <programme start="20261228020000 +0200" stop="20261228040000 +0200" channel="sportfm_tv1">
-    <title lang="el">Ηρακλής - Άρης</title>
-    <desc lang="el">Super League MD14</desc>
-  </programme>
-  <programme start="20261228040000 +0200" stop="20261228060000 +0200" channel="sportfm_tv1">
-    <title lang="el">ΟΦΗ - Αστέρας Aktor</title>
-    <desc lang="el">PLAYOFFS Κύπελλο Ελλάδας</desc>
-  </programme>
-  <programme start="20261228060000 +0200" stop="20261228080000 +0200" channel="sportfm_tv1">
-    <title lang="el">Άρης - Νίκη Βόλου</title>
-    <desc lang="el">PLAYOFFS Κύπελλο Ελλάδας</desc>
-  </programme>
-  <programme start="20261228080000 +0200" stop="20261228100000 +0200" channel="sportfm_tv1">
-    <title lang="el">ΟΦΗ - Αστέρας Aktor</title>
-    <desc lang="el">PLAYOFFS Κύπελλο Ελλάδας</desc>
-  </programme>
   <programme start="20261228100000 +0200" stop="20261228120000 +0200" channel="sportfm_tv1">
     <title lang="el">Ολυμπιακός - Μύκονος Betsson</title>
     <desc lang="el">GBL MD12</desc>
@@ -10039,24 +9992,65 @@
     <title lang="el">Περιστέρι Betsson- Άρης</title>
     <desc lang="el">GBL MD12</desc>
   </programme>
-  <programme start="20261227130000 +0200" stop="20261227160000 +0200" channel="sportfm_tv2">
-    <title lang="el">Περιστέρι Betsson- Άρης (LIVE)</title>
-    <desc lang="el">Stoiximan GBL | 12η αγωνιστική | Κυριακή 27/12/2026, 13:00 | Ζωντανά</desc>
+  <programme start="20270103100000 +0200" stop="20270103110000 +0200" channel="sportfm_tv1">
+    <title lang="el">HIGHLIGHTS</title>
   </programme>
-  <programme start="20261227170000 +0200" stop="20261227200000 +0200" channel="sportfm_tv2">
-    <title lang="el">Καρδίτσα Ιαπωνική - Δόξα Λευκάδας (LIVE)</title>
-    <desc lang="el">Stoiximan GBL | 12η αγωνιστική | Κυριακή 27/12/2026, 17:00 | Ζωντανά</desc>
+  <programme start="20270103110000 +0200" stop="20270103130000 +0200" channel="sportfm_tv1">
+    <title lang="el">ΠΑΟΚ- Παναθηναϊκός Aktor</title>
+    <desc lang="el">GBL MD12</desc>
   </programme>
-  <programme start="20261227170000 +0200" stop="20261227193000 +0200" channel="sportfm_tv3">
-    <title lang="el">Μαρούσι - Κολοσσός H Hotels Collection (LIVE)</title>
-    <desc lang="el">Stoiximan GBL | 12η αγωνιστική | Κυριακή 27/12/2026, 17:00 | Ζωντανά</desc>
+  <programme start="20270103130000 +0200" stop="20270103153000 +0200" channel="sportfm_tv1">
+    <title lang="el">ΠΑΟΚ - ΠΕΡΙΣΤΕΡΙ BETSSON (LIVE)</title>
+    <desc lang="el">Stoiximan GBL | 13η αγωνιστική | Κυριακή 3/1/2027, 13:00 | Ζωντανά</desc>
   </programme>
-  <programme start="20261227193000 +0200" stop="20261227220000 +0200" channel="sportfm_tv3">
-    <title lang="el">Προμηθέας Πάτρας Βίκος Cola - ΑΕΚ (LIVE)</title>
-    <desc lang="el">Stoiximan GBL | 12η αγωνιστική | Κυριακή 27/12/2026, 19:30 | Ζωντανά</desc>
+  <programme start="20270103153000 +0200" stop="20270103160000 +0200" channel="sportfm_tv1">
+    <title lang="el">HIGHLIGHTS</title>
   </programme>
-  <programme start="20261227170000 +0200" stop="20261227193000 +0200" channel="sportfm_tv4">
-    <title lang="el">Ηρακλής- Vikos Φalcons (LIVE)</title>
-    <desc lang="el">Stoiximan GBL | 12η αγωνιστική | Κυριακή 27/12/2026, 17:00 | Ζωντανά</desc>
+  <programme start="20270103160000 +0200" stop="20270103183000 +0200" channel="sportfm_tv1">
+    <title lang="el">ΚΟΛΟΣΣΟΣ H HOTELS COLLECTION - ΜΥΚΟΝΟΣ BETSSON (LIVE)</title>
+    <desc lang="el">Stoiximan GBL | 13η αγωνιστική | Κυριακή 3/1/2027, 16:00 | Ζωντανά</desc>
+  </programme>
+  <programme start="20270103183000 +0200" stop="20270103190000 +0200" channel="sportfm_tv1">
+    <title lang="el">HIGHLIGHTS</title>
+  </programme>
+  <programme start="20270103190000 +0200" stop="20270103210000 +0200" channel="sportfm_tv1">
+    <title lang="el">PRE GAME ΠΑΝΑΘΗΝΑΪΚΟΣ AKTOR - ΟΛΥΜΠΙΑΚΟΣ (LIVE)</title>
+    <desc lang="el">Stoiximan GBL | 13η αγωνιστική | Κυριακή 3/1/2027, 19:00 | Ζωντανά</desc>
+  </programme>
+  <programme start="20270103210000 +0200" stop="20270103230000 +0200" channel="sportfm_tv1">
+    <title lang="el">ΠΑΝΑΘΗΝΑΪΚΟΣ AKTOR - ΟΛΥΜΠΙΑΚΟΣ (LIVE)</title>
+    <desc lang="el">Stoiximan GBL | 13η αγωνιστική | Κυριακή 3/1/2027, 21:00 | Ζωντανά</desc>
+  </programme>
+  <programme start="20270103230000 +0200" stop="20270104000000 +0200" channel="sportfm_tv1">
+    <title lang="el">POST GAME ΠΑΝΑΘΗΝΑΙΚΟΣ AKTOR - ΟΛΥΜΠΙΑΚΟΣ (LIVE)</title>
+    <desc lang="el">Stoiximan GBL | 13η αγωνιστική | Κυριακή 3/1/2027, 23:00 | Ζωντανά</desc>
+  </programme>
+  <programme start="20270104000000 +0200" stop="20270104020000 +0200" channel="sportfm_tv1">
+    <title lang="el">ΠΑΟΚ - ΠΕΡΙΣΤΕΡΙ BETSSON</title>
+    <desc lang="el">GBL MD13</desc>
+  </programme>
+  <programme start="20270104020000 +0200" stop="20270104040000 +0200" channel="sportfm_tv1">
+    <title lang="el">Παναθηναϊκός - Ηρακλής</title>
+    <desc lang="el">Super League MD15</desc>
+  </programme>
+  <programme start="20270104040000 +0200" stop="20270104060000 +0200" channel="sportfm_tv1">
+    <title lang="el">ΠΑΟΚ- ΑΕΛ Novibet</title>
+    <desc lang="el">PLAYOFFS Κύπελλο Ελλάδας</desc>
+  </programme>
+  <programme start="20270103130000 +0200" stop="20270103160000 +0200" channel="sportfm_tv2">
+    <title lang="el">ΑΕΚ - ΚΑΡΔΙΤΣΑ ΙΑΠΩΝΙΚΗ (LIVE)</title>
+    <desc lang="el">Stoiximan GBL | 13η αγωνιστική | Κυριακή 3/1/2027, 13:00 | Ζωντανά</desc>
+  </programme>
+  <programme start="20270103173000 +0200" stop="20270103200000 +0200" channel="sportfm_tv2">
+    <title lang="el">ΑΡΗΣ - ΗΡΑΚΛΗΣ (LIVE)</title>
+    <desc lang="el">Stoiximan GBL | 13η αγωνιστική | Κυριακή 3/1/2027, 17:30 | Ζωντανά</desc>
+  </programme>
+  <programme start="20270103170000 +0200" stop="20270103193000 +0200" channel="sportfm_tv3">
+    <title lang="el">ΔΟΞΑ ΛΕΥΚΑΔΑΣ ELABET - ΜΑΡΟΥΣΙ (LIVE)</title>
+    <desc lang="el">Stoiximan GBL | 13η αγωνιστική | Κυριακή 3/1/2027, 17:00 | Ζωντανά</desc>
+  </programme>
+  <programme start="20270103160000 +0200" stop="20270103190000 +0200" channel="sportfm_tv4">
+    <title lang="el">VIKOS ΦALCONS - ΠΡΟΜΗΘΕΑΣ ΠΑΤΡΑΣ ΒΙΚΟΣ COLA (LIVE)</title>
+    <desc lang="el">Stoiximan GBL | 13η αγωνιστική | Κυριακή 3/1/2027, 16:00 | Ζωντανά</desc>
   </programme>
 </tv>
