@@ -11593,54 +11593,6 @@
     <desc lang="el">Error in defense - Rodrigo Ovide</desc>
     <category lang="el">FIGHT</category>
   </programme>
-  <programme start="20270101100000 +0200" stop="20270101120000 +0200" channel="sportfm_tv1">
-    <title lang="el">Ολυμπιακός - Μύκονος Betsson</title>
-    <desc lang="el">GBL MD12</desc>
-  </programme>
-  <programme start="20270101120000 +0200" stop="20270101140000 +0200" channel="sportfm_tv1">
-    <title lang="el">Περιστέρι Betsson- Άρης</title>
-    <desc lang="el">GBL MD12</desc>
-  </programme>
-  <programme start="20270101140000 +0200" stop="20270101160000 +0200" channel="sportfm_tv1">
-    <title lang="el">Παναθηναϊκός - Ηρακλής</title>
-    <desc lang="el">Super League MD15</desc>
-  </programme>
-  <programme start="20270101160000 +0200" stop="20270101180000 +0200" channel="sportfm_tv1">
-    <title lang="el">ΠΑΟΚ- Παναθηναϊκός Aktor</title>
-    <desc lang="el">GBL MD12</desc>
-  </programme>
-  <programme start="20270101180000 +0200" stop="20270101200000 +0200" channel="sportfm_tv1">
-    <title lang="el">Προμηθέας Πάτρας Βίκος Cola - ΑΕΚ</title>
-    <desc lang="el">GBL MD12</desc>
-  </programme>
-  <programme start="20270101200000 +0200" stop="20270101220000 +0200" channel="sportfm_tv1">
-    <title lang="el">Κηφισιά Tutu Deals - Καλαμάτα</title>
-    <desc lang="el">PLAYOFFS Κύπελλο Ελλάδας</desc>
-  </programme>
-  <programme start="20270101220000 +0200" stop="20270102000000 +0200" channel="sportfm_tv1">
-    <title lang="el">ΠΑΟΚ- ΑΕΛ Novibet</title>
-    <desc lang="el">PLAYOFFS Κύπελλο Ελλάδας</desc>
-  </programme>
-  <programme start="20270102000000 +0200" stop="20270102020000 +0200" channel="sportfm_tv1">
-    <title lang="el">Μαρούσι - Κολοσσός H Hotels Collection</title>
-    <desc lang="el">GBL MD12</desc>
-  </programme>
-  <programme start="20270102020000 +0200" stop="20270102040000 +0200" channel="sportfm_tv1">
-    <title lang="el">Καρδίτσα Ιαπωνική - Δόξα Λευκάδας</title>
-    <desc lang="el">GBL MD12</desc>
-  </programme>
-  <programme start="20270102040000 +0200" stop="20270102060000 +0200" channel="sportfm_tv1">
-    <title lang="el">Ηρακλής- Vikos Φalcons</title>
-    <desc lang="el">GBL MD12</desc>
-  </programme>
-  <programme start="20270102060000 +0200" stop="20270102080000 +0200" channel="sportfm_tv1">
-    <title lang="el">Προμηθέας Πάτρας Βίκος Cola - ΑΕΚ</title>
-    <desc lang="el">GBL MD12</desc>
-  </programme>
-  <programme start="20270102080000 +0200" stop="20270102100000 +0200" channel="sportfm_tv1">
-    <title lang="el">Μαρούσι - Κολοσσός H Hotels Collection</title>
-    <desc lang="el">GBL MD12</desc>
-  </programme>
   <programme start="20270102100000 +0200" stop="20270102120000 +0200" channel="sportfm_tv1">
     <title lang="el">Κηφισιά Tutu Deals - Καλαμάτα</title>
     <desc lang="el">PLAYOFFS Κύπελλο Ελλάδας</desc>
@@ -11934,6 +11886,55 @@
   <programme start="20270108100000 +0200" stop="20270108120000 +0200" channel="sportfm_tv1">
     <title lang="el">KOΛΟΣΣΟΣ H HOTEL COLLECTION - MYKONOΣ BETSSON</title>
     <desc lang="el">GBL MD13</desc>
+  </programme>
+  <programme start="20270108120000 +0200" stop="20270108140000 +0200" channel="sportfm_tv1">
+    <title lang="el">ΔΟΞΑ ΛΕΥΚΑΔΑΣ ELABET - ΜΑΡΟΥΣΙ</title>
+    <desc lang="el">GBL MD13</desc>
+  </programme>
+  <programme start="20270108140000 +0200" stop="20270108160000 +0200" channel="sportfm_tv1">
+    <title lang="el">Παναθηναϊκός - Ηρακλής</title>
+    <desc lang="el">Super League MD15</desc>
+  </programme>
+  <programme start="20270108160000 +0200" stop="20270108180000 +0200" channel="sportfm_tv1">
+    <title lang="el">Κηφισιά Tutu Deals - Καλαμάτα</title>
+    <desc lang="el">PLAYOFFS Κύπελλο Ελλάδας</desc>
+  </programme>
+  <programme start="20270108180000 +0200" stop="20270108200000 +0200" channel="sportfm_tv1">
+    <title lang="el">ΠΑΟΚ- ΑΕΛ Novibet</title>
+    <desc lang="el">PLAYOFFS Κύπελλο Ελλάδας</desc>
+  </programme>
+  <programme start="20270108200000 +0200" stop="20270108210000 +0200" channel="sportfm_tv1">
+    <title lang="el">HIGHLIGHTS</title>
+  </programme>
+  <programme start="20270108210000 +0200" stop="20270108230000 +0200" channel="sportfm_tv1">
+    <title lang="el">THE BALL BOYS (LIVE)</title>
+  </programme>
+  <programme start="20270108230000 +0200" stop="20270109000000 +0200" channel="sportfm_tv1">
+    <title lang="el">HIGHLIGHTS</title>
+  </programme>
+  <programme start="20270109000000 +0200" stop="20270109020000 +0200" channel="sportfm_tv1">
+    <title lang="el">ΠΑΝΑΘΗΝΑΙΚΟΣ ΑΚΤΟR - ΟΛΥΜΠΙΑΚΟΣ</title>
+    <desc lang="el">GBL MD13</desc>
+  </programme>
+  <programme start="20270109020000 +0200" stop="20270109040000 +0200" channel="sportfm_tv1">
+    <title lang="el">ΑΡΗΣ - ΗΡΑΚΛΗΣ</title>
+    <desc lang="el">GBL MD13</desc>
+  </programme>
+  <programme start="20270109040000 +0200" stop="20270109060000 +0200" channel="sportfm_tv1">
+    <title lang="el">Παναθηναϊκός - Ηρακλής</title>
+    <desc lang="el">Super League MD15</desc>
+  </programme>
+  <programme start="20270109060000 +0200" stop="20270109080000 +0200" channel="sportfm_tv1">
+    <title lang="el">Κηφισιά Tutu Deals - Καλαμάτα</title>
+    <desc lang="el">PLAYOFFS Κύπελλο Ελλάδας</desc>
+  </programme>
+  <programme start="20270109080000 +0200" stop="20270109100000 +0200" channel="sportfm_tv1">
+    <title lang="el">ΠΑΟΚ- ΑΕΛ Novibet</title>
+    <desc lang="el">PLAYOFFS Κύπελλο Ελλάδας</desc>
+  </programme>
+  <programme start="20270109100000 +0200" stop="20270109120000 +0200" channel="sportfm_tv1">
+    <title lang="el">Παναθηναϊκός - Ηρακλής</title>
+    <desc lang="el">Super League MD15</desc>
   </programme>
   <programme start="20270103130000 +0200" stop="20270103160000 +0200" channel="sportfm_tv2">
     <title lang="el">ΑΕΚ - ΚΑΡΔΙΤΣΑ ΙΑΠΩΝΙΚΗ (LIVE)</title>
